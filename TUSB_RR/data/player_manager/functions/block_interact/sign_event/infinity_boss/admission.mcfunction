@@ -13,7 +13,7 @@ execute if data storage tusb_remake: infinity_boss{battle:1b} unless entity @s[t
 execute if score _ TUSB matches 21.. run tellraw @s {"text":"アイテムを持ち込めるのは20スロットまでです。","color":"dark_red","bold":true}
 
 # 戦闘外なので誰でもウェルカム
-execute unless data storage tusb_remake: infinity_boss{battle:1b} if score _ TUSB matches ..20 run tp @s -2981 221 -41
+execute unless data storage tusb_remake: infinity_boss{battle:1b} if score _ TUSB matches ..20 run tp @s -2981 221 -41 270 0
 
 # 関係者なので入場可能
-execute if data storage tusb_remake: infinity_boss{battle:1b} if score _ TUSB matches ..20 if entity @s[tag=InfinityBossBattle] run tp @s -2981 221 -41
+execute if data storage tusb_remake: infinity_boss{battle:1b} if score _ TUSB matches ..20 if entity @s[tag=InfinityBossBattle] run tp @s -2981 221 -41 270 0

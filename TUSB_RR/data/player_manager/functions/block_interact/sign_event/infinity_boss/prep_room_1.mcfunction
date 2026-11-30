@@ -19,4 +19,4 @@
 
 # インベントリ確認
     execute if data entity @s Inventory[0] run tellraw @s {"text":"アイテム持ち込み不可エリアです！","color":"dark_red","bold":true}
-    execute if entity @s[tag=InfinityBossArea] unless data entity @s Inventory[0] run tp @s -2709 74 -379
+    execute if entity @s[tag=InfinityBossArea] unless data entity @s Inventory[0] run tp @s -2709 74 -379 0 0
