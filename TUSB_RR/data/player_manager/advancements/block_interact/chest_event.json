@@ -164,6 +164,39 @@
                     }
                 }
             }
+        },
+        "game_master_prep_chest": {
+            "trigger": "minecraft:item_used_on_block",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "reference",
+                        "name": "player_manager:is_interactable"
+                    }
+                ],
+                "location": {
+                    "block": {
+                        "blocks": [
+                            "minecraft:trapped_chest"
+                        ]
+                    },
+                    "position": {
+                        "dimension": "minecraft:overworld",
+                        "x": {
+                            "min": -2964,
+                            "max": -2963  
+                        },
+                        "y": {
+                            "min": -59,
+                            "max": -58
+                        },
+                        "z": {
+                            "min": -46,
+                            "max": -45
+                        }
+                    }
+                }
+            }
         }
     },
     "requirements": [
@@ -172,7 +205,8 @@
             "table_trialset_2",
             "table_trialset_3",
             "skill_setting_area_eggs",
-            "infinity_boss_prep_chest"
+            "infinity_boss_prep_chest",
+            "game_master_prep_chest"
         ]
     ],
     "rewards": {

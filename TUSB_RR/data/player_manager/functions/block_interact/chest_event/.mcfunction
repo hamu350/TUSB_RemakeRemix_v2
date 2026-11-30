@@ -12,4 +12,7 @@ execute if entity @s[advancements={player_manager:block_interact/chest_event={sk
 # infinity_bossの準備部屋チェスト
 execute if entity @s[advancements={player_manager:block_interact/chest_event={infinity_boss_prep_chest=true}}] run function mob_manager:boss/infinity_boss/chest/
 
+# game_masterの準備部屋チェスト
+execute if entity @s[advancements={player_manager:block_interact/chest_event={game_master_prep_chest=true}}] run function mob_manager:boss/game_master/chest/
+
 advancement revoke @s only player_manager:block_interact/chest_event

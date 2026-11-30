@@ -18,3 +18,4 @@ execute if entity @s[advancements={player_manager:block_interact/button_event={g
 function world_manager:area/portal/open_warp_crystal
 
 advancement revoke @s only player_manager:block_interact/button_event
+say 01

@@ -10,3 +10,5 @@
     execute at @e[limit=1,tag=GM] run playsound entity.cat.ambient master @a[distance=..60]
 # heal
     execute at @e[limit=1,tag=GM] as @a[distance=..60,tag=GameMasterBattle] run scoreboard players set @s HealCount 40
+
+function mob_manager:gimmic/skill/game_master/su
