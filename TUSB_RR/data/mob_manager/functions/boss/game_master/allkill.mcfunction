@@ -9,6 +9,8 @@ execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s run tag @e[distance=..60,
 
 tag @e[tag=GM7] add Garbage
 
+tag @e[tag=GM8] add Garbage
+
 tag @e[tag=GMD] add Garbage
 
 tag @e[tag=GM] add Garbage

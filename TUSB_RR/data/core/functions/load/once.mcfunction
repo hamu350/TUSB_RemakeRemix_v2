@@ -335,6 +335,7 @@ scoreboard objectives add CountDown dummy
 scoreboard objectives add GMA dummy
 scoreboard objectives add game_master.reward dummy
 scoreboard objectives add MakeupTickC dummy
+scoreboard objectives add UNO dummy
 
 # 生存tick
 scoreboard objectives add LiveTime dummy

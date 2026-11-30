@@ -18,4 +18,4 @@
     function mob_manager:gimmic/skill/game_master/5/blast
 
 # 1段目のみ敵を爆破
-    execute at @e[tag=GM,limit=1] as @e[tag=Enemy,distance=..64,limit=8,team=!Boss] unless entity @e[tag=GM,limit=1] run function mob_manager:gimmic/skill/game_master/5/mob_blast
+    execute at @e[tag=GM,limit=1] as @e[tag=Enemy,distance=..64,limit=5,team=!Boss,tag=!GM,sort=random] run function mob_manager:gimmic/skill/game_master/5/mob_blast
