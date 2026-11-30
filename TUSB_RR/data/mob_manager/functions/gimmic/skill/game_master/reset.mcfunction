@@ -6,6 +6,8 @@
 
 # UNOしていないプレイヤーがいたらダメージを与える
     execute as @a[distance=..60,tag=UNO] run function mob_manager:gimmic/skill/game_master/attack60
+# 8ボールが残ってたら爆発
+    execute if entity @e[distance=..60,tag=GM8] as @a[distance=..60] run function mob_manager:gimmic/skill/game_master/attack80
 # tag remove
     tag @a remove UNO
 
