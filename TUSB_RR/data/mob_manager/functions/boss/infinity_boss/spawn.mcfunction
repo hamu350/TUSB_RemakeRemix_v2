@@ -3,7 +3,8 @@
 # ボスデータセット
 function asset:mob/3604.infinity_boss/data/2.data_set
 # 人数によって緩衝体力とボスバー
-execute store result storage asset: mob.AbsorptionAmount int 800 if entity @a[tag=InfinityBossBattle,gamemode=!spectator]
+execute store result storage asset: mob.AbsorptionAmount int 1000 if entity @a[tag=InfinityBossBattle,gamemode=!spectator]
+execute unless entity @a[tag=InfinityBossBattle,gamemode=!spectator] run data modify storage asset: mob.AbsorptionAmount set value 10000
 execute store result score _ infinity_boss.reward if entity @a[tag=InfinityBossBattle,gamemode=!spectator]
 execute store result bossbar infinity_boss max run data get storage asset: mob.AbsorptionAmount
 bossbar set minecraft:infinity_boss visible true

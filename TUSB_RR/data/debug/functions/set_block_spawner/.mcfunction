@@ -23,7 +23,7 @@ function #oh_my_dat:please
     data modify storage _: _.MaxNearbyEntities set from storage _: _.MaxEntities
 
 # 湧くmobの種類が複数ならmultiを、一種類ならsingleを起動
-    execute if data storage _: _.SpawnMob[1] run function debug:set_block_spawner/multi
+    # execute if data storage _: _.SpawnMob[1] run function debug:set_block_spawner/multi
     execute unless data storage _: _.SpawnMob[1] run function debug:set_block_spawner/single
 
 # BlockSpawnwer識別タグ

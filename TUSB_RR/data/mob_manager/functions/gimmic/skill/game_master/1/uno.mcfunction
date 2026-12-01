@@ -6,9 +6,9 @@
 
 # クリック時の処理 
     # me
-        me UNO！
+        me §lUNO！
     # tag remove
         tag @s remove UNO
         scoreboard players reset @s UNO
 
-function mob_manager:gimmic/skill/game_master/su
+execute as @e[tag=GM,limit=1] at @s run function mob_manager:gimmic/skill/game_master/stan

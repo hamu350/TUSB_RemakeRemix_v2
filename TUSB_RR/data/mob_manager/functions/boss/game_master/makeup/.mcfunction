@@ -33,40 +33,25 @@ execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTick
 #> メッセージ2
 execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 82 run function mob_manager:boss/game_master/makeup/message2
 
-#> 10
+#> 5
 execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 102 run function mob_manager:boss/game_master/makeup/countdown
 
-#> 9
+#> 4
 execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 122 run function mob_manager:boss/game_master/makeup/countdown
 
-#> 8
+#> 3
 execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 142 run function mob_manager:boss/game_master/makeup/countdown
 
-#> 7
+#> 2
 execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 162 run function mob_manager:boss/game_master/makeup/countdown
 
-#> 6
+#> 1
 execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 182 run function mob_manager:boss/game_master/makeup/countdown
 
-#> 5
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 202 run function mob_manager:boss/game_master/makeup/countdown
-
-#> 4
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 222 run function mob_manager:boss/game_master/makeup/countdown
-
-#> 3
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 242 run function mob_manager:boss/game_master/makeup/countdown
-
-#> 2
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 262 run function mob_manager:boss/game_master/makeup/countdown
-
-#> 1
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 282 run function mob_manager:boss/game_master/makeup/countdown
-
 #> 魔法陣出現
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 302 run function mob_manager:boss/game_master/makeup/sound2
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s positioned ~ ~1 ~ if score Count MakeupTickC matches 302..342 run function mob_manager:boss/game_master/makeup/particle1
+execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches 202 run function mob_manager:boss/game_master/makeup/sound2
+execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s positioned ~ ~1 ~ if score Count MakeupTickC matches 202..242 run function mob_manager:boss/game_master/makeup/particle1
 
 #> summon
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s positioned ~ ~1 ~ if score Count MakeupTickC matches 343.. run function mob_manager:boss/game_master/makeup/summon
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches ..343 run schedule function mob_manager:boss/game_master/makeup/ 1t
+execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s positioned ~ ~1 ~ if score Count MakeupTickC matches 243.. run function mob_manager:boss/game_master/makeup/summon
+execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s if score Count MakeupTickC matches ..243 run schedule function mob_manager:boss/game_master/makeup/ 1t

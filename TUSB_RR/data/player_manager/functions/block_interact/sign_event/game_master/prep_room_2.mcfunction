@@ -4,4 +4,4 @@
 clear @s
 effect clear @s
 
-tp @s -2964 -60 -41
+tp @s -2964 -60 -41 270 0

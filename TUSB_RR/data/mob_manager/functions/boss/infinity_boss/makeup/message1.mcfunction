@@ -5,4 +5,4 @@
 #
 
 #> メッセージ
-tellraw @a[distance=..15] [{"translate":"強大な力を持つ何かが迫ってくるのを感じる。","color":"#ff0000","bold":true,"obfuscated":false}]
+tellraw @a[distance=..30] [{"translate":"強大な力を持つ何かが迫ってくるのを感じる。","color":"#ff0000","bold":true,"obfuscated":false}]

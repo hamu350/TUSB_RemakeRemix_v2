@@ -6,6 +6,7 @@
 
 # 敵消し
 execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s run tag @e[distance=..60,tag=Enemy] add Garbage
+execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s run tag @e[distance=..60,type=area_effect_cloud] add Garbage
 
 tag @e[tag=GM7] add Garbage
 

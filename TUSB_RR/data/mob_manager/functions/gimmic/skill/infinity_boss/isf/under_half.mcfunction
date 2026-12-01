@@ -4,6 +4,8 @@
 #
 # @within function mob_manager:gimmic/skill/infinity_boss/isf/
 
+me は§1§k?§r§1永久凍結世界ノ侵食§k?§rを唱えた！
+
 # トカルト化
     summon armor_stand ~ ~ ~ {Marker:1b,Invisible:1b,Invulnerable:1b,Small:1b,Tags:[TypeChecked,CooldownRequiredLong,TocultArea],PortalCooldown:1200}
 

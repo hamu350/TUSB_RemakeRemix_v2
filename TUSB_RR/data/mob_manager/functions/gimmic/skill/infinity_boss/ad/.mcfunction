@@ -1,7 +1,6 @@
 #> mob_manager:gimmic/skill/infinity_boss/ad/
 #分岐
 
-me は§d§k?§r§d新世界ノ夜明ケ§k?§rを唱えた！
 
 # 最大体力と現在体力を取得して体力半分か判定
 execute store result score _ TUSB run bossbar get infinity_boss max

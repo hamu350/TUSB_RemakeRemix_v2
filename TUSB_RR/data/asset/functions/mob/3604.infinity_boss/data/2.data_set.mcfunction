@@ -12,7 +12,7 @@
     # 体力
         data modify storage asset: mob.Health set value 0.01
     # 緩衝体力
-        # data modify storage asset: mob.AbsorptionAmount set value 20
+        data modify storage asset: mob.AbsorptionAmount set value 20
     # AIを持っているか(trueで持たない
         # data modify storage asset: mob.NoAI set value true
     # 無敵か

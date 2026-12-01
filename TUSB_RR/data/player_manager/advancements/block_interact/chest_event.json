@@ -159,7 +159,7 @@
                         },
                         "z": {
                             "min": -379,
-                            "max": -378
+                            "max": -377
                         }
                     }
                 }
@@ -184,7 +184,7 @@
                         "dimension": "minecraft:overworld",
                         "x": {
                             "min": -2964,
-                            "max": -2963  
+                            "max": -2962
                         },
                         "y": {
                             "min": -59,

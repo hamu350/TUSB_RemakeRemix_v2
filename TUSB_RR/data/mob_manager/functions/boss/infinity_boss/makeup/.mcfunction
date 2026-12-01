@@ -32,40 +32,25 @@ execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTick
 #> メッセージ2
 execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 82 run function mob_manager:boss/infinity_boss/makeup/message2
 
-#> 10
+#> 5
 execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 102 run function mob_manager:boss/infinity_boss/makeup/countdown
 
-#> 9
+#> 4
 execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 122 run function mob_manager:boss/infinity_boss/makeup/countdown
 
-#> 8
+#> 3
 execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 142 run function mob_manager:boss/infinity_boss/makeup/countdown
 
-#> 7
+#> 2
 execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 162 run function mob_manager:boss/infinity_boss/makeup/countdown
 
-#> 6
+#> 1
 execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 182 run function mob_manager:boss/infinity_boss/makeup/countdown
 
-#> 5
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 202 run function mob_manager:boss/infinity_boss/makeup/countdown
-
-#> 4
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 222 run function mob_manager:boss/infinity_boss/makeup/countdown
-
-#> 3
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 242 run function mob_manager:boss/infinity_boss/makeup/countdown
-
-#> 2
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 262 run function mob_manager:boss/infinity_boss/makeup/countdown
-
-#> 1
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 282 run function mob_manager:boss/infinity_boss/makeup/countdown
-
 #> 魔法陣出現
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 302 run function mob_manager:boss/infinity_boss/makeup/sound2
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s positioned ~ ~2 ~ if score Count MakeupTickB matches 302..342 run function mob_manager:boss/infinity_boss/makeup/particle1
+execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches 202 run function mob_manager:boss/infinity_boss/makeup/sound2
+execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s positioned ~ ~2 ~ if score Count MakeupTickB matches 202..242 run function mob_manager:boss/infinity_boss/makeup/particle1
 
 #> summon
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s positioned ~ ~2 ~ if score Count MakeupTickB matches 343.. run function mob_manager:boss/infinity_boss/makeup/summon
-execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches ..343 run schedule function mob_manager:boss/infinity_boss/makeup/ 1t
+execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s positioned ~ ~2 ~ if score Count MakeupTickB matches 243.. run function mob_manager:boss/infinity_boss/makeup/summon
+execute as @e[type=armor_stand,tag=Boss_MarkerB] at @s if score Count MakeupTickB matches ..243 run schedule function mob_manager:boss/infinity_boss/makeup/ 1t
