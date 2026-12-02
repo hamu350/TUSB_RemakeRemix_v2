@@ -5,6 +5,9 @@
 # @within function core:clock/main
 
 # フルセット効果
+    # 雷光R
+        execute if predicate player_manager:equipment/full_set/raikou run function player_manager:custom_item/equipments/full_set/raikou
+
     # ブル・ギアッチョ
         execute if predicate player_manager:equipment/full_set/giattyo run function player_manager:custom_item/equipments/full_set/giattyo
 

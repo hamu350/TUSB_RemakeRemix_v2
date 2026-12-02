@@ -1,11 +1,7 @@
 #> skill:trigger/hit/legacy/init
 # レガシーアイテムの初期化
 
-## 1~7を取得
-data modify storage math: in set value [1,7]
-function #math:dice
-execute store result score _ TUSB run data get storage math: out.sum
-## +3して4~10にする
-execute store result storage tusb_remake: legacy int 1 run scoreboard players add _ TUSB 3
+## 固定値20にする
+execute store result storage tusb_remake: legacy int 1 run scoreboard players set _ TUSB 20
 ## プレイヤーの持っているアイテムに設定する
 item modify entity @s weapon.mainhand lib:legacy

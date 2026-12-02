@@ -1,0 +1,32 @@
+{
+    "condition": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+        "equipment": {
+            "head": {
+                "items": [
+                    "minecraft:leather_helmet"
+                ],
+                "nbt": "{raikou:1b}"
+            },
+            "chest": {
+                "items": [
+                    "minecraft:leather_chestplate"
+                ],
+                "nbt": "{raikou:1b}"
+            },
+            "legs": {
+                "items": [
+                    "minecraft:leather_leggings"
+                ],
+                "nbt": "{raikou:1b}"
+            },
+            "feet": {
+                "items": [
+                    "minecraft:leather_boots"
+                ],
+                "nbt": "{raikou:1b}"
+            }
+        }
+    }
+}

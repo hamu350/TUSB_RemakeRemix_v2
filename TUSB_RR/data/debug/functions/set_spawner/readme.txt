@@ -39,3 +39,5 @@ DebugId:
 3:soba
 4:mamorukun
 350:hamu
+
+/data modify storage debug:set_spawner _ set value {DebugId:350,data:{SpawnMob:{AssetId:},Delay:{Delay:1,Min:100,Max:700},Count:1,Range:4,ReqRange:16,Display:""}}

@@ -5,6 +5,7 @@
 # @within function debug:debug_menu/page/warp/
 
 # トリガー時の共通処理
+tp @s 0 4 2
     function debug:debug_menu/trigger/
 
-function debug:debug_menu/page/warp/skyland
+# function debug:debug_menu/page/warp/skyland

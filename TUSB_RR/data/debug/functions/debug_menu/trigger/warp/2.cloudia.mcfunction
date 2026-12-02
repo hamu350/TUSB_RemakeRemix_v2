@@ -7,4 +7,5 @@
 # トリガー時の共通処理
     function debug:debug_menu/trigger/
 
-function debug:debug_menu/page/warp/cloudia
+tp @s -1903 6 -186
+# function debug:debug_menu/page/warp/cloudia

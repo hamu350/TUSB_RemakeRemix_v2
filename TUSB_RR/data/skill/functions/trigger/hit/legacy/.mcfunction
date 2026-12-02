@@ -14,8 +14,7 @@ execute store result storage tusb_remake: legacy int 0.9999999999 run data get e
 execute unless data storage tusb_remake: {legacy:0} run item modify entity @s weapon.mainhand lib:legacy
 
 ## もしもカウントが残りわずかなら警告メッセージを出す！
-execute if data storage tusb_remake: {legacy:2} run title @s actionbar {"text":"武器が壊れそうだ！","color":"gold"}
-execute if data storage tusb_remake: {legacy:1} run title @s actionbar {"text":"武器が壊れそうだ！！！","color":"red"}
+execute unless data storage tusb_remake: {legacy:0} run title @s actionbar {"translate":"残り %s","color":"yellow","with": [{"storage": "tusb_remake:","nbt": "legacy"}]}
 
 ## もしもカウントが０ならアイテムの数を１つ減らす
 execute if data storage tusb_remake: {legacy:0} run function skill:trigger/hit/legacy/break

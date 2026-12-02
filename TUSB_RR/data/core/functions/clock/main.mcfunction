@@ -46,9 +46,6 @@
     execute as @a[scores={PastorFlag=1..}] at @s run function mob_manager:villager/talk_event/pastor/trigger/
     execute as @a[scores={AugurFlag=1..}] at @s run function mob_manager:villager/talk_event/augur/trigger/
 
-# 村人更新
-    # execute at @a as @e[type=villager,scores={VillagerId=0..},distance=..10] run function remake_remix:villager/
-
 # スポナー更新
     execute as @e[tag=Spawner,type=armor_stand,scores={SpawnerId=-2147483648..2147483647}] at @s run function asset_manager:spawner/
 
