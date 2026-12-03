@@ -4,7 +4,6 @@
 		"core:clock/main",
 		"core:clock/skill_trigger/setup",
 		"core:clock/skill_trigger",
-		"core:clock/last",
-		"debug:tick/"
+		"core:clock/last"
 	]
 }
