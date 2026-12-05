@@ -248,6 +248,7 @@ gamerule doFireTick true
 gamerule doMobLoot true
 gamerule doMobSpawning true
 gamerule doTileDrops true
+gamerule doTraderSpawning false
 gamerule doInsomnia false
 gamerule doWardenSpawning true
 gamerule doTraderSpawning true
