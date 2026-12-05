@@ -10,6 +10,5 @@ scoreboard players reset @s[scores={MP=..0}] CoolTickCounter
 tag @s add ShowVote
 ### ログイン時のメッセージ表示を待機
 tag @s add LoginMessage
-# function core:login/schedule
-schedule function core:login/schedule 5s append
-forceload add -2740 -361 -2740 -361
+schedule function core:login/schedule 3s append
+say 1

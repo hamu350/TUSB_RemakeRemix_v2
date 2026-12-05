@@ -11,3 +11,5 @@ execute if data storage tusb_remake: settings{is_sightseeing:true} run tellraw @
 tag @a[tag=LoginMessage] add Pray
 
 tag @a[tag=LoginMessage] remove LoginMessage
+
+function player_manager:show_text/login
