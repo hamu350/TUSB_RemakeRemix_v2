@@ -347,8 +347,8 @@ scoreboard objectives add TocultInvalid dummy
 # 煉獄マグマ無効score
 scoreboard objectives add PurgatoryInvalid dummy
 
-# 必要経験値減少係数
-scoreboard objectives add ExpReduce dummy
+# ワールド進行度
+scoreboard objectives add Progress dummy
 
 # シュルカーボックス
 execute in overworld run forceload add 3500 3500 3500 3500

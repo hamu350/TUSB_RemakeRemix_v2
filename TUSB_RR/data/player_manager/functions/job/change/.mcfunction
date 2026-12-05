@@ -1,10 +1,5 @@
 #> player_manager:job/change/
 # 職業変更の処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
-
-### 今のデータをセーブ
-function player_manager:job/save/
 
 ### 職業変更
 ## 剣士
@@ -29,4 +24,4 @@ execute unless data storage tusb_remake: {_:0} run scoreboard players set @s Job
 clear @s minecraft:paper{JobChange:true}
 
 ### 新しい職業のデータをロード
-function player_manager:job/load/
+function player_manager:job/change/reset

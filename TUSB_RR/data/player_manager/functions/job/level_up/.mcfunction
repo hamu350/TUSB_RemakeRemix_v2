@@ -35,8 +35,7 @@
 
 # レベル49までと、レベル50になりたての場合、新しいスキル取得メッセージを表示
     execute if entity @s[scores={Level=1..100,NextExp=..499}] run function skill:set_display/learn/
-# 体力を設定
-    function player_manager:health/set_max
+# 体力を回復
     effect give @s instant_health 1 6 true
 # 次の経験値の設定
     scoreboard players operation @s NextExp = @s Level

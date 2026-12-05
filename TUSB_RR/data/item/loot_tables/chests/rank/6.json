@@ -10,7 +10,10 @@
                     "functions": [
                         {
                             "function": "minecraft:set_count",
-                            "count": 6
+                            "count": {
+                                "min": 6,
+                                "max": 6
+                            }
                         }
                     ]
                 }

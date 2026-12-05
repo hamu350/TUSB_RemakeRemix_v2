@@ -41,18 +41,8 @@ execute in minecraft:overworld if block 3 77 87 minecraft:end_portal_frame[eye=t
 ### 交易島だった場合、祈りを解禁
 execute in minecraft:overworld if block -70 15 32 minecraft:end_portal_frame[eye=true] run function world_manager:area/conquer/traders_island
 
-# 15島攻略した場合の処理
-execute if data storage tusb_remake: conquer.count{total:15} as @a run tellraw @a {"translate": "テーブルマウンテンに行けるようになった！","color": "green"}
-
-# 20島攻略した場合の処理
-execute if data storage tusb_remake: conquer.count{total:20} as @a run tellraw @a {"translate": "EXドメインにて周回ボス戦ができるようになりました！","color": "yellow"}
-
-# 50島攻略した場合の処理
-execute if data storage tusb_remake: conquer.count{total:50} positioned -2720 9 122 run forceload add ~ ~ ~ ~
-execute if data storage tusb_remake: conquer.count{total:50} run schedule function world_manager:area/conquer/island_complete_50 1t
-
-# 80島攻略した場合の処理
-execute if data storage tusb_remake: conquer.count{total:80} as @a run function world_manager:area/conquer/island_complete_80
-
 ### ハードコアモードだった場合全員を復活
 execute if data storage tusb_remake: settings{hardcore:true} as @a[tag=death] run function core:hard_core_mode/respawn
+
+# 進行度に応じて体力を設定
+    function player_manager:health/set_max
