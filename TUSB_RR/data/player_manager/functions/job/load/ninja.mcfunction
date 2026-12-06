@@ -5,5 +5,7 @@
 playsound minecraft:entity.firework_rocket.large_blast_far master @a[distance=..16] ~ ~ ~ 1 0.7 0
 particle minecraft:explosion ~ ~1 ~ 1 1 1 0.1 200 force
 
+scoreboard players set @s Job 2
+
 title @s times 10 50 20
 title @s title {"text":"= 忍者 =","color":"dark_green"}
