@@ -31,7 +31,7 @@ setblock -2990 71 -41 light_weighted_pressure_plate
 setblock -2983 70 -41 minecraft:warped_sign[rotation=4]{GlowingText: 0b, Color: "black", Text4: '{"bold":true,"color":"red","text":"持ち帰れません"}', x: -2983, Text3: '{"bold":true,"color":"red","text":"※アイテムは"}', y: 70, Text2: '{"bold":true,"color":"#FFFFFF","text":"帰還"}', z: -41, Text1: '{"text":""}', id: "minecraft:sign"}
 
 # 敵消し
-execute as @e[type=armor_stand,tag=Boss_MarkerC] at @s run tag @e[distance=..60,tag=Enemy] add Garbage
+execute as @e[type=armor_stand,tag=Boss_Marker.C] at @s run tag @e[distance=..60,tag=Enemy] add Garbage
 
 # 報酬配置
 function mob_manager:boss/game_master/bossdefeat/reward

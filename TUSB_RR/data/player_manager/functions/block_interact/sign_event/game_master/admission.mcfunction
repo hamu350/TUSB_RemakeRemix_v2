@@ -25,5 +25,5 @@ execute unless data storage tusb_remake: game_master{battle:1b} if score _ TUSB 
 execute if data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 if entity @p[tag=GameMasterBattle] run tp @p -2985 70 -41 90 00
 
 # 敵、アイテム削除
-execute unless data storage tusb_remake: game_master{battle:1b} as @e[type=armor_stand,tag=Boss_MarkerC] at @s run tag @e[tag=Enemy,distance=..60] add Garbage
-execute unless data storage tusb_remake: game_master{battle:1b} as @e[type=armor_stand,tag=Boss_MarkerC] at @s run kill @e[type=item,distance=..60]
+execute unless data storage tusb_remake: game_master{battle:1b} as @e[type=armor_stand,tag=Boss_Marker.C] at @s run tag @e[tag=Enemy,distance=..60] add Garbage
+execute unless data storage tusb_remake: game_master{battle:1b} as @e[type=armor_stand,tag=Boss_Marker.C] at @s run kill @e[type=item,distance=..60]

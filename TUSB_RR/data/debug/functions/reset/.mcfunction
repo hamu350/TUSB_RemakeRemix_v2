@@ -265,7 +265,7 @@ scoreboard players reset * tlmode
 data remove storage tusb_remake: settings.time_limit
 
 ### インフィニティボスメイクアップ
-scoreboard players reset * MakeupTickB
+scoreboard players reset * MakeupTick.B
 
 ### インフィニティボス報酬の数
 scoreboard players reset * infinity_boss.reward

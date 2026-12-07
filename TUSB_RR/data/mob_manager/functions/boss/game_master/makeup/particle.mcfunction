@@ -1,8 +1,6 @@
 #> mob_manager:boss/newstar_king/makeup/particle1
 #
-#> 魔法陣 mob_manager:boss/newstar_king/makeup/summonが実行されるまで表示しつづけたい
-#> 魔法陣回転は実行者がくるくる回ればそれにつられて動くんですかね
-#> 実行タイミングはmob_manager:boss/newstar_king/makeup/soundの音が終わったぐらい
+#
 
 # 円
 particle dust 0.5 0 0 0.75 ^-0.0 ^0.0 ^2.0 0 0 0 0 1 force @a[distance=..32]

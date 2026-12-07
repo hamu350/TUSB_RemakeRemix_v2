@@ -4,7 +4,7 @@
 #> タイトル表示とかボスsummonと同時でいいんじゃないかな
 #
 #> カウントストップ
-scoreboard players reset Count MakeupTickB
+scoreboard players reset Count MakeupTick.B
 
 #> タイトル表示
 title @a[distance=..32] times 10 60 20

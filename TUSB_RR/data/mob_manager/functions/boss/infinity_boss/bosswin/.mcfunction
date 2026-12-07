@@ -8,8 +8,8 @@ schedule clear mob_manager:boss/infinity_boss/schedule
 bossbar set infinity_boss visible false
 
 # 敵、アイテム削除
-execute at @e[type=armor_stand,tag=Boss_MarkerB] run kill @e[tag=Enemy,distance=..25]
-execute at @e[type=armor_stand,tag=Boss_MarkerB] run kill @e[type=item,distance=..25]
+execute at @e[type=armor_stand,tag=Boss_Marker.B] run kill @e[tag=Enemy,distance=..25]
+execute at @e[type=armor_stand,tag=Boss_Marker.B] run kill @e[type=item,distance=..25]
 
 # タグ外し
 tag @a remove InfinityBossBattle

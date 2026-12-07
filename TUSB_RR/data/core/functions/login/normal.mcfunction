@@ -11,4 +11,3 @@ tag @s add ShowVote
 ### ログイン時のメッセージ表示を待機
 tag @s add LoginMessage
 schedule function core:login/schedule 3s append
-say 1

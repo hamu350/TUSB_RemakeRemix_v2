@@ -22,8 +22,8 @@
     execute as @s[type=shulker_bullet] at @s run effect give @e[distance=..5,type=minecraft:shulker,sort=nearest,limit=1] minecraft:wither 1 1 true
 
 # スポナーのタイプは２種類(時間で消える or 地面に付くと消える)
-    tag @s[type=minecraft:spawner_minecart,nbt=!{PortalCooldown:0}] add CooldownRequired
-    tag @s[type=minecraft:spawner_minecart,tag=!CooldownRequired] add FloatingRequired
+    tag @s[type=minecraft:spawner_minecart,nbt=!{PortalCooldown:0},tag=!AiUtilSpawner] add CooldownRequired
+    tag @s[type=minecraft:spawner_minecart,tag=!CooldownRequired,tag=!AiUtilSpawner] add FloatingRequired
 
 # 自然発生した村人は、特定のアイテムしか売ってくれない
     execute as @s[type=villager,nbt={VillagerData:{level:1}}] run data merge entity @s {VillagerData:{profession:"minecraft:shepherd",level:5},Offers:{Recipes:[{maxUses:7,buy:{id:"minecraft:white_wool",Count:22b},sell:{id:"minecraft:emerald",Count:1b},uses:0,rewardExp:1b},{maxUses:7,buy:{id:"minecraft:emerald",Count:4b},sell:{id:"minecraft:shears",Count:1b},uses:0,rewardExp:1b}]}}
