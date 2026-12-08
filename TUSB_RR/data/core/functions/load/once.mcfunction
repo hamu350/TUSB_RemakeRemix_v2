@@ -356,10 +356,6 @@ execute in the_nether run forceload add 3500 3500 3500 3500
 execute in the_end run forceload add 3500 3500 3500 3500
 schedule function core:load/set_shulker_box 1t
 
-# Boss_Marker.Aexecute in overworld run forceload add -2769 -280 -2769 -280
-execute in overworld run forceload add -2986 -41 -2986 -41
-function core:load/marker_summon
-
 # 定数設定
 function core:load/define_const
 

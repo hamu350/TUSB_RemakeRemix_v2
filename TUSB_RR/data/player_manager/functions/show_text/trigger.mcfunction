@@ -20,16 +20,16 @@ execute unless score @s SkillSetting matches 0 run function player_manager:show_
 
 # シフトメニュー
 # 情報トリガー
-execute if score @s ShowMenu matches 1 run function player_manager:show_text/sneak_menu/data/list
+execute if score @s ShowMenu matches 11 run function player_manager:show_text/sneak_menu/data/list
 
 # 統計トリガー
-execute if score @s ShowMenu matches 10 run function player_manager:show_text/sneak_menu/data/statistics
+execute if score @s ShowMenu matches 12 run function player_manager:show_text/sneak_menu/data/statistics
 
 # 攻略率トリガー
-execute if score @s ShowMenu matches 11 run function player_manager:show_text/sneak_menu/data/conquer
+execute if score @s ShowMenu matches 13 run function player_manager:show_text/sneak_menu/data/conquer
 
 # ステータストリガー
-execute if score @s ShowMenu matches 12 run function player_manager:show_text/sneak_menu/data/status
+execute if score @s ShowMenu matches 14 run function player_manager:show_text/sneak_menu/data/status
 
 # 設定画面再表示
 execute if score @s ShowMenu matches 1.. run function player_manager:show_text/sneak_menu/show

@@ -3,11 +3,6 @@
 ### Copyright © 2022 赤石愛
 ### This software is released under the MIT License, see LICENSE.
 
-### まずは今の職業データをセーブ
-function player_manager:job/save/
-### 表示するデータを読み込む
-data modify storage tusb_remake: JobData set from storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB.JobData
-
 data modify storage tusb_remake: JobData.Job set value '{"text":"不明","color":"dark_red","bold":"true","underlined":"true"}'
 execute if score @s Job matches 1 run data modify storage tusb_remake: JobData.Job set value '{"text":"剣士","color":"blue","bold":"true"}'
 execute if score @s Job matches 2 run data modify storage tusb_remake: JobData.Job set value '{"text":"忍者","color":"dark_green","bold":"true"}'

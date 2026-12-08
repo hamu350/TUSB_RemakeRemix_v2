@@ -1,7 +1,7 @@
 ブロックスポナーの設置の仕方
 トロッコスポナーを出したかったらset_spawner/readme.txtを見てね
 
-debug:set_spawnerというstorageに要素を代用してどうこうします
+debug:set_cart_spawnerというstorageに要素を代用してどうこうします
 
 自分にDebugIdというscoreを設定しておいてください。他の人と被らないように
 

@@ -6,4 +6,4 @@
 
 tellraw @s [{"translate":"= メニュー ="}]
 scoreboard players enable @s ShowMenu
-function player_manager:show_text/sneak_menu/show
+scoreboard players set @s ShowMenu 1

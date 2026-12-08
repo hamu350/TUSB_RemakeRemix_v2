@@ -26,4 +26,4 @@ execute if data storage tusb_remake: settings{toculting:1b} if data storage tusb
 execute unless data storage tusb_remake: infinity_boss{battle:1b} if score _ TUSB matches ..20 run tp @p -2774 225 -280
 
 # 関係者なので入場可能
-execute if data storage tusb_remake: infinity_boss{battle:1b} if score _ TUSB matches ..20 if entity @p[tag=InfinityBossBattle] run tp @p -2774 225 -280
+execute if data storage tusb_remake: infinity_boss{battle:1b} if score _ TUSB matches ..20 if entity @p[tag=InfinityBossBattle] run tp @p -2784 225 -280

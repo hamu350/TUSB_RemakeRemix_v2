@@ -13,10 +13,10 @@ data modify storage tusb_remake: infinity_boss.battle set value 1b
 execute as @e[type=armor_stand,tag=Boss_Marker.B] at @s run tag @a[distance=..20] add InfinityBossBattle
 
 # ボスボタン除去
-setblock -2976 221 -41 air
+setblock -2986 221 -41 air
 
 # 帰還看板除去
-setblock -2971 220 -41 air
+setblock -2981 220 -41 air
 
 # 報酬量設定
 scoreboard players reset _ infinity_boss.reward

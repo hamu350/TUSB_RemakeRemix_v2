@@ -1,4 +1,4 @@
-#> debug:set_spawner
+#> debug:set_cart_spawner
 
 function #oh_my_dat:please
 
