@@ -1,7 +1,6 @@
 #> world_manager:area/move/check_item/
 # エリア移動した時のアイテム持ち込み判定
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### エリア処理持ち込み判定 BringItemError 
 scoreboard players set @s[tag=IgnoreEnderChest] EnderChestOpened 0

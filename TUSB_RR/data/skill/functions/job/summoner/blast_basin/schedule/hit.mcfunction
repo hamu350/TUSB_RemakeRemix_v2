@@ -1,7 +1,6 @@
 #> skill:job/summoner/blast_basin/schedule/hit
 # きらきらタライが当たった時
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 演出
 particle minecraft:explosion_emitter ~ ~ ~ 0 0 0 0 1 force

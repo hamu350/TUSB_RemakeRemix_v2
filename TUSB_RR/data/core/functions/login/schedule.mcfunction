@@ -1,7 +1,6 @@
 #> core:login/schedule
 # ログイン時にエラーがない場合の処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### もし職業があれば、現在のスキル設定を表示
 execute as @a[tag=LoginMessage,scores={Job=1..}] run function player_manager:show_text/skill

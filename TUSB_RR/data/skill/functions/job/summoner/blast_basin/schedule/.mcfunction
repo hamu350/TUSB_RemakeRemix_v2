@@ -1,7 +1,6 @@
 #> skill:job/summoner/blast_basin/schedule/
 ### きらきらタライが飛んでいるときの処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 data modify storage tusb_remake: _ set value false
 ### 爆発威力４⇨半径８、威力１６、おまけして２０

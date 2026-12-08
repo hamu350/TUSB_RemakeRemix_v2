@@ -1,7 +1,6 @@
 #> skill:trigger/projectile/hit
 # 飛んでるのが当たった敵
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 #真空斬りHIT処理
 execute if score @s PotentialSkill matches 1220..1229 run function skill:job/knight/shinku_giri/hit

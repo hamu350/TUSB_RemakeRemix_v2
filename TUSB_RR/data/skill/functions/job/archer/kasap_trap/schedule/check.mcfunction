@@ -1,7 +1,6 @@
 #> skill:job/archer/kasap_trap/schedule/check
 ### ルカナントラップの効果判定
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 変更点: 半径5mから3mへ、それに伴いパーティクルの位置を変更
 

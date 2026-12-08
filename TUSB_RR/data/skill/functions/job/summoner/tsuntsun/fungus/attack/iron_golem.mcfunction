@@ -1,7 +1,6 @@
 #> skill:job/summoner/tsuntsun/fungus/attack/iron_golem
 # アイアンゴーレムによる攻撃をかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound entity.wither.hurt master @a[distance=..32] ~ ~ ~ 2 1.21 0.1
 particle minecraft:block minecraft:magenta_stained_glass ~ ~0.5 ~ 1 0.2 1 0.1 30 force @a[distance=..32]

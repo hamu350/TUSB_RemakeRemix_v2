@@ -1,7 +1,6 @@
 #> player_manager:block_interact/sign_event/return_from_table/
 # テーブルマウンテンの帰還するやつ
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 戻る前の演出
 playsound minecraft:entity.ender_dragon.hurt master @a ~ ~ ~ 10 1.9 1

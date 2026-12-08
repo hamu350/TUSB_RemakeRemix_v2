@@ -1,7 +1,6 @@
 #> skill:job/white_mage/flower_gift/schedule/fly
 ### フラワーギフトが飛んでいる演出
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 音がかわいくなくなったので変更
 # playsound minecraft:entity.shulker_bullet.hit master @a[distance=..32] ~ ~ ~ 2 2 0

@@ -1,7 +1,6 @@
 #> skill:job/knight/tactical_heal/
 # タクティカルヒールを発動させる(104X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound entity.experience_orb.pickup master @s[distance=..16] ~ ~ ~ 1 0.5 0
 particle note ~ ~1 ~ 0.5 0.5 0.5 1 30 force

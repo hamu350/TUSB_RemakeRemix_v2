@@ -1,7 +1,6 @@
 #> world_manager:event/rank/cause
 # イベント発生
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 嫌な予感が発生するプレイヤーを設定する
 tag @a add CauseEvent

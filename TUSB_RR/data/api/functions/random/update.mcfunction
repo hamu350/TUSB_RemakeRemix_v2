@@ -1,7 +1,6 @@
 #> api:random/update
 # 乱数更新
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute unless score @s RndMWC matches -2147483648..2147483647 run function api:random/reset
 

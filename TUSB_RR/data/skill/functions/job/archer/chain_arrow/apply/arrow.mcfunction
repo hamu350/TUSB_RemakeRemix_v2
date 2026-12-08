@@ -1,7 +1,6 @@
 #> skill:job/archer/chain_arrow/apply/arrow
 ### 矢をチェインアローにする
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### damage * 100 + 10000
 execute store result score @s ProjectileSkill run data get entity @s damage 100

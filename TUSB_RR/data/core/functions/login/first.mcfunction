@@ -1,7 +1,6 @@
 #> core:login/first
 # 初回ログイン時にだけする処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 最初は通常世界にいることにする -> 最初にクラウディアに出てくると、タイトルが表示される
 scoreboard players add @s USBDimension 0

@@ -1,7 +1,6 @@
 #> skill:change/knight
 # 剣士のスキルのレベルチェック
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 剣士なので、剣士のものをコピーしてくる
 data modify storage tusb_remake: change_skill_table set value {}

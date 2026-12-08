@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/hell_climb/start
 # ヘルクライム
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### スタートの時
 execute in minecraft:the_nether run fill -354 57 1297 -351 158 1300 minecraft:air replace #minecraft:sand

@@ -1,7 +1,6 @@
 #> player_manager:block_interact/sign_event/gullivers_land/cannon_launch
 # ガリバー大砲の発射
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound block.end_gateway.spawn master @a[distance=..32] -35 71 762 3 1.4 1
 particle explosion_emitter -35 71 762 0 1 0 0 5 force

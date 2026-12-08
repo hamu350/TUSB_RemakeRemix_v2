@@ -1,7 +1,6 @@
 #> skill:job/knight/majin_giri/apply
 ### 魔人斬りで対象を斬る
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.zombie.break_wooden_door master @a[distance=..16] ~ ~ ~ 0.4 0.8 0
 particle item minecraft:popped_chorus_fruit ~ ~1.5 ~ 0 0 0 0.2 30 force @a[distance=..64]

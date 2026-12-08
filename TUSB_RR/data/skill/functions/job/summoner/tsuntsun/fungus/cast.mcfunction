@@ -1,7 +1,6 @@
 #> skill:job/summoner/tsuntsun/fungus/cast
 # つんつんを詠唱(624X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### スノーゴーレム
 ### 石をなげる(ダメージ)

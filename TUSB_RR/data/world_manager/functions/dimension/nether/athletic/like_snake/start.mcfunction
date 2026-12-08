@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/like_snake/start
 # スピードラン開始
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 即時リセット
 fill -376 87 1089 -353 78 1112 minecraft:air

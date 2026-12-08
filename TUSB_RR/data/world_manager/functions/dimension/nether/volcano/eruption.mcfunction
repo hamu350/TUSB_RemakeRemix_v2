@@ -1,7 +1,6 @@
 #> player_manager:volcano/eruption
 # ネザーでネザーラックを壊すと噴火
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 火山が怒って噴火する～！
 playsound minecraft:entity.blaze.ambient master @a[distance=..16] ~ ~ ~ 0.5 0.5

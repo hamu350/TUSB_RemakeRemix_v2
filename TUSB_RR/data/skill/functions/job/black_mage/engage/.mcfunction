@@ -1,7 +1,6 @@
 #> skill:job/black_mage/engage/
 # マジックシールドを発動させる(506X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.illusioner.prepare_blindness master @a[distance=..16] ~ ~ ~ 0.5 0.5 0
 particle minecraft:enchant ~ ~1 ~ 0.5 0.5 0.5 0.1 50 force

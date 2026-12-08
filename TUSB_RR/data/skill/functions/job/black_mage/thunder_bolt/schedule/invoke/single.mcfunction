@@ -1,7 +1,6 @@
 #> skill:job/black_mage/thunder_bolt/schedule/invoke/single
 # サンダーボルトの範囲をテスト
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 変更点: 単体を対象とするのではなく、2体に対してダメージを与えるように
 

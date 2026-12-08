@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/like_snake/schedule
 # スピードラン
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 ### スケジュール
 
 execute as 0-0-4-0-6 at @s positioned ~ ~0.4375 ~ run setblock ~ ~27 ~ minecraft:quartz_block keep

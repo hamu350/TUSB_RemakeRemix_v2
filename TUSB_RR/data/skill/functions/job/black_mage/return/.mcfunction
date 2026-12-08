@@ -1,7 +1,6 @@
 #> skill:job/black_mage/return/
 # ルーラを発動させる(507X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 一回ライトブロックがあったら空気に置き換え
 execute store success storage tusb_remake: test byte 1 run fill ~ 320 ~ ~ 320 ~ air replace light

@@ -1,7 +1,6 @@
 #> skill:job/summoner/tsuntsun/fungus/attack/snow_golem
 # スノーゴーレムによる攻撃をかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 雪玉を出す
 execute anchored eyes positioned ^ ^ ^1 anchored feet run summon minecraft:snowball ~ ~ ~ {Fire:2s,Tags:[TsuntsunSnowball,Projectile,FlyingObject,Driftable,TypeChecked],NoGravity:true,Item:{id:"minecraft:cobblestone",Count:1b}}

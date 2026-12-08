@@ -1,7 +1,6 @@
 #> world_manager:dimension/purgatory/boss/clear
 # ネザーボスの攻撃タイミングの確認
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # ##* ネザーボス用エンティティ
 # summon minecraft:armor_stand -1871 42 -113 {Passengers:[{id:"minecraft:end_crystal",Invulnerable:true,ShowBottom:false,BeamTarget:{X:-1871,Y:42,Z:-113}}],UUID:[I;0,1,0,5],Marker:true,Small:true,Invisible:true,Invulnerable:true,NoGravity:true,NoBasePlate:true,DisabledSlots:31,Tags:[RightEyeBeam,SystemEntity]}

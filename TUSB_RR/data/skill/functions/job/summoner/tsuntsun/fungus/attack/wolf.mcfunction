@@ -1,7 +1,6 @@
 #> skill:job/summoner/tsuntsun/fungus/attack/wolf
 # ウルフによる攻撃をかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 突進モーション代入
 data modify storage math: in set from entity @s Rotation

@@ -1,7 +1,6 @@
 #> skill:job/black_mage/ice_storm/apply/
 ### 雪玉をアイスストームにする
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute as @e[distance=0,type=snowball,limit=1] run function skill:job/black_mage/ice_storm/apply/snowball
 

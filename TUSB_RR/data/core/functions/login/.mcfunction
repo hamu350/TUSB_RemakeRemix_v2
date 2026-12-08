@@ -1,7 +1,6 @@
 #> core:login/
 # ログイン時に毎回する処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### サーバープロパティ間違ってる時のために、難易度ハードにする
 difficulty hard

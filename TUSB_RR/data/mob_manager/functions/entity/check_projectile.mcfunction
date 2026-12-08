@@ -1,7 +1,6 @@
 #> mob_manager:entity/check_projectile
 # 飛んでいるエンティティが動かなくなったら消す
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## 飛んでるエンティティのストレージ
 function #oh_my_dat:please

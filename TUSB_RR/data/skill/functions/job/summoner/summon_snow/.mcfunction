@@ -1,7 +1,6 @@
 #> skill:job/summoner/summon_snow/
 # スノーを召喚(6000)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 変更点: 3分で消える
 

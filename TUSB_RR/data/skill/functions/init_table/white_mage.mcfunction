@@ -1,7 +1,6 @@
 #> skill:init_table/white_mage
 ## スキルテーブルを設定
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 白魔導士
 #白魔導士 - サポート

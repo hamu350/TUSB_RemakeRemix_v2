@@ -1,7 +1,6 @@
 #> skill:job/archer/wild_healing/apply
 ### ワイルドヒーリングの発動
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.player.levelup master @a[distance=..16] ~ ~ ~ 1 1.9 0
 particle minecraft:heart ~ ~1 ~ 0.5 0.5 0.5 0 30 force

@@ -1,7 +1,6 @@
 #> skill:job/summoner/summon_super_dragon/
 # スーパードラゴンを召喚(6030)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 演出
 playsound minecraft:entity.horse.gallop master @a[distance=..16] ~ ~ ~ 1 0.5 0

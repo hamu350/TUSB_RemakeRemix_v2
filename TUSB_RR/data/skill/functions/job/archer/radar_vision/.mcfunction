@@ -1,7 +1,6 @@
 #> skill:job/archer/radar_vision/
 # レーダーヴィジョン発動(305X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### レーダーヴィジョン状態であることを設定
 tag @s add RadarVision

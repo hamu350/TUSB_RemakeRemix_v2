@@ -1,7 +1,6 @@
 #> skill:job/summoner/summon_ender_chest/place
 # エンダーチェストを召喚
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 setblock ~ ~ ~ minecraft:ender_chest keep
 

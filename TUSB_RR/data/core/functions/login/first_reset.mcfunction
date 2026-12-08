@@ -1,7 +1,6 @@
 #> core:login/first_reset
 # 初回ログイン時の安全なリセット
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 scoreboard players set @s Job 0
 scoreboard players set @s HP 20
@@ -41,8 +40,6 @@ effect give @s minecraft:absorption 1 0 true
 scoreboard players set @s LeaveGame 1
 
 # 追加
-
-# タイマーtag付与
 tag @s add Timer
 
 # スコアの設定

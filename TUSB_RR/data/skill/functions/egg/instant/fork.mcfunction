@@ -1,7 +1,6 @@
 #> skill:egg/instant/fork
 # 即時スキル発動
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### ActivatedSkillに合わせてスキルを実行
 execute if score @s ActivatedSkill matches 1000..1009 at @s run function skill:job/knight/phalanx/

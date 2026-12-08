@@ -1,7 +1,6 @@
 #> mob_manager:gimmic/skill/shinen/abyss_seduce/continue
 # 深淵様のスキル
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 効果をかける
 effect give @s minecraft:jump_boost 2 248 true

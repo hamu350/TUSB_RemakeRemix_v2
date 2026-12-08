@@ -1,7 +1,6 @@
 #> skill:job/archer/ghast_cannon/shoot
 # ガストキャノンを発動(325X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ###
 scoreboard players operation @s ActivatedSkill = @s CurrentMode

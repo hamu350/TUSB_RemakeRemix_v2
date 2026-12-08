@@ -1,7 +1,6 @@
 #> skill:init_table/knight
 ## スキルテーブルを設定
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 剣士
 # data modify storage tusb_remake: _.0 set value {name:["ファランクス","ファランクスⅡ","ファランクスⅢ","ファランクスⅣ"],level:[1,15,30,45],cost:20,description:[["自身の防御力を僅かに上昇させる。"]],duration:[60],sneak:{description:[["範囲内のプレイヤーの防御力を僅かに上昇させる。"]],range:[10]}}

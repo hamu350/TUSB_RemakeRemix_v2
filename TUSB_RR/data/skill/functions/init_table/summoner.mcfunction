@@ -1,7 +1,6 @@
 #> skill:init_table/summoner
 ## スキルテーブルを設定
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 召喚士
 # data modify storage tusb_remake: _.0 set value {name:["サモンP：スノー"],level:[5],cost:25,description:[["スノーゴーレム(ペット)を召喚する。","HP：✮✮✮✩✩","攻：✩✩✩✩✩","防：✮✮✩✩✩","特性：爆発耐性","支援：採掘速度上昇"]]}

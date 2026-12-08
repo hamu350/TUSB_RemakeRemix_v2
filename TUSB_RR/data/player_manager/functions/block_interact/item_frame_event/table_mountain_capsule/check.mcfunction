@@ -1,7 +1,6 @@
 #> player_manager:block_interact/item_frame_event/table_mountain_capsule/check
 # ガチャガチャ回した
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### エメラルドブロックだった時
 ### 回転を記録

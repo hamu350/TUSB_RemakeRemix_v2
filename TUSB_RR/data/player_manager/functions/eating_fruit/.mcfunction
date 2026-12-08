@@ -1,7 +1,6 @@
 #> player_manager:eating_fruit/
 # コーラスフルーツを食べた時
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 me 「この果物、虫はいってるうううううう！！！」
 

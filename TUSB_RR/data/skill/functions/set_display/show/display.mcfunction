@@ -1,7 +1,6 @@
 #> skill:set_display/show/display
 # スキル名称の表示
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 data remove storage tusb_remake: skill_name
 execute if entity @s[scores={ShowSkill=1000..1999}] run function skill:set_display/show/knight

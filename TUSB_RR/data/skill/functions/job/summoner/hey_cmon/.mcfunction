@@ -1,7 +1,6 @@
 #> skill:job/summoner/hey_cmon/
 # ヘイカモン(6020)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.enderman.teleport master @a[distance=..32] ~ ~ ~ 2 1.4 0
 

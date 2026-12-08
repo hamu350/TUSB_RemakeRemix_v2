@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/speed_run/start
 # スピードラン開始
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### スタート
 ## 前の段階の

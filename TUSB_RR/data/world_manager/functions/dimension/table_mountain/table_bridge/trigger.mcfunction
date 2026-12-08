@@ -1,7 +1,6 @@
 #> world_manager:dimension/table_mountain/table_bridge/trigger
 # テーブルマウンテンの橋でゾンビさんたちが湧くようにする
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute positioned ~ 18 ~ run function world_manager:dimension/table_mountain/table_bridge/modify
 execute positioned ~ 19 ~ run function world_manager:dimension/table_mountain/table_bridge/modify

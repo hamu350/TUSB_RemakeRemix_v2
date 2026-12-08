@@ -1,7 +1,6 @@
 #> player_manager:block_interact/sign_event/extra_hint/
 # エクストラドメインのヒント看板
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 tellraw @s {"text":"～このチェストの鍵のヒント～","color":"white","bold":true,"underlined":true}
 playsound entity.experience_orb.pickup master @s ~ ~ ~ 1 0.5 0

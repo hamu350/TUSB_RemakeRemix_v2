@@ -1,7 +1,6 @@
 #> skill:job/ninja/choyaku/jump
 #
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound entity.ender_dragon.flap master @a[distance=..16] ~ ~ ~ 8 0.8 0
 particle explosion ~ ~ ~ 2.0 0 2.0 0 30 force

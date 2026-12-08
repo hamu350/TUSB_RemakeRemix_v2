@@ -1,7 +1,6 @@
 #> world_manager:dimension/purgatory/boss/attack_chance
 # ネザーボスもアタックチャーンス！！！
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## ボスのカウントをリセットするよ！
 ## 1 -> ............................. ->  46

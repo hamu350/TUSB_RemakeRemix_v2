@@ -1,7 +1,6 @@
 #> skill:job/archer/wild_cooking/
 # ワイルドクッキング発動(303X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 料理をしたフラグをリセット
 data modify storage tusb_remake: cooked_state set value "none"

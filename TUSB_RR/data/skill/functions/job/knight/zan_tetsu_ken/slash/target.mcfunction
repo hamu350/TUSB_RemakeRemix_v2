@@ -1,7 +1,6 @@
 #> skill:job/knight/zan_tetsu_ken/slash/target
 # 斬鉄剣で斬られる
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### ダメージを与える
 data modify storage score_damage: Argument set value {Damage:650.00,DamageType:"Projectile"}

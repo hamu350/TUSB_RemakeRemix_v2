@@ -1,7 +1,6 @@
 #> skill:job/white_mage/raise/
 # レイズを発動させる(405X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 me はレイズを唱えた。
 tag @s add ReRaise

@@ -1,7 +1,6 @@
 #> skill:job/black_mage/return/apply
 # ルーラを範囲でかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### メッセージ
 tellraw @a {"translate":"%1$sにルーラの効果がかかった。","color":"green","with":[{"selector":"@a[distance=..10,gamemode=!spectator,scores={Job=1..}]"}]}

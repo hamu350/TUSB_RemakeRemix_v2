@@ -1,7 +1,6 @@
 #> world_manager:dimension/purgatory/boss/lightning_bolt/schedule
 # ライトニングボルト
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute as 0-0-1-0-4 at @s run spreadplayers ~-10 ~41 0 9 under 255 false @e[distance=..1,tag=FrontWaterBolt,limit=1]
 execute as 0-0-1-0-7 at @s positioned ~ 22 ~ run summon lightning_bolt

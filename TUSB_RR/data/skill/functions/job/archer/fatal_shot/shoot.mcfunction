@@ -1,7 +1,6 @@
 #> skill:job/archer/fatal_shot/shoot
 # フェイタルショットを発動(326X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ###
 scoreboard players operation @s ActivatedSkill = @s CurrentMode

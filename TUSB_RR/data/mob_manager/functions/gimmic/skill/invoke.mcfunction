@@ -1,7 +1,6 @@
 #> mob_manager:gimmic/skill/invoke
 # 敵のスキルやつ
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### もしも大きいすぎてもいいように0-19にする
 scoreboard players set _ TUSB 20

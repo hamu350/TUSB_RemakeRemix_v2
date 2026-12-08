@@ -1,7 +1,6 @@
 #> skill:check_mp/sneak
 #
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 scoreboard players set _ TUSB 3
 execute if score @s ActivatedSkill matches 1000..1009 run scoreboard players operation @s MPConsumption *= _ TUSB

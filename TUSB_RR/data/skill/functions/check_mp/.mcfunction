@@ -1,7 +1,6 @@
 #> skill:check_mp/
 ## チュートリアルの残りの看板の設定
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### スニーク
 execute if predicate player_manager:is_sneaking run function skill:check_mp/sneak

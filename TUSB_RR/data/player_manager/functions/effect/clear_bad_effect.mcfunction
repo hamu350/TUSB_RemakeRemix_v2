@@ -1,7 +1,6 @@
 #> player_manager:effect/clear_bad_effect
 # 悪い効果を消す
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # execute store result score _ TUSB run data get storage tusb_remake: ActiveEffects[{Id:1}].Amplifier
 # execute unless score _ TUSB matches 0..127 run effect clear @s minecraft:speed

@@ -1,7 +1,6 @@
 #> skill:job/white_mage/holy/apply/
 ### 雪玉をホーリーにする
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute as @e[distance=0,type=snowball,limit=1] run function skill:job/white_mage/holy/apply/snowball
 

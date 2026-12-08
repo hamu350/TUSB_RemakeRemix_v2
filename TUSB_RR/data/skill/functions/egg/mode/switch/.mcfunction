@@ -1,7 +1,6 @@
 #> skill:egg/mode/switch/
 # スキルエッグのモードを使った時
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## 1 -> 1
 execute if score @s ModeState matches 1.. run function skill:egg/mode/switch/a

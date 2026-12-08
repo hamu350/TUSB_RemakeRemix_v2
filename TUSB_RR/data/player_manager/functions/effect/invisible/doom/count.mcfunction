@@ -1,7 +1,6 @@
 #> player_manager:effect/invisible/doom/
 # 死の宣告の処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## 死の宣告
 scoreboard players remove @s DoomSecond 1

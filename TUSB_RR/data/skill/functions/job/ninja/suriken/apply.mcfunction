@@ -1,7 +1,6 @@
 #> skill:job/ninja/suriken/apply
 ### 雪玉を手裏剣にする
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 最近なげた手裏剣のリストがなければ初期化
 function #oh_my_dat:please

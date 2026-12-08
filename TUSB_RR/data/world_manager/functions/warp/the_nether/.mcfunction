@@ -1,7 +1,6 @@
 #> world_manager:warp/the_nether/
 ## ネザーでのワープをチェックして実行
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### ネザー ⇨ ネザーアスレ
 execute positioned 0 22 29 align xyz if entity @s[dx=1,dy=2,dz=0] run tp @s -407.5 52.5 879.5 -90 0

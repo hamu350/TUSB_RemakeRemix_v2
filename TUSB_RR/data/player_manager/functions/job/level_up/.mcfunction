@@ -1,7 +1,6 @@
 #> player_manager:job/level_up
 # レベルアップ
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # レベルが100以下の場合だけレベルアップ
     scoreboard players add @s[scores={Level=..99}] Level 1

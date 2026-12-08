@@ -1,7 +1,6 @@
 #> skill:job/archer/poof_trap/schedule/apply
 ### ニフラムトラップの効果をかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 確認は一度きり
 tag @s remove Poofable

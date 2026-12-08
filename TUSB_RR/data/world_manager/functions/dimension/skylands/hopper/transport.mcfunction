@@ -1,7 +1,6 @@
 #> world_manager:dimension/skylands/hopper/transport
 # ホッパー島の吸い込みギミック
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### ホッパーのカウントをリセット
 data modify storage tusb_remake: hopper_count set value 8

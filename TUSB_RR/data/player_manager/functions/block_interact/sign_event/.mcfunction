@@ -1,7 +1,6 @@
 #> player_manager:block_interact/sign_event/
 # 看板との会話処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## ハローワーク
 execute if entity @s[advancements={player_manager:block_interact/sign_event={hello_work_how_to=true}}] run function player_manager:block_interact/sign_event/hello_work/how_to

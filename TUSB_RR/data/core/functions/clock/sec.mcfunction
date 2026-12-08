@@ -1,7 +1,6 @@
 #> core:clock/sec
 # １秒毎に実行したいもの
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # マナリフレッシュ
     execute as @a[scores={ManaRefresh=0..}] run function skill:job/black_mage/mana_refresh/check

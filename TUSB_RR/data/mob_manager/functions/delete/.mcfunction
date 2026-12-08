@@ -1,7 +1,6 @@
 #> mob_manager:delete/
 # エンティティ削除処理のまとめ
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 接地削除処理(FloatingRequired)
     tag @e[tag=FloatingRequired,nbt={OnGround:true}] add Garbage

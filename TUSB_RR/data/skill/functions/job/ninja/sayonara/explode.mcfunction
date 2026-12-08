@@ -1,7 +1,6 @@
 #> skill:job/ninja/sayonara/explode
 ### サヨナラの爆発
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.firework_rocket.twinkle_far master @a ~ ~ ~ 3 0.5 0.1
 particle minecraft:lava ~ ~1 ~ 2 2 2 0.1 90 force

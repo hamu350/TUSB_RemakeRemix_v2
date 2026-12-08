@@ -1,7 +1,6 @@
 #> skill:job/black_mage/return/schedule/check
 # ルーラ待機(507X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 残り時間を求める
 scoreboard players operation _ TUSB = @s ReturnTimer

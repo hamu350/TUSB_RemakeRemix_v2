@@ -1,7 +1,6 @@
 #> player_manager:block_interact/sign_event/warp_sign/
 #
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## 看板をレッドストーンブロックに置き換える
 fill ~-6 ~-6 ~-6 ~6 ~6 ~6 minecraft:redstone_block replace #minecraft:signs{Text1:'{"text":""}',Text2:'{"bold":true,"color":"dark_aqua","text":"ワープクリスタル"}'}

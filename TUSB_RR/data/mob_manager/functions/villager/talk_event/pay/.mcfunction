@@ -1,7 +1,6 @@
 #> mob_manager:villager/talk_event/pay/
 # エメラルドの支払い
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute store result score @s ItemCount run clear @s minecraft:emerald 0
 ## お金が足りているかどうか

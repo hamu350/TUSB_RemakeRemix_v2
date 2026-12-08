@@ -1,7 +1,6 @@
 #> skill:change/archer
 # 狩人のスキルのレベルチェック
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 狩人なので、狩人のものをコピーしてくる
 data modify storage tusb_remake: change_skill_table set value {}

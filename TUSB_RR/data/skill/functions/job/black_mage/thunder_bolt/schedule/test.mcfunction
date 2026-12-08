@@ -1,7 +1,6 @@
 #> skill:job/black_mage/thunder_bolt/schedule/test
 # サンダーボルトの範囲をテスト
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 威力を設定
 execute if score @s ActivatedSkill matches 5220 run data modify storage score_damage: Argument set value {Damage:150.00,DamageType:"Projectile"}

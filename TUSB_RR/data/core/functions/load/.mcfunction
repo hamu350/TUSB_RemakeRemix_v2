@@ -1,7 +1,6 @@
 #> core:load/
 # リロード時リセット
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### システムマーカーが何で動かされたか分からないので、ロード時に初期位置にずらす
 execute in minecraft:overworld run tp 0-0-1-0-1 -1919.5 6.5 -191.5
@@ -24,5 +23,4 @@ execute in minecraft:overworld run schedule function core:load/block_settings 3s
 execute in minecraft:overworld run schedule function core:clock/sec 1s
 
 ### アップデートを確認
-# デバッグモードなら実行しない
 # execute if score Debug Settings matches 0 unless data storage tusb_remake: {settings:{version:"2.0.0"}} run function core:load/update/

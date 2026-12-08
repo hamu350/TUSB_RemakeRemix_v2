@@ -1,7 +1,6 @@
 #> world_manager:area/conquer/
 # 島攻略時の処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute if predicate world_manager:area/nether run function world_manager:area/conquer/nether
 execute if predicate world_manager:area/end run function world_manager:area/conquer/end

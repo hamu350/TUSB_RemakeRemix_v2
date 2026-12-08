@@ -1,7 +1,6 @@
 #> skill:display/translate/get_name
 ## スキルテーブルを設定
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 最初のスキル(並べ替えているので最後にある)
 execute store result score _ TUSB run data get storage tusb_remake: list[-1].level[-1]

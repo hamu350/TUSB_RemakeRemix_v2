@@ -1,7 +1,6 @@
 #> skill:job/archer/wild_cooking/chicken
 # 鶏肉を焼く
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute store result score _ TUSB run clear @s minecraft:chicken 1
 execute if score _ TUSB matches 1.. run give @s minecraft:cooked_chicken 1

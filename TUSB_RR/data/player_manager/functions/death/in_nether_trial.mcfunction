@@ -1,7 +1,6 @@
 #> player_manager:death/in_nether_trial
 # プレイヤーがネザーアスレチックで死んだとき
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### レイズの効果をかける
 tag @s add Raise

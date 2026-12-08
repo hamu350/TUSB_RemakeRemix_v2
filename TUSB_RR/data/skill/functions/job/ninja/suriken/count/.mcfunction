@@ -1,7 +1,6 @@
 #> skill:job/ninja/suriken/count/
 ### 最近投げた手裏剣をカウントする
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute as @a[tag=SurikenCount] at @s run function skill:job/ninja/suriken/count/shift
 

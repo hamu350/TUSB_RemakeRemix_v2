@@ -1,7 +1,6 @@
 #> skill:job/knight/iron_will/check_continue
 #
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### アイアンウィル１ ⇨ 1~5回
 ### アイアンウィル２ ⇨ 2~9回

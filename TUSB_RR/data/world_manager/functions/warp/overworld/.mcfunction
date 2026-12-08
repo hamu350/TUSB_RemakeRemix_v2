@@ -1,7 +1,6 @@
 #> world_manager:warp/overworld/
 ## オーバーワールドでのワープをチェックして実行
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### TODO: 本番環境なら(EGWが生きてるので)一部要らない
 

@@ -1,7 +1,6 @@
 #> skill:job/summoner/tsuntsun/carrot/apply/wolf
 # ウルフによる補助をかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.wolf.growl master @a[distance=..16] ~ ~ ~ 1 0.8 0
 particle minecraft:angry_villager ~ ~0.5 ~ 0.5 0.5 0.5 0 5 force

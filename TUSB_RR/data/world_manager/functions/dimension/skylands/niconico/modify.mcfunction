@@ -1,7 +1,6 @@
 #> world_manager:dimension/skylands/niconico/modify
 # ニコニコ島のコマンドを修正する
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 data merge block ~00 ~ ~00 {Command:"fill 107 40 3 107 41 3 minecraft:obsidian"}
 data merge block ~-1 ~ ~00 {Command:"fill 116 42 0 116 42 6 minecraft:netherrack replace minecraft:sea_lantern"}

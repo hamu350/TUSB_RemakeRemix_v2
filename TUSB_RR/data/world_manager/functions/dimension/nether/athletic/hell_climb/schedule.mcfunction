@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/hell_climb/schedule
 # ヘルクライム
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## スケジュール
 execute in minecraft:the_nether as @a[x=-363,y=57,z=1282,dx=21,dy=100,dz=19] at @s run playsound minecraft:block.note_block.harp master @s ~ ~ ~ 1 1.44 1

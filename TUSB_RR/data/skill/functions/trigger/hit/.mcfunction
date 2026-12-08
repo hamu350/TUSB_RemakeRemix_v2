@@ -1,7 +1,6 @@
 #> skill:trigger/hit/
 # 近接攻撃をした時
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 流し斬り
 execute as @s[scores={CurrentMode=1200..1209},predicate=lib:has_sword] run function skill:job/knight/nagashi_giri/hit

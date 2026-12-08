@@ -1,7 +1,6 @@
 #> skill:job/black_mage/snow/apply
 # 雪の壁を出す
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # execute rotated ~ 0 positioned ^-1.5 ^ ^1.5 run fill ~ ~ ~ ~ ~1 ~ minecraft:snow_block keep
 # execute rotated ~ 0 positioned ^-1.0 ^ ^1.5 run fill ~ ~ ~ ~ ~1 ~ minecraft:snow_block keep

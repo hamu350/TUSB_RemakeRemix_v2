@@ -1,7 +1,6 @@
 #> player_manager:custom_item/armor_stand/sign_stand
 # 看板との会話処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 謎
 # tag @s[distance=0..,tag=OverOnly] remove OverOnly

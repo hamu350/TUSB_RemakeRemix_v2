@@ -1,7 +1,6 @@
 #> world_manager:dimension/tocult_process/
 # トカルトコルデのいろんな処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## トカルトの松明処理
 tag @s[tag=!SaveTorch] add RemoveTorch

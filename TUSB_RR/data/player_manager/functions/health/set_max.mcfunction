@@ -1,7 +1,6 @@
 #> player_manager:health/set_max
 # 最大HPを設定しなおします
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 attribute @s minecraft:generic.max_health modifier remove 0-0-a1-0-1
 

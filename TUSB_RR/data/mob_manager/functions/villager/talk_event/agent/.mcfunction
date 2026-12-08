@@ -1,7 +1,6 @@
 #> mob_manager:villager/talk_event/agent/
 # エージェントとの会話
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### エージェント
 ### 最初の会話

@@ -1,7 +1,6 @@
 #> skill:trigger/projectile/check/chaser/
 # エンチェイス
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 data modify storage score_damage: Argument set value {Damage:0.00,DamageType:"Projectile"}
 execute store result storage score_damage: Argument.Damage double 0.01 run data get entity @s damage 250

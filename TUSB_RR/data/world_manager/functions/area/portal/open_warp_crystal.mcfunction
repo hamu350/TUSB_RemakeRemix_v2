@@ -1,7 +1,6 @@
 #> world_manager:area/portal/open_warp_crystal
 ## ワープクリスタルを開く
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## 地下世界
 ### キノコの山へのワープクリスタルを開くコマブロ

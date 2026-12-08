@@ -1,7 +1,6 @@
 #> skill:job/knight/decoy/
 # デコイを発動させる(103X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute if score @s ActivatedSkill matches 1030 as @e[distance=..15,type=#lib:mob,tag=Enemy] run function skill:job/knight/decoy/tp
 execute if score @s ActivatedSkill matches 1031..1039 as @e[distance=..25,type=#lib:mob,tag=Enemy] run function skill:job/knight/decoy/tp

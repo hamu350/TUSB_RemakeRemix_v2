@@ -1,7 +1,6 @@
 #> skill:change/reset
 # スキルを外す
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 外したいスロットのスキルを外す
 execute if score @s InstantChangeA matches 99 run scoreboard players set @s InstantSkillA 0

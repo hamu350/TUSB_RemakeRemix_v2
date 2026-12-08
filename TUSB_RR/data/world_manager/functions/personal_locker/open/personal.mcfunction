@@ -1,7 +1,6 @@
 #> world_manager:personal_locker/open/personal
 # 
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 個人ストレージを呼び出し
 function #oh_my_dat:please

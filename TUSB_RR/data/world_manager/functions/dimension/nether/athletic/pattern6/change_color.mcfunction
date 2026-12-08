@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/pattern6/change_color
 # パターン６
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute unless data storage tusb_remake: pattern6.color run data modify storage tusb_remake: pattern6.color set value 6
 ### カウントアップ

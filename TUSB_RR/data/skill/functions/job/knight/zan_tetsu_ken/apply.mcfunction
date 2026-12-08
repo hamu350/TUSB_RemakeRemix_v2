@@ -1,7 +1,6 @@
 #> skill:job/knight/zan_tetsu_ken/apply
 # 斬鉄剣の対象に効果をかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute store result score _ TUSB run time query gametime
 summon minecraft:marker ~ ~ ~ {Tags:[ZantetsuPoint,SystemEntity,TypeChecked]}

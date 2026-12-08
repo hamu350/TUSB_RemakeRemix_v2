@@ -1,7 +1,6 @@
 #> world_manager:warp/plate
 # 
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 data modify storage tusb_remake: press set value false
 

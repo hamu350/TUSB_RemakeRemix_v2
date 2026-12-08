@@ -1,7 +1,6 @@
 #> core:clock/skill_trigger/setup
 #
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute as @a[scores={Choyaku=2..,Jump=1..},nbt={ActiveEffects:[{Id:8}]}] at @s run function skill:job/ninja/choyaku/jump
 execute as @a[scores={seiyou=2..,Jump=1..}] at @s run function skill:job/ninja/seiyou/jump

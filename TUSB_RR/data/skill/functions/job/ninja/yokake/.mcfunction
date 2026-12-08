@@ -1,7 +1,6 @@
 #> skill:job/ninja/yokake/
 # 夜駆を発動させる(208X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.zombie.infect master @a[distance=..16] ~ ~ ~ 1 2 0
 particle explosion ~ ~1.6 ~ 0 0.1 0 0.1 30 force

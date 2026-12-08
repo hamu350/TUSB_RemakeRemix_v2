@@ -1,7 +1,6 @@
 #> core:clock/skill_trigger
 #
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 雪玉
 execute as @a[scores={UseSnowball=1..}] at @s run function skill:trigger/snowball/

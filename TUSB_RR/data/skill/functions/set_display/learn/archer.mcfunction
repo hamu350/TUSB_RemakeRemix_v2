@@ -1,7 +1,6 @@
 #> skill:set_display/learn/archer
 # スキル習得
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 scoreboard players set @s[scores={Level=1}] ShowSkill 3200
 scoreboard players set @s[scores={Level=3}] ShowSkill 3000

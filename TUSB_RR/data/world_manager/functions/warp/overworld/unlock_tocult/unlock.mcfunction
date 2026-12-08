@@ -1,7 +1,6 @@
 #> world_manager:warp/overworld/unlock_tocult/unlock
 # トカルトコルデ入り口のゲートを開放する
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 解除の音
 playsound minecraft:block.glass.break master @a 203 300 -20 1 1 1

@@ -1,7 +1,6 @@
 #> mob_manager:villager/talk_event/augur/trigger/tell
 # 占い師との会話処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute if score @s EventRank matches ..9 run tellraw @s {"text":"[占い師] むむッ…。あなたから伸びる幾筋かの光が見えます。\n日除けが災いを避けるカギとなるでしょう。"}
 execute if score @s EventRank matches 10..19 run tellraw @s {"text":"[占い師] むむッ…。煙立ち込める泉が見えます。\n幸運は自ずと訪れるでしょう。"}

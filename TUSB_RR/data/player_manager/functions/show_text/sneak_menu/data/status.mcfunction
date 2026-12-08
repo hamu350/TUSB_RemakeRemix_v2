@@ -1,7 +1,6 @@
 #> player_manager:show_text/sneak_menu/data/status
 # ステータス表示
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 data modify storage tusb_remake: JobData.Job set value '{"text":"不明","color":"dark_red","bold":"true","underlined":"true"}'
 execute if score @s Job matches 1 run data modify storage tusb_remake: JobData.Job set value '{"text":"剣士","color":"blue","bold":"true"}'

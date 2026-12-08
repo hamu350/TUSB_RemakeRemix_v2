@@ -1,7 +1,6 @@
 #> skill:job/knight/iron_will/rollback2
 #
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 座標を設定
 data modify entity @s Pos set from storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB.IronWillPos

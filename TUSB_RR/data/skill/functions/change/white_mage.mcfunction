@@ -1,7 +1,6 @@
 #> skill:change/white_mage
 # 白魔導士のスキルのレベルチェック
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 白魔導士なので、白魔導士のものをコピーしてくる
 data modify storage tusb_remake: change_skill_table set value {}

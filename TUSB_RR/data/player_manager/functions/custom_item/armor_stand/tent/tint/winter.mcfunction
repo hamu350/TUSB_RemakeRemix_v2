@@ -1,6 +1,5 @@
 #> player_manager:custom_item/armor_stand/tent/tint/winter
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 冬
 data merge block ~ ~ ~ {Text4:'{"clickEvent":{"action":"run_command","value":"/function player_manager:custom_item/armor_stand/tent/tint/spring"},"text":"§l=-=-=-=-="}'}

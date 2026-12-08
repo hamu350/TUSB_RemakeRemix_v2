@@ -1,7 +1,6 @@
 #> only skill:trigger/black_mage/magic_shield/damaged
 # マジックシールドを解除
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### リメイク：効果が切れてから１秒間も無敵
 tag @s remove MagicShield

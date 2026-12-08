@@ -1,7 +1,6 @@
 #> player_manager:custom_item/armor_stand/log_breaker/1/1/z
 # 看板を設置する
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute positioned ~ ~ ~-9 run function player_manager:custom_item/armor_stand/log_breaker/1/1/y
 execute positioned ~ ~ ~-8 run function player_manager:custom_item/armor_stand/log_breaker/1/1/y

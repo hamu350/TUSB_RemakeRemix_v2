@@ -1,7 +1,6 @@
 #> world_manager:warp/
 ## ワープをチェックして実行
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### オーバーワールドでのチェック
 execute if entity @s[nbt={Dimension:"minecraft:overworld"}] run function world_manager:warp/overworld/

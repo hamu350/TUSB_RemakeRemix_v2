@@ -1,7 +1,6 @@
 #> core:clock/skill_trigger/setup2
 #
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 前のHPから今のHPを引く
 scoreboard players operation @s DamageResisted = @s HP

@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/water_athletic/modify
 # 水のアスレチックのコマンドを修正する
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 途切れる水その１
 data modify block -514 54 921 Command set value "/clone ~-4 ~ ~ ~4 ~ ~ ~-4 ~1 ~ filtered minecraft:cyan_stained_glass move"

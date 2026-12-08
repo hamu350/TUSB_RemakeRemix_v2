@@ -1,7 +1,6 @@
 #> skill:job/archer/decel_trap/schedule/
 ### ボミオストラップの効果判定
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### システムマーカーに向きを保存
 execute as 0-0-1-0-1 at @s run tp @s ~ ~ ~ ~5 0

@@ -1,7 +1,6 @@
 #> debug:reset/
 # 設定のリセット
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 scoreboard objectives remove Settings 
 # ### 観光モード
@@ -259,10 +258,6 @@ data remove storage tusb_remake: settings.hardcore
 ### トカルトモード
 scoreboard players reset * isfmode
 data remove storage tusb_remake: settings.toculting
-
-### タイムリミットモード
-scoreboard players reset * tlmode
-data remove storage tusb_remake: settings.time_limit
 
 ### インフィニティボスメイクアップ
 scoreboard players reset * MakeupTick.B

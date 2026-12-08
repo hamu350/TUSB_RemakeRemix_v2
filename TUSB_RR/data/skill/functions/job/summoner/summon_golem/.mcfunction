@@ -1,7 +1,6 @@
 #> skill:job/summoner/summon_golem/
 # ゴーレムを召喚(6060)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 変更点: 防具強度を追加、追跡距離の増加、3分経過で自動消滅
 

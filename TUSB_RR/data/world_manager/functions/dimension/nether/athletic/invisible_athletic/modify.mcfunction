@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/invisible_athletic/modify
 # 透明アスレチックのコマンドを修正する
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 足場表示用
 execute in minecraft:the_nether run data modify block -518 90 1077 Command set value "fill ~ ~1 ~ ~3 ~1 ~ minecraft:stone_pressure_plate replace minecraft:stone_pressure_plate"

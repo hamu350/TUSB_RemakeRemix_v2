@@ -1,7 +1,6 @@
 #> mob_manager:villager/talk_event/agent/trigger/yes
 # エージェントとの会話処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 近くでYESだったら支払い
 scoreboard players operation _ TUSB = @s AgentWarpCost

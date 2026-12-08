@@ -1,7 +1,6 @@
 #> world_manager:dimension/skylands/clock/3
 # 時計島第３形態
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 達成率が71~
 ### 時計の針襲撃スポナーを修正

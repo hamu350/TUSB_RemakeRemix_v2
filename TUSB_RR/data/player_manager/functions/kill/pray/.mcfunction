@@ -1,7 +1,6 @@
 #> player_manager:kill/pray/
 # お祈り(最終手段)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 tellraw @a [{"selector":"@s"},{"text":"は祈りをささげた…!?","color":"dark_red","bold":true}]
 

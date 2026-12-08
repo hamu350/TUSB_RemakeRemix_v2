@@ -1,7 +1,6 @@
 #> player_manager:custom_item/armor_stand/check
 # 看板との会話処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 設置されたばかりかどうかをチェック(trueなら古い)
 data modify storage tusb_remake: motion_y set value 0d

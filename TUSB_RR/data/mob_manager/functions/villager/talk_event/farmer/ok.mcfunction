@@ -1,7 +1,6 @@
 #> mob_manager:villager/talk_event/farmer/ok
 # 農家との会話
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### アイテムは直接渡す
 loot give @p[gamemode=!spectator] kill @s

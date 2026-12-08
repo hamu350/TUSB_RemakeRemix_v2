@@ -1,7 +1,6 @@
 #> skill:job/black_mage/ice_storm/schedule/hit
 # アイスストームが当たった時
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 変更点: 対象の鈍足デバフのレベルを+1
 

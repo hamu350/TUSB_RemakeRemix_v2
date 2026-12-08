@@ -1,7 +1,6 @@
 #> world_manager:dimension/purgatory/boss/setup
 # ネザーボスのおめめの準備
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute as 0-0-1-0-5 at @s run kill @e[distance=..3]
 execute as 0-0-1-0-6 at @s run kill @e[distance=..3]

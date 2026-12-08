@@ -1,7 +1,6 @@
 #> skill:job/archer/stakes_fire/apply/
 ### 次に弓を使うと、エンチェイスがかかる
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### リメイク：成功確率を少しアップ
 ### まずは負け確定にしておく

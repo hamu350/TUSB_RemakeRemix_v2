@@ -1,7 +1,6 @@
 #> skill:set_display/learn/
 # スキル習得
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 execute if entity @s[scores={Job=1}] run function skill:set_display/learn/knight
 execute if entity @s[scores={Job=2}] run function skill:set_display/learn/ninja

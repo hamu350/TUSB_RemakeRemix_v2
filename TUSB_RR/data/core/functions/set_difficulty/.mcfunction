@@ -1,7 +1,6 @@
 #> core:set_difficulty/
 # 難易度調整するやつ
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### プレイヤー人数を取得
 execute store result score Difficulty Settings if entity @a

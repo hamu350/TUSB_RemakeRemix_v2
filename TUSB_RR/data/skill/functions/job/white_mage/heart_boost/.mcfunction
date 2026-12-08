@@ -1,7 +1,6 @@
 #> skill:job/white_mage/heart_boost/
 # ハートブーストを発動させる(401X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.player.levelup master @a[distance=..16] ~ ~ ~ 1 2 0
 

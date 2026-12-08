@@ -1,7 +1,6 @@
 #> mob_manager:villager/talk_event/augur/trigger/yes
 # 占い師との会話処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 近くでYESだったら支払い
 scoreboard players set _ TUSB 1

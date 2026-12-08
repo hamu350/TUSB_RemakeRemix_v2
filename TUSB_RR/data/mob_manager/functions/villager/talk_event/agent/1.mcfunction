@@ -1,7 +1,6 @@
 #> mob_manager:villager/talk_event/agent/1
 # エージェントとの会話１
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## エージェントと話したら転送コストを計算
 ## コスト = (レベル - 50) ^ 2 / 5

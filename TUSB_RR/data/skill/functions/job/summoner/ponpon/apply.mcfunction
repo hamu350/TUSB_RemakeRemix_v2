@@ -1,7 +1,6 @@
 #> skill:job/summoner/ponpon/apply
 # ぽんぽんをかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 回復したペットにだけ
 particle heart ~ ~1 ~ 0.5 0.5 0.5 0 20 force

@@ -1,7 +1,6 @@
 #> skill:job/black_mage/drain/player
 # ドレインで吸う側
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 
 particle minecraft:portal ~ ~1.5 ~ 0.1 0.1 0.1 1 90 force

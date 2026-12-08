@@ -1,7 +1,6 @@
 #> world_manager:dimension/tocult_process/out_of_water
 # トカルトコルデのいろんな処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 水の外での松明消費判定
 scoreboard players set @s ItemCount -1

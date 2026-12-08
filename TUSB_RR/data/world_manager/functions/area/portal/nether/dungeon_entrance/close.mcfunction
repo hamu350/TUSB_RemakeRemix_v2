@@ -1,7 +1,6 @@
 #> world_manager:area/portal/nether/dungeon_entrance/close
 # 煉獄 入り口のワープ閉じる
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # クリスタルのmin.min 12 15 -76
 # 看板 -101 116 -343 rot14

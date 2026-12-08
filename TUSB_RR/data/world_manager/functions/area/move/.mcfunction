@@ -1,7 +1,6 @@
 #> world_manager:area/move/
 # エリア移動した時の処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # ディメンションの番号を設定
     scoreboard players operation @s USBDimension = @s AreaChangeFlag

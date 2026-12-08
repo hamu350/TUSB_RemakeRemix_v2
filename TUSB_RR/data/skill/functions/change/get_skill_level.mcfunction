@@ -1,7 +1,6 @@
 #> skill:change/get_skill_level
 # レベルチェック
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 習得レベルを満たしていたらスキルのレベル+1
 execute store result score _ Level run data get storage tusb_remake: change_skill.level[-1]

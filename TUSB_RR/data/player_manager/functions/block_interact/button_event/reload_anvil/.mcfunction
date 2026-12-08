@@ -1,7 +1,6 @@
 #> player_manager:block_interact/button_event/reload_anvil/
 # テーブルマウンテンの金床復活
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## テーブルマウンテンの無限金床生成
 setblock ~ ~ ~ minecraft:air

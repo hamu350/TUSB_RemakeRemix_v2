@@ -1,7 +1,6 @@
 #> world_manager:dimension/nether/athletic/reward
 ## 報酬部屋へのワープ
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## チャンクロード
 function core:load_chunk

@@ -1,7 +1,6 @@
 #> world_manager:dimension/skylands/clock/ring
 # 時計島うるさい
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 時計鳴らす
 execute as @a at @s run playsound minecraft:block.note_block.bell master @s ~ ~100 ~ 1 1.414 1

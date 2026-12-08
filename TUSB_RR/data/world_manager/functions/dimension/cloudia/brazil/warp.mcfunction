@@ -1,7 +1,6 @@
 #> world_manager:dimension/cloudia/brazil/warp
 # ブラジルワープ
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## 職業がないときハローワークに飛ぶ
 clear @s[scores={MPMax=..101}] minecraft:white_wool

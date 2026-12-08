@@ -1,7 +1,6 @@
 #> skill:job/knight/zan_tetsu_ken/hit
 # 斬鉄剣を発動(125X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ###
 scoreboard players operation @s ActivatedSkill = @s CurrentMode

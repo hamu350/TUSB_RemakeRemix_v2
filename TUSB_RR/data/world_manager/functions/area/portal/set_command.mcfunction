@@ -1,7 +1,6 @@
 #> world_manager:area/portal/set_command
 # ワープクリスタルを開くコマブロを設置
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### チャンクを読み込み
 function core:load_chunk

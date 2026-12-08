@@ -1,7 +1,6 @@
 #> mob_manager:entity/type_check
 # 新しいエンティティのタイプをチェックして、いろいろ設定する
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ## Enemy := team=!FriendlyTeam & type=tusb_remake:mob & Invulnerable:false
 
@@ -52,7 +51,6 @@
 # 応急処置 TODO
     effect clear @s[type=stray] invisibility
     kill @s[type=item,nbt={Item:{Count:65b}}]
-    execute as @s[type=wandering_trader] run function mob_manager:entity/limit_sapling
 
 # 自然湧きじゃないスライム系のチェック
     tag @s[type=#lib:slimey,nbt=!{AbsorptionAmount:0f}] add FromSpawner

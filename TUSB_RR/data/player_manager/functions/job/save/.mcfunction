@@ -1,7 +1,6 @@
 #> player_manager:job/save/
 # 職業のデータをセーブする
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 現在の職業のレベルと必要経験値をセーブデータとする
 data modify storage tusb_remake: SaveData set value {Level:0,ExpToLevel:0}

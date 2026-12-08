@@ -1,7 +1,6 @@
 #> skill:job/summoner/summon_glider/schedule/check
 ### バルーン発射までの演出
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 向きを変えてあげる
 ## -90 90 -> -5 - 5 -> 0 - 10

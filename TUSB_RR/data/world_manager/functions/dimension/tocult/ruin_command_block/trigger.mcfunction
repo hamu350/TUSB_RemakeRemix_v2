@@ -1,7 +1,6 @@
 #> world_manager:dimension/tocult/ruin_command_block/trigger
 # コマンドブロック遺跡のコマンドを修正する
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 data merge block 1538 139 1324 {Command:"tp @p 1547 124 1332"}
 data merge block 1548 139 1324 {Command:"tp @p 1557 124 1342"}

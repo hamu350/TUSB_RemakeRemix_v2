@@ -1,7 +1,6 @@
 #> world_manager:dimension/tocult_process/in_water
 # トカルトコルデのいろんな処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 水の中での松明消費判定
 scoreboard players set @s ItemCount -1

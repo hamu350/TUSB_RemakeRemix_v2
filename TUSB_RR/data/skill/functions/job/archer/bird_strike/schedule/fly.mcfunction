@@ -1,7 +1,6 @@
 #> skill:job/archer/bird_strike/schedule/fly
 ### ステークスファイアが飛んでいる演出
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:block.grass.fall master @a[distance=..48] ~ ~ ~ 4 1.6 0
 particle minecraft:sweep_attack ~ ~-0.3 ~ 0 0 0 0 1 force

@@ -1,7 +1,6 @@
 #> player_manager:mp/reset_display
 # 右側のMP表示のリセット
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 今ワールドにいるプレイヤーのMPは保存
 execute as @a run scoreboard players operation @s TUSB = @s MP

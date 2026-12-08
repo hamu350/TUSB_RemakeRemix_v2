@@ -1,7 +1,6 @@
 #> skill:job/summoner/deal/cast
 # ディール発動
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:block.wool.break master @a[distance=..32] ~ ~ ~ 2 0.6 0
 

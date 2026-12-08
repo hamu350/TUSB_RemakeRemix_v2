@@ -1,7 +1,6 @@
 #> skill:job/white_mage/holy/schedule/fly
 ### ホーリーが飛んでいる演出
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 # 変更点: 範囲を8mから6mに
 # 戻したった

@@ -1,7 +1,6 @@
 #> skill:job/summoner/deal/spell
 # ディールを詠唱(622X)
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ###
 scoreboard players operation @s ActivatedSkill = @s CurrentMode

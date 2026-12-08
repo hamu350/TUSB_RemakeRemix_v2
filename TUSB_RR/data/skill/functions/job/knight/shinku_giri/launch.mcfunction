@@ -1,7 +1,6 @@
 #> skill:job/knight/shinku_giri/launch
 ### 真空斬りの弾を発射
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 発動
 data modify storage math: in set from entity @s Rotation

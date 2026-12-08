@@ -1,7 +1,6 @@
 #> skill:change/summoner
 # 召喚士のスキルのレベルチェック
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 忍者なので、忍者のものをコピーしてくる
 data modify storage tusb_remake: change_skill_table set value {}

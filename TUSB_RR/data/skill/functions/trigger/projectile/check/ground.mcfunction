@@ -1,7 +1,6 @@
 #> skill:trigger/projectile/check/ground
 # 近くのモブをチェック
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 地面についたときに発動するスキルだったら発動
 execute if score @s ProjectileSkill matches 3230..3239 run function skill:job/archer/blast_shot/schedule/blast

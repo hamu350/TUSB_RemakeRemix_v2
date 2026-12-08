@@ -1,7 +1,6 @@
 #> world_manager:dimension/purgatory/boss/right_beam/schedule
 # 右目からのビーム
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### ビームの音
 execute as 0-0-1-0-5 at @s positioned ~ ~ ~ run playsound minecraft:entity.rabbit.death master @a[distance=..64] ~ ~ ~ 2 2 0.5

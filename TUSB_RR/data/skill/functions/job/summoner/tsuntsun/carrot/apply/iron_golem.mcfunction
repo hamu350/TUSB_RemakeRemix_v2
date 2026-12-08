@@ -1,7 +1,6 @@
 #> skill:job/summoner/tsuntsun/carrot/apply/iron_golem
 # アイアンゴーレムによる補助をかける
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 playsound minecraft:entity.iron_golem.death master @a[distance=..16] ~ ~ ~ 2 1.8 0
 particle minecraft:crit ~ ~1 ~ 0.5 1 0.5 0.1 30 force

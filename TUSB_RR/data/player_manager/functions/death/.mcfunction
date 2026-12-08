@@ -1,7 +1,6 @@
 #> player_manager:death/
 # プレイヤーが死んだときの処理
-### Copyright © 2022 赤石愛
-### This software is released under the MIT License, see LICENSE.
+
 
 ### 満腹度を記録する
 scoreboard players operation @s Hunger = @s Food
