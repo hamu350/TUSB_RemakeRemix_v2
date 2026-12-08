@@ -12,7 +12,7 @@ execute if predicate world_manager:area/table_mountain run function world_manage
 execute if predicate world_manager:area/gullivers_land run function world_manager:area/conquer/gullivers_land
 execute if predicate world_manager:area/tocult_colde run function world_manager:area/conquer/tocult_colde
 
-## 00.0%
+# 00.0%
 function world_manager:area/conquer/total
 
 execute as @a at @s run playsound minecraft:entity.ender_dragon.death master @s ~ ~ ~ 0.3 2 0.3
@@ -29,20 +29,23 @@ effect give @a minecraft:saturation 1 19 true
 execute store result score 経過時間 Settings run time query gametime
 execute store result score _ Settings run data get storage tusb_remake: start_time
 execute store result storage math: in int 1 run scoreboard players operation 経過時間 Settings -= _ Settings
-## 経過時間を表示用に分割
+# 経過時間を表示用に分割
 function #math:clock
 
 tellraw @a [{"translate":"攻略タイム : %1$s","italic":true,"bold":true,"color":"white","with":[{"translate":"%1$s時間%2$s分%3$s秒","italic":false,"with":[{"nbt":"out.total_hour","storage":"math:"},{"nbt":"out.minute","storage":"math:"},{"nbt":"out.second","storage":"math:"}]}]},{"nbt":"_","storage":"tusb_remake:","interpret":true}]
 
 scoreboard players reset @s UseEnderEye
 
-### 夜をつかさどる島だった場合、夜固定を解除
+# 夜をつかさどる島だった場合、夜固定を解除
 execute in minecraft:overworld if block 3 77 87 minecraft:end_portal_frame[eye=true] run function world_manager:area/conquer/luna
-### 交易島だった場合、祈りを解禁
+# 交易島だった場合、祈りを解禁
 execute in minecraft:overworld if block -70 15 32 minecraft:end_portal_frame[eye=true] run function world_manager:area/conquer/traders_island
 
-### ハードコアモードだった場合全員を復活
+# ハードコアモードだった場合全員を復活
 execute if data storage tusb_remake: settings{hardcore:true} as @a[tag=death] run function core:hard_core_mode/respawn
 
 # 進行度に応じて体力を設定
     function player_manager:health/set_max
+
+# 80島攻略
+    execute if data storage tusb_remake: conquer.count{total:80} run function world_manager:area/conquer/game_clear

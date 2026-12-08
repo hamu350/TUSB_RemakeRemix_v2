@@ -1,7 +1,24 @@
+## The Unusual SkyBlock v12 Remake Remix v2.0.0 - Readme
+### 謝辞
+この作品には、以下のリポジトリ/ライブラリを使用させていただいています。
+##### [赤石愛](https://github.com/Ai-Akaishi)
+- [TUSB_Remake]()
+- [AiMath](https://github.com/Ai-Akaishi/AiMath)
+- [AiUtil](https://github.com/Ai-Akaishi/AiUtil)
+- [AnywhereFunction](https://github.com/Ai-Akaishi/AnywhereFunction)
+- [AnywhereTeleport](https://github.com/Ai-Akaishi/AnywhereTeleport)
+- [CloseDetector](https://github.com/Ai-Akaishi/CloseDetector)
+- [NoSleep](https://github.com/Ai-Akaishi/NoSleep)
+- [OhMyDat](https://github.com/Ai-Akaishi/OhMyDat)
+- [PlayerItemTuner](https://github.com/Ai-Akaishi/PlayerItemTuner)
+- [ScoreToHealth](https://github.com/Ai-Akaishi/ScoreToHealth)
+##### [ちぇん](https://github.com/ChenCMD)
+- [ScoreDamage](https://github.com/ChenCMD/MCCMD-ScoreDamage)
+##### [ProjectTSB](https://github.com/ProjectTSB)>[TheSkyBlessing](https://github.com/ProjectTSB/TheSkyBlessing)
+- TheSkyBlessing/data/lib の一部
 
-
-
-以下が
+#### ※以下はTUSB_v12_RemakeのReadmeとなります
+### The Unusual SkyBlock v12 Remake - Readme
 
 The Unusual SkyBlock v12 Remake をDLしていただきありがとうございます
 
