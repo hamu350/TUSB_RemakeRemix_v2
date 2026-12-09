@@ -3,6 +3,6 @@
 
 
 ### 結果が変化していなかったら
-execute if blocks -2721 70 -355 -2721 70 -355 -2739 90 -362 all run function player_manager:block_interact/button_event/super_craft/result/ng
+execute if blocks -1875 8 -96 -1875 8 -96 -2739 90 -362 all run function player_manager:block_interact/button_event/super_craft/result/ng
 ### 結果が変化していたら
-execute unless blocks -2721 70 -355 -2721 70 -355 -2739 90 -362 all run function player_manager:block_interact/button_event/super_craft/result/ok
+execute unless blocks -1875 8 -96 -1875 8 -96 -2739 90 -362 all run function player_manager:block_interact/button_event/super_craft/result/ok

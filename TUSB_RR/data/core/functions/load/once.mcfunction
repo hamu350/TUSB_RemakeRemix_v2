@@ -107,6 +107,9 @@ execute in the_nether run forceload add 3500 3500 3500 3500
 execute in the_end run forceload add 3500 3500 3500 3500
 schedule function core:load/set_shulker_box 1t
 
+# X回路地帯を常に読み込む
+forceload add -1870 -69 -1923 -202
+
 # debug関連
 function debug:load/
 

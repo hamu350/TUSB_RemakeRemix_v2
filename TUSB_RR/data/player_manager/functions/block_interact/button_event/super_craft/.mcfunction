@@ -10,11 +10,11 @@ execute if data block -2739 90 -362 Items[{tag:{display:{Name:'{"text":"§4§l�
 execute if data block -2739 90 -362 Items[{tag:{CloseDetector:true}}] run data remove block -2739 90 -362 Items[{tag:{CloseDetectorItem:true}}].tag.CloseDetectorItem
 
 ### 作業台の中身をコピー
-clone -2739 90 -362 -2739 90 -362 -2721 70 -355 filtered minecraft:dropper normal
+clone -2739 90 -362 -2739 90 -362 -1875 8 -96 filtered minecraft:dropper normal
 ### レシピのチェックを予約
-fill -2735 70 -390 -2721 70 -354 minecraft:reinforced_deepslate replace minecraft:command_block[facing=up]
-fill -2735 70 -390 -2721 70 -354 minecraft:command_block[facing=up]{Command:"/execute if blocks ~ ~ ~-1 ~ ~ ~-1 -2721 70 -355 all",SuccessCount:0,TrackOutput:false,UpdateLastExecution:true,auto:true,conditionMet:true,powered:false} replace minecraft:reinforced_deepslate
+fill -1889 8 -131 -1875 8 -95 minecraft:reinforced_deepslate replace minecraft:command_block[facing=up]
+fill -1889 8 -131 -1875 8 -95 minecraft:command_block[facing=up]{Command:"/execute if blocks ~ ~ ~-1 ~ ~ ~-1 -1875 8 -96 all",SuccessCount:0,TrackOutput:false,UpdateLastExecution:true,auto:true,conditionMet:true,powered:false} replace minecraft:reinforced_deepslate
 
 ### 結果発表の予約
-setblock -2723 70 -352 minecraft:reinforced_deepslate
-setblock -2723 70 -352 minecraft:command_block[facing=up]{Command:"/function player_manager:block_interact/button_event/super_craft/result/",SuccessCount:0,TrackOutput:false,UpdateLastExecution:true,auto:true,conditionMet:true,powered:false}
+setblock -1874 7 -94 minecraft:reinforced_deepslate
+setblock -1874 7 -94 minecraft:command_block[facing=up]{Command:"/function player_manager:block_interact/button_event/super_craft/result/",SuccessCount:0,TrackOutput:false,UpdateLastExecution:true,auto:true,conditionMet:true,powered:false}

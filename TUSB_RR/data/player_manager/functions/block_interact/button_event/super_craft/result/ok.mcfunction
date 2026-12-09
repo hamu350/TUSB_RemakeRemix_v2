@@ -4,4 +4,4 @@
 
 execute positioned -2739 90 -362 run playsound minecraft:block.anvil.use master @a[distance=..12] ~ ~ ~ 1 1.587
 particle happy_villager -2739 92 -362 1 1 1 0 50 force
-clone -2721 70 -355 -2721 70 -355 -2739 90 -362
+clone -1875 8 -96 -1875 8 -96 -2739 90 -362
