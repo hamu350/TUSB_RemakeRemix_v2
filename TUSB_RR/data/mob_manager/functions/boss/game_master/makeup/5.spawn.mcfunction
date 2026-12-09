@@ -1,4 +1,4 @@
-#> mob_manager:boss/infinity_boss/spawn
+#> mob_manager:boss/game_master/5.spawn
 
 # ボスデータセット
 function asset:mob/3605.gamemaster/data/2.data_set

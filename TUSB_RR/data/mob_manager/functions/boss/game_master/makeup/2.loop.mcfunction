@@ -1,8 +1,10 @@
-#> mob_manager:boss/game_master/makeup/loop
+#> mob_manager:boss/game_master/makeup/2.loop
 #
 # 
 
-
+# 1
+execute if score Count MakeupTick.C matches 1 run data modify storage remake_remix: boss.game_master.CountDown set value 5
+execute if score Count MakeupTick.B matches 1 run tag @a[distance=..64] add GameMasterBattle
 # 2
 execute as @a[distance=..64] at @s if score Count MakeupTick.C matches 2 run function mob_manager:boss/game_master/makeup/sound.1
 
@@ -30,4 +32,7 @@ execute as @a[distance=..64] at @s if score Count MakeupTick.C matches 182 run f
 execute as @a[distance=..64] at @s if score Count MakeupTick.C matches 202 run function mob_manager:boss/game_master/makeup/sound.2
 
 # 202..242
-execute if score Count MakeupTick.C matches 202..242 run function mob_manager:boss/game_master/makeup/particle
+execute if score Count MakeupTick.C matches 202..242 positioned ~ ~1 ~ run function mob_manager:boss/game_master/makeup/particle
+
+# 再帰
+schedule function mob_manager:boss/game_master/makeup/1 1t

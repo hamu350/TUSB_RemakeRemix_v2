@@ -3,6 +3,7 @@
 
 
 ### レーダーヴィジョン状態であることを設定
+tag @s remove Spectator
 tag @s add RadarVision
 ### 戻る時間を設定する
 execute store result score @s RadarVision run time query gametime

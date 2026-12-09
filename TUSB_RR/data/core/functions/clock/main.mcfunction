@@ -7,6 +7,9 @@
 # ログイン時
     execute as @a[scores={LeaveGame=1..}] at @s run function core:login/
 
+# Spectator
+    execute as @a[gamemode=spectator,tag=!Spectator,tag=!RadarVision] run tag @s add Spectator
+
 # 紙を拾ったプレイヤーがいたらトレードイベント(職業変更/釣りチケット)判定を呼び出す
     execute as @a[scores={PickupPaper=1..}] run scoreboard players operation @s TradedVillager >< @s PickupPaper
     execute as @a[scores={TradedVillager=1..}] run function player_manager:inventory_event/trade_event/

@@ -8,4 +8,4 @@ execute unless data storage tusb_remake: infinity_boss{live:1b} run function mob
 bossbar set infinity_boss players @a[tag=InfinityBossBattle]
 execute store result bossbar infinity_boss value run data get entity @e[limit=1,sort=nearest,type=wither_skeleton,tag=InfinityBoss] AbsorptionAmount
 
-execute as @e[type=wither_skeleton,tag=InfinityBoss] at @s unless entity @a[distance=..64,tag=InfinityBossBattle,gamemode=!spectator] run function mob_manager:boss/infinity_boss/bosswin/
+execute as @e[type=wither_skeleton,tag=InfinityBoss] at @s unless entity @a[distance=..64,tag=InfinityBossBattle,tag=!Spectator] run function mob_manager:boss/infinity_boss/bosswin/

@@ -1,4 +1,4 @@
-#> mob_manager:boss/newstar_king/makeup/summon
+#> mob_manager:boss/game_master/makeup/4.summon
 #
 # 
 

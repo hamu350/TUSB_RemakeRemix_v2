@@ -1,7 +1,7 @@
 #> player_manager:block_interact/button_event/
 
 ## inf_boss
-execute if entity @s[advancements={player_manager:block_interact/button_event={inf_boss=true}}] run function mob_manager:boss/infinity_boss/makeup/
+execute if entity @s[advancements={player_manager:block_interact/button_event={inf_boss=true}}] run function mob_manager:boss/infinity_boss/makeup/1
 
 execute if entity @s[advancements={player_manager:block_interact/button_event={inf_boss_2=true}}] run function player_manager:block_interact/sign_event/infinity_boss/admission
 

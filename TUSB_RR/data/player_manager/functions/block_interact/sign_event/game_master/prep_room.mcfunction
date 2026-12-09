@@ -8,9 +8,9 @@
     tag @s add GameMasterArea
 
 # tag削除
-    # if conquer.count < 30
-        execute if score _ TUSB matches ..74 run tag @s remove GameMasterArea
-        execute if score _ TUSB matches ..74 run tellraw @s [{"translate": "75","color": "red"},{"translate": "島の攻略が必要です！","color": "white"}]
+    # if conquer.count < 80
+        execute if score _ TUSB matches ..79 run tag @s remove GameMasterArea
+        execute if score _ TUSB matches ..79 run tellraw @s [{"translate": "75","color": "red"},{"translate": "島の攻略が必要です！","color": "white"}]
 
 # トカルトモード時の処理
     execute if entity @s[tag=ISFUnreached] if entity @s[tag=GameMasterArea] unless data entity @s Inventory[0] if data storage tusb_remake: settings{toculting:1b} run clear @s torch
