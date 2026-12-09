@@ -1,6 +1,5 @@
 #> asset:villager/0010.albite_2/trade_info/2.trade_info
 
-# まずデータを初期化します(これは消さないでね)
 data remove storage asset: villager
 
 # まずアイテムを持たせる防具立てを召喚します

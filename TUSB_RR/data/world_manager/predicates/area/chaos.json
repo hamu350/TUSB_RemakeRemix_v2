@@ -4,16 +4,16 @@
 		"dimension": "minecraft:overworld",
 		"position": {
 			"x": {
-				"min": -3072,
-				"max": -1344
+				"min": -3000,
+				"max": -2900
 			},
 			"y": {
 				"min": -300,
 				"max": 900
 			},
 			"z": {
-				"min": -656,
-				"max": 448
+				"min": -100,
+				"max": 100
 			}
 		}
 	}

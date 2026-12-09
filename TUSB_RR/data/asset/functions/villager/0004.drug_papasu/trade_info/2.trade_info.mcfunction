@@ -1,6 +1,5 @@
 #> asset:villager/0004.drug_papasu/trade_info/2.trade_info
 
-# まずデータを初期化します(これは消さないでね)
 # data remove storage asset: villager
 
 

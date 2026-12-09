@@ -1,7 +1,6 @@
 #> asset:villager/0009.albite_1/trade_info/2.trade_info
 # 鉄の方です
 
-# まずデータを初期化します(これは消さないでね)
 # data remove storage asset: villager
 
 

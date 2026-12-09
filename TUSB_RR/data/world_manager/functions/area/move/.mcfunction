@@ -35,9 +35,6 @@ scoreboard players reset @s InstantChangeB
 scoreboard players reset @s ModeChangeA
 scoreboard players reset @s ModeChangeB
 
-### お試しセットを渡すとこ
-execute if entity @s[x=-2725,y=88,z=-382,distance=..2,scores={AreaChangeFlag=10},tag=TrialSet] run function world_manager:area/move/give_trialset
-
 scoreboard players set @s AreaChangeFlag -999
 
 # 一部アイテム消去

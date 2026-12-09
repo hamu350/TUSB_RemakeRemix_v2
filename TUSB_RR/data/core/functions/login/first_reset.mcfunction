@@ -17,8 +17,6 @@ data modify storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB.tutorial 
 ### 乱数を設定する
 function api:random/reset
 
-### お試しセットを有効にする
-tag @s add TrialSet
 ### トカルトコルデ初回松明イベントを有効にする
 tag @s add ISFUnreached
 
