@@ -13,4 +13,7 @@ data modify storage tusb_remake: area_name.cloudia set value "クラウディア
 tag @s add Adv
 
 # 向きを修正
-execute at @s[x=-2725,y=88,z=-382,distance=3..] run tp @s ~ ~ ~ 270 0
+execute at @s[x=-2482,y=6,z=-137,distance=..5] run tp @s ~ ~ ~ 270 0
+
+# 向きを修正
+execute at @s[x=-1783,y=113,z=-137,distance=..5] run tp @s ~ ~ ~ 270 0

@@ -4,7 +4,7 @@
 		"dimension": "minecraft:overworld",
 		"position": {
 			"x": {
-				"min": -3072,
+				"min": -2900,
 				"max": -1344
 			},
 			"y": {

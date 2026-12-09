@@ -19,11 +19,11 @@ execute if entity @s[scores={AreaChangeFlag=10}] run function world_manager:area
 execute if entity @s[scores={AreaChangeFlag=11}] run function world_manager:area/move/table_mountain
 execute if entity @s[scores={AreaChangeFlag=12}] run function world_manager:area/move/gullivers_land
 execute if entity @s[scores={AreaChangeFlag=13}] run function world_manager:area/move/tocult_colde
+execute if entity @s[scores={AreaChangeFlag=20}] run function world_manager:area/move/chaos
 execute if entity @s[scores={AreaChangeFlag=-100}] run function world_manager:area/move/nether
 execute if entity @s[scores={AreaChangeFlag=-90}] run function world_manager:area/move/nether_trial
 execute if entity @s[scores={AreaChangeFlag=-89}] run function world_manager:area/move/nether_dungeon
 execute if entity @s[scores={AreaChangeFlag=110}] run function world_manager:area/move/end
-execute if entity @s[scores={AreaChangeFlag=20}] run function world_manager:area/move/chaos
 
 ### エリア移動時に初期地点があった場合、そこに移動させる
 ### TODO: あとで座標ベタ打ちに変えた方がいいよ
