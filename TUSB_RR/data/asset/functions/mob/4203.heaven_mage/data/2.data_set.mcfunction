@@ -1,11 +1,6 @@
 #> asset:mob/4203.heaven_mage/data/2.data_set
 
-# 最終的にPassengersやスポナーの中身に使える形になればそこまでがどのような形でもいい
-
-# dataを初期化
 data remove storage asset: mob
-
-# ここに取ってきたデータを入れる。取得用コマンド：/data get entity @e[type=minecraft:spawner_minecart,limit=1,sort=nearest,distance=..6] SpawnData.entity
 data modify storage asset: mob set value {}
 # 例：data modify storage asset: mob set value {Passengers: [{CustomName: '{"text":"デイドラ"}', CanBreakDoors: 1b, Health: 200.0f, ArmorItems: [{Id: "minecraft:leather_boots", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのブーツ"}'}, Damage: 0}}, {Id: "minecraft:leather_leggings", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのグリーヴ"}'}, Damage: 0}}, {Id: "minecraft:leather_chestplate", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのキュイラス"}'}, Damage: 0}}, {Id: "minecraft:damaged_anvil", Count: 65b, tag: {display: {Name: '{"text":"デイドラの兜"}'}}}], Attributes: [{Base: 200.0d, Name: "generic.max_health"}, {Base: 1.0d, Name: "generic.knockback_resistance"}, {Base: 10.0d, Name: "generic.attack_damage"}], Id: "minecraft:zombie", active_Effects: [{show_particles: 0b, Duration: 2000000000, Id: 14, Amplifier: 1b}, {show_particles: 0b, Duration: 2000000000, Id: "minecraft:fire_resistance", Amplifier: 1b}, {show_particles: 0b, Duration: 2000000000, Id: "minecraft:speed", Amplifier: 4b}, {show_particles: 0b, Duration: 2000000000, Id: "minecraft:jump_boost", Amplifier: 10b}], HandItems: [{Id: "minecraft:stone_sword", Count: 65b, tag: {display: {Name: '{"text":"アカヴィリ刀"}'}, Enchantments: [{lvl: 20s, Id: "minecraft:fire_aspect"}, {lvl: 20s, Id: "minecraft:knockback"}], Damage: 0}}], CustomNameVisible: 1b}], Health: 0.0f, DeathTime: 19s, Xp: 0, VillagerData: {profession: "minecraft:farmer", level: 1, type: "minecraft:plains"}, Id: "minecraft:villager"}
 

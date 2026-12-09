@@ -1,11 +1,6 @@
 #> asset:mob/4210.maju/data/2.data_set
 
-# 最終的にPassengersやスポナーの中身に使える形になればそこまでがどのような形でもいい
-
-# dataを初期化
 data remove storage asset: mob
-
-# ここに取ってきたデータを入れる。取得用コマンド：/data get entity @e[type=minecraft:spawner_minecart,limit=1,sort=nearest,distance=..6] SpawnData.entity
 data modify storage asset: mob set value {Passengers:[{CustomName:'{"text":"魔樹"}',Passengers:[{Passengers:[{Particle:"block lime_terracotta",Radius:4.5f,Duration:999,id:"area_effect_cloud",Effects:[{Duration:200,Id:8,Amplifier:236}]},{Passengers:[{Particle:"block lime_wool",Radius:3.5f,Duration:999,id:"area_effect_cloud",Effects:[{Duration:200,Id:8b,Amplifier:236}]},{Passengers:[{Particle:"block cactus",Radius:2.5f,Duration:999,id:"area_effect_cloud",Effects:[{Duration:200,Id:8b,Amplifier:236}]},{DisplayOffset:-16,RequiredPlayerRange:17s,CustomDisplayTile:1b,MaxNearbyEntities:6,SpawnCount:3,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,Delay:1,SpawnData:{entity:{ NoGravity:1b,Passengers:[{CustomName:'{"text":"肉食果実"}',RabbitType:99,Health:20.0f,Attributes:[{Base:0.8d,Name:"generic.movement_speed"},{Base:20.0d,Name:"generic.max_health"},{Base:20.0d,Name:"generic.attack_damage"}],DeathLootTable:"empty",id:"rabbit",Tags:["enemy"],ActiveEffects:[{Duration:3600,Id:20b,Amplifier:0b}]}],Value:-1000,id:"experience_orb",Age:80}},id:"spawner_minecart",MaxSpawnDelay:100s,SpawnRange:8s,MinSpawnDelay:50s},{DisplayOffset:-32,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-48,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-64,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-80,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-96,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-112,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-128,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-144,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-160,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-176,CustomDisplayTile:1,DisplayTile:{"block":{Name:"birch_log"}},Invulnerable:1,id:"spawner_minecart"},{DisplayOffset:-192,CustomDisplayTile:1,DisplayState:{Name:"minecraft:birch_wood"},Invulnerable:1,id:"spawner_minecart"}],id:"enderman",ActiveEffects:[{Duration:3600,Id:14b,Amplifier:0b}]}],id:"enderman",ActiveEffects:[{Duration:3600,Id:14b,Amplifier:0b}]}],id:"enderman",ActiveEffects:[{Duration:3600,Id:14b,Amplifier:0b}]}],Health:800.0f,Attributes:[{Base:800.0d,Name:"generic.max_health"},{Base:40.0d,Name:"generic.attack_damage"},{Base:1.0d,Name:"generic.knockback_resistance"}],id:"enderman",ActiveEffects:[{Duration:3600,Id:14b,Amplifier:0b}],Tags:["SkillMob","WarpOnly","leap"]}],Health:0.0f,DeathTime:19s,id:"villager",ActiveEffects:[{ShowParticles:0b,Duration:20,Id:14b,Amplifier:0b}]}
 
 # 例：data modify storage asset: mob set value {Passengers: [{CustomName: '{"text":"デイドラ"}', CanBreakDoors: 1b, Health: 200.0f, ArmorItems: [{id: "minecraft:leather_boots", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのブーツ"}'}, Damage: 0}}, {id: "minecraft:leather_leggings", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのグリーヴ"}'}, Damage: 0}}, {id: "minecraft:leather_chestplate", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのキュイラス"}'}, Damage: 0}}, {id: "minecraft:damaged_anvil", Count: 65b, tag: {display: {Name: '{"text":"デイドラの兜"}'}}}], Attributes: [{Base: 200.0d, Name: "generic.max_health"}, {Base: 1.0d, Name: "generic.knockback_resistance"}, {Base: 10.0d, Name: "generic.attack_damage"}], id: "minecraft:zombie", ActiveEffects: [{ShowParticles: 0b, Duration: 2000000000, Id: 14b, Amplifier: 1b}, {ShowParticles: 0b, Duration: 2000000000, Id: 12b, Amplifier: 1b}, {ShowParticles: 0b, Duration: 2000000000, Id: 1b, Amplifier: 4b}, {ShowParticles: 0b, Duration: 2000000000, Id: 8b, Amplifier: 10b}], HandItems: [{id: "minecraft:stone_sword", Count: 65b, tag: {display: {Name: '{"text":"アカヴィリ刀"}'}, enchantments: [{lvl: 20s, id: "minecraft:fire_aspect"}, {lvl: 20s, id: "minecraft:knockback"}], Damage: 0}}], CustomNameVisible: 1b}], Health: 0.0f, DeathTime: 19s, Xp: 0, VillagerData: {profession: "minecraft:farmer", level: 1, type: "minecraft:plains"}, id: "minecraft:villager"}
@@ -14,33 +9,6 @@ data modify storage asset: mob set value {Passengers:[{CustomName:'{"text":"魔�
 
 ### idを設定
 # data modify storage asset: mob.id set value "skeleton"
-
-### 体力等nbtを設定
-# 体力
-# data modify storage asset: mob.Health set value 20
-# 緩衝体力
-# data modify storage asset: mob.AbsorptionAmount set value 20
-# AIを持っているか
-# data modify storage asset: mob.NoAI set value true
-# 無敵か
-# data modify storage asset: mob.Invulnerable set value true
-# 音を出すか
-# data modify storage asset: mob.Silent set value true
-# 光るか
-# data modify storage asset: mob.Glowing set value true
-# デスポーンするか
-# data modify storage asset: mob.PersistenceRequired set value true
-# 名前
-# data modify storage asset: mob.CustomName set value '{"text":"example"}'
-# 名前を表示するか
-# data modify storage asset: mob.CustomNameVisible set value true
-# 死亡時のルートテーブル
-# data modify storage asset: mob.DeathLootTable set value "empty"
-# Tags
-# data modify storage asset: mob.Tags set value ["example"]
-# ポータルに入るまでのクールダウン。"CooldownRequired"というtagを付けているとこのnbtが0の時自動で消滅する
-# data modify storage asset: mob.PortalCooldown set value 0
-# 可読性や編集の手間を考慮しなければこれらを全て一つに纏めることも可能です
 
 
 ### Attributes
@@ -133,25 +101,3 @@ data modify storage asset: mob set value {Passengers:[{CustomName:'{"text":"魔�
 # Id,Amplifier,Duration,ShowIcon,ShowParticle,Ambient
 
 
-### Passengers
-# 一番面倒です
-# まず、mobデータを避難させます
-# data modify storage _: _ set from storage asset: mob
-# 次に、乗せたいmobがasset mobの場合dataを呼び出します
-# 0001.the_white
-# data modify storage asset:context id set value 1
-# function #asset:mob/get_data
-# 呼び出したdataを避難させたdataのPassengersに追加します
-# data modify storage _: _.Passengers append from storage asset: mob
-# 最後にmobデータを戻す...といきたいところですが、他にも乗せたいmobがいる場合はこのまま続けます
-# 次のmobのためにmobデータを一度破棄します
-# data remove storage asset: mob
-# 次のmobがasset mobなら先程の手順を繰り返します。そうでなければ、直接nbtを指定します
-# 今回はAeCを騎乗させることにします(なんということでしょう、これまでやってきたことを繰り返すことになります)
-# data modify storage asset: mob.id set value "area_effect_cloud"
-# data modify storage asset: mob set value {Duration:32767,WatiTime:0,Particle:"end_rod"}
-# data modify storage asset: mob.Effects set value [{Id:1,Amplifier:1,Duration:1}]
-# data modify storage _: _.Passengers append from storage asset: mob
-# 最後に、mobデータを戻して避難用storageを削除します
-# data modify storage asset: mob set from storage _: _
-# data remove storage _: _

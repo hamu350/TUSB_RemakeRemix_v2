@@ -1,8 +1,5 @@
 #> asset:mob/3604.infinity_boss/data/2.data_set
 
-# 最終的にPassengersやスポナーの中身に使える形になればそこまでがどのような形でもいい
-
-# dataを初期化
     data remove storage asset: mob
 
 ### idを設定

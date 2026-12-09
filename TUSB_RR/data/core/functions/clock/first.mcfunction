@@ -42,6 +42,7 @@
     scoreboard players set @a[predicate=world_manager:area/move/table_mountain] AreaChangeFlag 11
     scoreboard players set @a[predicate=world_manager:area/move/gullivers_land] AreaChangeFlag 12
     scoreboard players set @a[predicate=world_manager:area/move/tocult_colde] AreaChangeFlag 13
+    scoreboard players set @a[predicate=world_manager:area/move/chaos] AreaChangeFlag 20
     scoreboard players set @a[predicate=world_manager:area/move/nether] AreaChangeFlag -100
     scoreboard players set @a[predicate=world_manager:area/move/nether_trial] AreaChangeFlag -90
     scoreboard players set @a[predicate=world_manager:area/move/nether_dungeon] AreaChangeFlag -89

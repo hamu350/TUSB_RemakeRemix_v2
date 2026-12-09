@@ -3,4 +3,4 @@
 
 # asset:context {id:0}の部分を作るmobのidに変える
 execute if data storage asset:context {id:2420} run function asset:mob/2420.tower_pufferfish/data/2.data_set
-# functionの2420.tower_pufferfishを変えたフォルダの名前にする(例:0001.the_white)
+# 2420.tower_pufferfishを変えたフォルダの名前にする(例:0001.the_white)

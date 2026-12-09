@@ -1,8 +1,5 @@
 #> asset:mob/4806.old_shinen/data/2.data_set
 
-# 最終的にPassengersやスポナーの中身に使える形になればそこまでがどのような形でもいい
-
-# dataを初期化
 data remove storage asset: mob
 
 # この下のコメント郡は無視！mobを編集する時には使うよ
@@ -83,75 +80,9 @@ data modify storage asset: mob merge value {HandItems: [{id: "minecraft:diamond_
 data modify storage asset: mob.ArmorDropChances set value [0.0F,0.0F,0.0F,0.0F]
 data modify storage asset: mob.HandDropChances set value [0.0F,0.0F]
 
-
-### ActiveEffects
-# 直接nbtを指定して追加します
-#effect一覧
-    #{Name:speed,id:1} 移動速度上昇 +lv*20%
-    #{Name:slowness,id:2} 移動速度低下 -lv*15%
-    #{Name:haste,id:3} 採掘速度上昇 +lv*20%
-    #{Name:mining_fatigue,id:4} 採掘速度低下 1*0.3^lv
-    #{Name:strength,id:5} 攻撃力上昇 +lv*3
-    #{Name:instant_health,id:6} 即時回復 2^lv*2
-    #{Name:instant_damage,id:7} 即時ダメージ 2^lv*3
-    #{Name:jump_boost,id:8} 跳躍力上昇 1.25*(lv*0.5)
-    #{Name:nausea,id:9} 吐き気
-    #{Name:regeneration,id:10} 再生
-    #{Name:resistance,id:11} 耐性 100-lv*20%
-    #{Name:fire_resistance,id:12} 火炎耐性
-    #{Name:water_breathing,id:13} 水中呼吸
-    #{Name:invisibility,id:14} 透明化 player_manager:invisible
-    #{Name:blindness,id:15} 盲目
-    #{Name:night_vision,id:16} 暗視
-    #{Name:hunger,id:17} 空腹
-    #{Name:weakness,id:18} 弱体化 -lv*4
-    #{Name:poison,id:19} 毒
-    #{Name:wither,id:20} ウィザー
-    #{Name:health_boots,id:21} 体力増強 +lv*4
-    #{Name:absorption,id:22} 緩衝体力増加 +lv*4
-    #{Name:saturation,id:23} 満腹度回復 +lv*1
-    #{Name:glowing,id:24} 発光
-    #{Name:levitation,id:25} 浮遊
-    #{Name:luck,id:26} 運
-    #{Name:bad_luck,id:27} 不運
-    #{Name:slow_falling,id:28} 低速落下
-    #{Name:conduit_power,id:29} コンジットパワー
-    #{Name:dolphins_grace,id:30} イルカの好意
-    #{Name:bad_omen,id:31} 不吉な予感
-    #{Name:hero_of_the_village,id:32} 村の英雄
-    #{Name:darkness,id:33} 暗闇
-    # 詳しくはwiki見てね！
-# data modify storage asset: mob.ActiveEffects append value {Id:0,Amplifier:1,Duration:600,ShowParticles:0b}
-# data modify storage asset: mob.ActiveEffects append value {Id:5,Amplifier:4,Duration:600,ShowParticles:0b}
-# 或いは...
-# data modify storage asset: mob.ActiveEffects set value [{Id:0,Amplifier:1,Duration:600,ShowParticles:0b},{Id:5,Amplifier:4,Duration:600,ShowParticles:0b}]
-# このように一行に纏めることも可能。ただし、可読性は下がるかな
-# Id,Amplifier,Duration,ShowIcon,ShowParticle,Ambient
 data modify storage asset: mob.ActiveEffects set value [{Ambient: 0b, ShowIcon: 0b, ShowParticles: 0b, Duration: 2147483482, Id: 14, Amplifier: 127b}, {Ambient: 0b, ShowIcon: 0b, ShowParticles: 0b, Duration: 2147483482, Id: 8, Amplifier: 4b}, {Ambient: 0b, ShowIcon: 0b, ShowParticles: 0b, Duration: 2147483482, Id: 11, Amplifier: 1b}]
 
 
-### Passengers
-# 一番面倒です
-# まず、mobデータを避難させます
-# data modify storage _: _ set from storage asset: mob
-# 次に、乗せたいmobがasset mobの場合dataを呼び出します
-# 0001.the_white
-# data modify storage asset:context id set value 1
-# function #asset:mob/get_data
-# 呼び出したdataを避難させたdataのPassengersに追加します
-# data modify storage _: _.Passengers append from storage asset: mob
-# 最後にmobデータを戻す...といきたいところですが、他にも乗せたいmobがいる場合はこのまま続けます
-# 次のmobのためにmobデータを一度破棄します
-# data remove storage asset: mob
-# 次のmobがasset mobなら先程の手順を繰り返します。そうでなければ、直接nbtを指定します
-# 今回はAECを騎乗させることにします(なんということでしょう、これまでやってきたことを繰り返すことになります)
-# data modify storage asset: mob.id set value "area_effect_cloud"
-# data modify storage asset: mob set value {Duration:32767,WatiTime:0,Particle:"end_rod"}
-# data modify storage asset: mob.Effects set value [{Id:1,Amplifier:1,Duration:1}]
-# data modify storage _: _.Passengers append from storage asset: mob
-# 最後に、mobデータを戻して避難用storageを削除します
-# data modify storage asset: mob set from storage _: _
-# data remove storage _: _
 
 # 最後に、経験値騎乗にします
 data modify storage _: _ set from storage asset: mob

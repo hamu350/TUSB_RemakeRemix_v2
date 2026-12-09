@@ -50,7 +50,6 @@ execute if entity @s[advancements={player_manager:block_interact/sign_event={aug
 
 ## テーブルマウンテンの帰還の看板
 execute if entity @s[advancements={player_manager:block_interact/sign_event={return_from_table=true}}] run function player_manager:block_interact/sign_event/return_from_table/
-execute if entity @s[advancements={player_manager:block_interact/sign_event={unseal_table=true}}] run function player_manager:block_interact/sign_event/unseal_table/
 
 ## 時計島の看板
 execute if entity @s[advancements={player_manager:block_interact/sign_event={clock_notice=true}}] run tellraw @s [{"text":" 大きな時計だ。目覚ましがセットされている。\n ","color":"dark_aqua"},{"text":"注意：岩盤の枠内に設置されたブロックは消える事があります。","color":"yellow","underlined":true}]

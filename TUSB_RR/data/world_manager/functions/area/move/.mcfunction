@@ -23,6 +23,7 @@ execute if entity @s[scores={AreaChangeFlag=-100}] run function world_manager:ar
 execute if entity @s[scores={AreaChangeFlag=-90}] run function world_manager:area/move/nether_trial
 execute if entity @s[scores={AreaChangeFlag=-89}] run function world_manager:area/move/nether_dungeon
 execute if entity @s[scores={AreaChangeFlag=110}] run function world_manager:area/move/end
+execute if entity @s[scores={AreaChangeFlag=20}] run function world_manager:area/move/chaos
 
 ### エリア移動時に初期地点があった場合、そこに移動させる
 ### TODO: あとで座標ベタ打ちに変えた方がいいよ
@@ -40,4 +41,4 @@ execute if entity @s[x=-2725,y=88,z=-382,distance=..2,scores={AreaChangeFlag=10}
 scoreboard players set @s AreaChangeFlag -999
 
 # 一部アイテム消去
-clear @s #all{NoTakeout:1b}
+clear @s #all{NotTakeout:1b}

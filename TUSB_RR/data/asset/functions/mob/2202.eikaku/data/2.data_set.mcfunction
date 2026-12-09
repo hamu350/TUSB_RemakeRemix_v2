@@ -1,11 +1,6 @@
 #> asset:mob/2202.eikaku/data/2.data_set
 
-# 最終的にPassengersやスポナーの中身に使える形になればそこまでがどのような形でもいい
-
-# dataを初期化
 data remove storage asset: mob
-
-# ここに取ってきたデータを入れる。取得用コマンド：/data get entity @e[type=minecraft:spawner_minecart,limit=1,sort=nearest,distance=..6] SpawnData.entity
 # 例：data modify storage asset: mob set value {Passengers: [{CustomName: '{"text":"デイドラ"}', CanBreakDoors: 1b, Health: 200.0f, ArmorItems: [{id: "minecraft:leather_boots", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのブーツ"}'}, Damage: 0}}, {id: "minecraft:leather_leggings", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのグリーヴ"}'}, Damage: 0}}, {id: "minecraft:leather_chestplate", Count: 65b, tag: {display: {color: 16711935, Name: '{"text":"デイドラのキュイラス"}'}, Damage: 0}}, {id: "minecraft:damaged_anvil", Count: 65b, tag: {display: {Name: '{"text":"デイドラの兜"}'}}}], Attributes: [{Base: 200.0d, Name: "generic.max_health"}, {Base: 1.0d, Name: "generic.knockback_resistance"}, {Base: 10.0d, Name: "generic.attack_damage"}], id: "minecraft:zombie", ActiveEffects: [{ShowParticles: 0b, Duration: 2000000000, Id: 14b, Amplifier: 1b}, {ShowParticles: 0b, Duration: 2000000000, Id: 12b, Amplifier: 1b}, {ShowParticles: 0b, Duration: 2000000000, Id: 1b, Amplifier: 4b}, {ShowParticles: 0b, Duration: 2000000000, Id: 8b, Amplifier: 10b}], HandItems: [{id: "minecraft:stone_sword", Count: 65b, tag: {display: {Name: '{"text":"アカヴィリ刀"}'}, Enchantments: [{lvl: 20s, id: "minecraft:fire_aspect"}, {lvl: 20s, id: "minecraft:knockback"}], Damage: 0}}], CustomNameVisible: 1b}], Health: 0.0f, DeathTime: 19s, Xp: 0, VillagerData: {profession: "minecraft:farmer", level: 1, type: "minecraft:plains"}, id: "minecraft:villager"}
 data modify storage asset: mob set value {Passengers: [{CustomName: '{"text":"鋭角様"}', Health: 450.0f, ArmorItems: [{id: "minecraft:leather_boots", Count: 65b, tag: {RepairCost: 1000000000, display: {color: 16772608, Name: '{"text":"チェイサーの靴"}'}, Enchantments: [{lvl: 10s, id: "minecraft:fire_protection"}, {lvl: 10s, id: "minecraft:feather_falling"}, {lvl: 10s, id: "minecraft:blast_protection"}], Damage: 0}}, {id: "minecraft:leather_leggings", Count: 65b, tag: {RepairCost: 1000000000, display: {color: 16772608, Name: '{"text":"チェイサーのズボン"}'}, Enchantments: [{lvl: 10s, id: "minecraft:fire_protection"}, {lvl: 10s, id: "minecraft:feather_falling"}, {lvl: 10s, id: "minecraft:blast_protection"}], Damage: 0}}, {id: "minecraft:leather_chestplate", Count: 65b, tag: {RepairCost: 1000000000, display: {color: 16772608, Name: '{"text":"チェイサーの服"}'}, Enchantments: [{lvl: 10s, id: "minecraft:fire_protection"}, {lvl: 10s, id: "minecraft:feather_falling"}, {lvl: 10s, id: "minecraft:blast_protection"}], Damage: 0}}, {id: "minecraft:dragon_egg", Count: 65b, tag: {RepairCost: 1000000000, Enchantments: [{lvl: 10s, id: "minecraft:blast_protection"}]}}], Attributes: [{Base: 450.0d, Name: "generic.max_health"}, {Base: 1.0d, Name: "generic.knockback_resistance"}], id: "minecraft:skeleton", ActiveEffects: [{ShowParticles: 0b, Duration: 2000000000, Id: 14b, Amplifier: 1b}], CustomNameVisible: 1b, HandItems: [{id: "minecraft:bow", Count: 65b, tag: {RepairCost: 1000000000, display: {Name: '{"text":"チェイサーの弓"}'}, Enchantments: [{lvl: 35s, id: "minecraft:power"}, {lvl: 15s, id: "minecraft:punch"}], Damage: 0}}]}], Health: 0.0f, DeathTime: 19s, Xp: 0, VillagerData: {profession: "minecraft:farmer", level: 1, type: "minecraft:plains"}, id: "minecraft:villager"}
 # この下のコメント郡は無視！mobを編集する時には使うよ
@@ -110,26 +105,3 @@ data modify storage asset: mob set value {Passengers: [{CustomName: '{"text":"�
 # このように一行に纏めることも可能。ただし、可読性は下がるかな
 # Id,Amplifier,Duration,ShowIcon,ShowParticle,Ambient
 
-
-### Passengers
-# 一番面倒です
-# まず、mobデータを避難させます
-# data modify storage _: _ set from storage asset: mob
-# 次に、乗せたいmobがasset mobの場合dataを呼び出します
-# 0001.the_white
-# data modify storage asset:context id set value 1
-# function #asset:mob/get_data
-# 呼び出したdataを避難させたdataのPassengersに追加します
-# data modify storage _: _.Passengers append from storage asset: mob
-# 最後にmobデータを戻す...といきたいところですが、他にも乗せたいmobがいる場合はこのまま続けます
-# 次のmobのためにmobデータを一度破棄します
-# data remove storage asset: mob
-# 次のmobがasset mobなら先程の手順を繰り返します。そうでなければ、直接nbtを指定します
-# 今回はAECを騎乗させることにします(なんということでしょう、これまでやってきたことを繰り返すことになります)
-# data modify storage asset: mob.id set value "area_effect_cloud"
-# data modify storage asset: mob set value {Duration:32767,WatiTime:0,Particle:"end_rod"}
-# data modify storage asset: mob.Effects set value [{Id:1,Amplifier:1,Duration:1}]
-# data modify storage _: _.Passengers append from storage asset: mob
-# 最後に、mobデータを戻して避難用storageを削除します
-# data modify storage asset: mob set from storage _: _
-# data remove storage _: _

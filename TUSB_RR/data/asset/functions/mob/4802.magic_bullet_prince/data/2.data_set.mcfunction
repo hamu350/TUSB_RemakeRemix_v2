@@ -1,11 +1,8 @@
 #> asset:mob/4802.magic_bullet_prince/data/2.data_set
 
-# 最終的にPassengersやスポナーの中身に使える形になればそこまでがどのような形でもいい
 
 
 
-
-# dataを初期化
 data remove storage asset: mob
 
 # 手順：皇子を作る→魔のワゴンを作る(スポナー乗せたり)→魔のワゴンに皇子を乗せる→村人騎乗コウモリを作る→魔のワゴンを乗せる

@@ -4,6 +4,5 @@
 #
 #
 
-tellraw @s [{"translate":"= メニュー ="}]
 scoreboard players enable @s ShowMenu
 scoreboard players set @s ShowMenu 1
