@@ -58,9 +58,6 @@
 # ネザー火山噴火
     execute as @a[scores={MineNetherrack=1..}] at @s run function world_manager:dimension/nether/volcano/
 
-# サボテン島の罠 もとい サトウキビ島
-    execute positioned 39 7 67 if entity @a[distance=..10,limit=1] run function world_manager:dimension/skylands/sealed_alter/
-
 # 透明化＆エーテル Invisible
     execute as @a[nbt={ActiveEffects:[{Id:14}]}] at @s run function player_manager:effect/invisible/
 

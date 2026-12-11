@@ -18,10 +18,10 @@
 # 不滅
     # TypeCheckedされると不都合なのでここ
     # 使用しても消えないようになるエンチャント
-    tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
-    execute as @a[tag=Undying] at @s unless predicate player_manager:open_container run function player_manager:custom_item/undying/
-    tag @a[tag=Undying] remove Undying
-    tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
+    # tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
+    # execute as @a[tag=Undying] at @s unless predicate player_manager:open_container run function player_manager:custom_item/undying/
+    # tag @a[tag=Undying] remove Undying
+    # tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
 
 # TypeCheck 新しくでてきた敵に色々設定するやつ
     execute as @e[type=!#lib:ignore_type_check,type=!area_effect_cloud,tag=!TypeChecked] at @s run function mob_manager:entity/type_check
