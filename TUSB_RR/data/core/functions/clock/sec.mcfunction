@@ -58,7 +58,8 @@
     execute as @a[tag=Doom] run function player_manager:effect/invisible/doom/count
 
 # サバイバルスポナー処理
-    execute as @e[tag=SpawnerCore] at @s if block ~ ~ ~ minecraft:air run kill @e[distance=..0.99,tag=Spawner,limit=2,sort=nearest]
+    execute as @e[type=minecraft:spawner_minecart,tag=SpawnerCore] at @s if block ~ ~ ~ minecraft:air run kill @s
+    execute as @e[type=minecraft:armor_stand,tag=Spawner] at @s unless entity @e[type=minecraft:spawner_minecart,tag=SpawnerCore,distance=..0.99] run kill @s
 
 # CooldownRequired 誤差許容長期用
     tag @e[tag=CooldownRequiredLong,nbt={PortalCooldown:0}] add Garbage
