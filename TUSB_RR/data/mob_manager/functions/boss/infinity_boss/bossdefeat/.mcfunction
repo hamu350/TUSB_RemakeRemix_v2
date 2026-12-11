@@ -1,20 +1,11 @@
 #> mob_manager:boss/infinity_boss/bossdefeat/
 # ボスが敗北した時実行
 
-# ボス部屋解放
-data modify storage tusb_remake: infinity_boss.battle set value 0b
-
-# タグ外し
-tag @a remove InfinityBossBattle
-
 # 勝利宣言
-tellraw @a {"text":"§0§k?§b§k?§0§k?§6§k?§0§k?§c§k?§0§k?§5§k?§0§k?§f§k?§0§k?§4§k?§0§k?§rは討伐された！"}
-
-# ボスボタン配置
-setblock -3001 200 0 minecraft:stone_button[face=floor]
-
-# 帰還看板配置
-setblock -2996 199 0 minecraft:warped_sign[rotation=4]{Text1:'{"text":""}',Text2:'{"text":"\\u5e30\\u9084","bold":true,"color":"#FFFFFF"}',Text3:'{"text":"\\u203b\\u30a2\\u30a4\\u30c6\\u30e0\\u306f","bold":true,"color":"red"}',Text4:'{"text":"\\u6301\\u3061\\u5e30\\u308c\\u307e\\u305b\\u3093","bold":true,"color":"red"}'}
+tellraw @a {"text":"§0§k|||§r §5混沌§0ヲ齎スモノ§0§k |||§rは討伐された！"}
 
 # 報酬配置
 function mob_manager:boss/infinity_boss/bossdefeat/reward
+
+# reset
+function mob_manager:boss/infinity_boss/reset

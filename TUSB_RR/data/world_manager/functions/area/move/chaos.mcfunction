@@ -1,9 +1,9 @@
 #> world_manager:area/move/chaos
-# 混沌ノ領域に移動したときの演出
+# 移動したときの演出
 
-playsound minecraft:entity.evoker.prepare_attack master @a ~ ~ ~ 0.5 1 0.0
-title @s subtitle {"text":"= Realm of Chaos =","italic":true,"color":"dark_blue"}
-title @s title {"text":"混沌ノ領域","color":"dark_purple","bold":true,"underlined":true}
+execute at @s run playsound minecraft:entity.evoker.prepare_attack master @s ~ ~ ~ 4 1 0
+title @s subtitle {"text":"§1= Space Time : §k??? §1=","italic":true}
+title @s title {"text":"時空間ノ狭間","color":"light_purple","bold":true,"underlined":true}
 
 ### Adv処理
 tag @s add Adv

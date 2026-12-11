@@ -24,6 +24,6 @@
     execute if entity @s[tag=GameMasterArea] run effect clear @s
 
 # 通過
-    execute if entity @s[tag=GameMasterArea] unless data entity @s Inventory[0] run tp @s -2964 -60 -41 270 0
+    execute if entity @s[tag=GameMasterArea] unless data entity @s Inventory[0] run tp @s -3000 -30 -0 270 0
 
 tag @s remove GameMasterArea

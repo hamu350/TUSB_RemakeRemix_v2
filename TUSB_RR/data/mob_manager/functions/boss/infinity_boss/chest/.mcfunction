@@ -9,6 +9,6 @@ data modify storage tusb_remake: infinity_boss.chast.Items[].tag.UUID set from s
 data modify storage tusb_remake: infinity_boss.chastB.Items[].tag.UUID set from storage tusb_remake: infinity_boss.item_uuid
 
 #チェストにぶちこみ
-data modify block -2712 74 -378 Items set from storage tusb_remake: infinity_boss.chast.Items
+data modify block -3049 0 3 Items set from storage tusb_remake: infinity_boss.chast.Items
 
-data modify block -2712 74 -379 Items set from storage tusb_remake: infinity_boss.chastB.Items
+data modify block -3050 0 3 Items set from storage tusb_remake: infinity_boss.chastB.Items

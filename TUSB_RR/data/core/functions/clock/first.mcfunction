@@ -1,7 +1,6 @@
 #> core:clock/first
 # 毎ティック最初に実行したいもの
 
-
 # ワープポータル処理待ちの時はチェックする
     execute as @a[tag=PortalCheck] at @s run function world_manager:warp/
 
@@ -43,11 +42,12 @@
     scoreboard players set @a[predicate=world_manager:area/move/gullivers_land] AreaChangeFlag 12
     scoreboard players set @a[predicate=world_manager:area/move/tocult_colde] AreaChangeFlag 13
     scoreboard players set @a[predicate=world_manager:area/move/chaos] AreaChangeFlag 20
+    scoreboard players set @a[predicate=world_manager:area/move/chaos_skyland] AreaChangeFlag 21
     scoreboard players set @a[predicate=world_manager:area/move/nether] AreaChangeFlag -100
     scoreboard players set @a[predicate=world_manager:area/move/nether_trial] AreaChangeFlag -90
     scoreboard players set @a[predicate=world_manager:area/move/nether_dungeon] AreaChangeFlag -89
-# エリア変更処理
-    execute as @a[scores={AreaChangeFlag=-100..}] run function world_manager:area/move/
+    # エリア変更処理
+        execute as @a[scores={AreaChangeFlag=-100..}] run function world_manager:area/move/
 
 # ゲームモード変更
     # adv→suv

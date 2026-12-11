@@ -150,16 +150,16 @@
                     "dimension": "minecraft:overworld",
                     "position": {
                         "x": {
-                            "min": -2712,
-                            "max": -2711  
+                            "min": -2999,
+                            "max": -2997  
                         },
                         "y": {
-                            "min": 74,
-                            "max": 75
+                            "min": -31,
+                            "max": -30
                         },
                         "z": {
-                            "min": -379,
-                            "max": -377
+                            "min": -5,
+                            "max": -4
                         }
                     }
                 }
@@ -183,16 +183,16 @@
                     "dimension": "minecraft:overworld",
                     "position": {
                         "x": {
-                            "min": -2964,
-                            "max": -2962
+                            "min": -3050,
+                            "max": -3048
                         },
                         "y": {
-                            "min": -59,
-                            "max": -58
+                            "min": 0,
+                            "max": 1
                         },
                         "z": {
-                            "min": -46,
-                            "max": -45
+                            "min": 3,
+                            "max": 4
                         }
                     }
                 }

@@ -1,8 +1,19 @@
-#> mob_manager:boss/game_master/akkkill
+#> mob_manager:boss/game_master/reset
 #
-# 
-#
-# @within function mob_manager:boss/game_master/bossdefeat/
+
+# ボス部屋解放
+data modify storage tusb_remake: game_master.battle set value 0b
+
+data modify storage tusb_remake: game_master.live set value 0b
+
+# ボスボタン配置
+setblock -3014 101 0 light_weighted_pressure_plate
+
+# 帰還看板配置
+setblock -3007 100 0 minecraft:warped_sign[rotation=4]{Text1:'{"text":""}',Text2:'{"text":"\\u5e30\\u9084","bold":true,"color":"#FFFFFF"}',Text3:'{"text":"\\u203b\\u30a2\\u30a4\\u30c6\\u30e0\\u306f","bold":true,"color":"red"}',Text4:'{"text":"\\u6301\\u3061\\u5e30\\u308c\\u307e\\u305b\\u3093","bold":true,"color":"red"}'}
+
+# ボスバー消し
+bossbar set game_master visible false
 
 # 敵消し
 execute as @e[type=armor_stand,tag=Boss_Marker.C] at @s run tag @e[distance=..60,tag=Enemy] add Garbage

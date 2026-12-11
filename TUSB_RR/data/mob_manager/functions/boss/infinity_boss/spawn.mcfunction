@@ -1,7 +1,7 @@
 #> mob_manager:boss/infinity_boss/spawn
 
 # ボスデータセット
-function asset:mob/3604.infinity_boss/data/2.data_set
+function asset:mob/2001/data/2.data_set
 # 人数によって緩衝体力とボスバー
 execute store result storage asset: mob.AbsorptionAmount int 1000 if entity @a[tag=InfinityBossBattle,tag=!Spectator]
 execute unless entity @a[tag=InfinityBossBattle,gamemode=!spectator] run data modify storage asset: mob.AbsorptionAmount set value 10000

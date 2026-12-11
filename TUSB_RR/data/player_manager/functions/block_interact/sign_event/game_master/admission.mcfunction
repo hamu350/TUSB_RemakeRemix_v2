@@ -19,10 +19,10 @@ execute if data storage tusb_remake: settings{toculting:1b} unless data storage 
 execute if data storage tusb_remake: settings{toculting:1b} if data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 if entity @p[tag=GameMasterBattle] run give @p torch 64
 
 # 戦闘外なので誰でもウェルカム
-execute unless data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 run tp @p -3003 100 0 90 0
+execute unless data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 run tp @p -3000 100 0 90 0
 
 # 関係者なので入場可能
-execute if data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 if entity @p[tag=GameMasterBattle] run tp @p -3003 100 0 90 00
+execute if data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 if entity @p[tag=GameMasterBattle] run tp @p -3000 100 0 90 00
 
 # 敵、アイテム削除
 execute unless data storage tusb_remake: game_master{battle:1b} as @e[type=armor_stand,tag=Boss_Marker.C] at @s run tag @e[tag=Enemy,distance=..60] add Garbage

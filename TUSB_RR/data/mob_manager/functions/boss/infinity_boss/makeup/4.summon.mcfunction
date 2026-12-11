@@ -4,11 +4,10 @@
 
 scoreboard players reset Count MakeupTick.B
 
-
 # title
 title @a[distance=..64] times 10 60 20
-title @a[distance=..64] title {"text":"§0§k|||§r §4game master §0§k|||§r"}
-title @a[distance=..64] subtitle {"text":"§4§k|||§r §o§0終わりなき遊戯§4§k|||§r §4","bold":true}
+title @a[distance=..64] title {"text":"§0§k|||§r §5混沌§0ヲ齎スモノ§0§k |||§r"}
+title @a[distance=..64] subtitle {"text":"§5§k|||§r §o§0融合せし世界の思念§5§k |||§r","bold":true}
 
 # vfx
 execute positioned ~ ~1 ~ run function mob_manager:boss/infinity_boss/makeup/vfx

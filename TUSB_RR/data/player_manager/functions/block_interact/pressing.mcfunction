@@ -17,6 +17,6 @@ execute if entity @s[advancements={player_manager:block_interact/press={unlock_t
 execute if entity @s[advancements={player_manager:block_interact/press={new_dimension=true}}] if predicate world_manager:area/skyland positioned -77 263 -84 align xyz unless entity @s[dx=0] run advancement revoke @s only player_manager:block_interact/press new_dimension
 
 ### もうGMの感圧版を押してないなら
-execute if entity @s[advancements={player_manager:block_interact/press={GM=true}}] in minecraft:overworld positioned -3015 101 0 align xyz unless entity @s[dx=0] run advancement revoke @s only player_manager:block_interact/press GM
+execute if entity @s[advancements={player_manager:block_interact/press={GM=true}}] in minecraft:overworld positioned -3014 101 0 align xyz unless entity @s[dx=0] run advancement revoke @s only player_manager:block_interact/press GM
 
 advancement revoke @s only player_manager:block_interact/pressing

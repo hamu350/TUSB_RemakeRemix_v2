@@ -1,7 +1,7 @@
 #> mob_manager:boss/game_master/5.spawn
 
 # ボスデータセット
-function asset:mob/3605.gamemaster/data/2.data_set
+function asset:mob/2002/data/2.data_set
 # 人数によって緩衝体力とボスバー
 execute store result storage asset: mob.AbsorptionAmount int 12000 if entity @a[tag=GameMasterBattle,gamemode=!spectator]
 execute store result score _ game_master.reward if entity @a[tag=GameMasterBattle,gamemode=!spectator]

@@ -602,25 +602,8 @@
 				"location": {
 					"block": {
 						"tag": "minecraft:signs",
-						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"bold\":true,\"color\":\"red\",\"text\":\"持ち帰れません\"}', x: -2996, Text3: '{\"bold\":true,\"color\":\"red\",\"text\":\"※アイテムは\"}', y: 199, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"帰還\"}', z: 0, Text1: '{\"text\":\"\"}', id: \"minecraft:sign\"}"
+						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"bold\":true,\"color\":\"red\",\"text\":\"持ち帰れません\"}', x: -2995, Text3: '{\"bold\":true,\"color\":\"red\",\"text\":\"※アイテムは\"}', y: 199, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"帰還\"}', z: 0, Text1: '{\"text\":\"\"}', id: \"minecraft:sign\"}"
 
-					}
-				}
-			}
-		},
-		"infinity_boss_admission": {
-			"trigger": "minecraft:item_used_on_block",
-			"conditions": {
-				"player": [
-					{
-						"condition": "reference",
-						"name": "player_manager:is_interactable"
-					}
-				],
-				"location": {
-					"block": {
-						"tag": "minecraft:signs",
-						"nbt": "{Text2: '{\"bold\":true,\"color\":\"white\",\"text\":\"ボス部屋へ行く\"}'}"
 					}
 				}
 			}
@@ -637,7 +620,7 @@
 				"location": {
 					"block": {
 						"tag": "minecraft:signs",
-						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"bold\":true,\"color\":\"red\",\"text\":\"持ち帰れません\"}', x: -2711, Text3: '{\"bold\":true,\"color\":\"red\",\"text\":\"※アイテムは\"}', y: 75, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"帰還\"}', z: -380, Text1: '{\"text\":\"\"}', id: \"minecraft:sign\"}"
+						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"bold\":true,\"color\":\"red\",\"text\":\"持ち帰れません\"}', x: -3051, Text3: '{\"bold\":true,\"color\":\"red\",\"text\":\"※アイテムは\"}', y: 1, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"帰還\"}', z: 2, Text1: '{\"text\":\"\"}', id: \"minecraft:sign\"}"
 					}
 				}
 			}
@@ -654,7 +637,7 @@
 				"location": {
 					"block": {
 						"tag": "minecraft:signs",
-						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"text\":\"\"}', x: -2706, Text3: '{\"text\":\"\"}', y: 74, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"チュートリアル\"}', z: -379, Text1: '{\"bold\":true,\"color\":\"#FFFFFF\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"function tusb_remake:sign_event/infinity_boss/tutorial\"},\"text\":\"周回ボス\"}', id: \"minecraft:sign\"}"
+						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"text\":\"\"}', x: -3050, Text3: '{\"text\":\"\"}', y: 0, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"チュートリアル\"}', z: -3, Text1: '{\"bold\":true,\"color\":\"#FFFFFF\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"function tusb_remake:sign_event/infinity_boss/tutorial\"},\"text\":\"周回ボス\"}', id: \"minecraft:sign\"}"
 					}
 				}
 			}
@@ -688,7 +671,7 @@
 				"location": {
 					"block": {
 						"tag": "minecraft:signs",
-						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"bold\":true,\"color\":\"red\",\"text\":\"持ち帰れません\"}', x: -3008, Text3: '{\"bold\":true,\"color\":\"red\",\"text\":\"※アイテムは\"}', y: 100, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"帰還\"}', z: 0, Text1: '{\"text\":\"\"}', id: \"minecraft:sign\"}"
+						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"bold\":true,\"color\":\"red\",\"text\":\"持ち帰れません\"}', x: -3007, Text3: '{\"bold\":true,\"color\":\"red\",\"text\":\"※アイテムは\"}', y: 100, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"帰還\"}', z: 0, Text1: '{\"text\":\"\"}', id: \"minecraft:sign\"}"
 					}
 				}
 			}
@@ -705,7 +688,7 @@
 				"location": {
 					"block": {
 						"tag": "minecraft:signs",
-						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"bold\":true,\"color\":\"red\",\"text\":\"持ち帰れません\"}', x: -3003, Text3: '{\"bold\":true,\"color\":\"red\",\"text\":\"※アイテムは\"}', y: -31, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"帰還\"}', z: 0, Text1: '{\"text\":\"\"}', id: \"minecraft:sign\"}"
+						"nbt": "{GlowingText: 0b, Color: \"black\", Text4: '{\"bold\":true,\"color\":\"red\",\"text\":\"持ち帰れません\"}', x: -3002, Text3: '{\"bold\":true,\"color\":\"red\",\"text\":\"※アイテムは\"}', y: -32, Text2: '{\"bold\":true,\"color\":\"#FFFFFF\",\"text\":\"帰還\"}', z: 0, Text1: '{\"text\":\"\"}', id: \"minecraft:sign\"}"
 					}
 				}
 			}
@@ -748,7 +731,6 @@
 			"like_snake_return",
 			"infinity_boss_prep_room_1",
 			"infinity_boss_prep_room_2",
-			"infinity_boss_admission",
 			"infinity_boss_extla",
 			"infinity_boss_tutorial",
 			"game_master_prep_room",
