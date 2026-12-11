@@ -1,0 +1,4 @@
+#> asset:mob/0313/data/2.data_set
+#
+# mob_0c29befb818e76d29370acfe
+data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{AbsorptionAmount:50.0f,ActiveEffects:[{Amplifier:3b,Duration:2147483647,Id:11b,ShowParticles:0b}],Attributes:[{Base:50.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],Passengers:[{ActiveEffects:[{Amplifier:3b,Duration:2147483647,Id:11b,ShowParticles:0b}],Attributes:[{Base:200.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:1000.0d,Name:"minecraft:generic.attack_damage"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],Health:200.0f,id:"minecraft:giant"}],Size:4,id:"minecraft:slime"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

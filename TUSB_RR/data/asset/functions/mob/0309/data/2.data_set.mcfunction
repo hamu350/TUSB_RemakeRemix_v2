@@ -1,0 +1,6 @@
+#> asset:mob/0309/data/2.data_set
+#
+# mob_cfa8faf69bb4a0beb936c676
+
+# ﾌﾟﾘｽﾞﾑｽﾗｲﾑ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{AbsorptionAmount:80.0f,ActiveEffects:[{Amplifier:1b,Duration:2147483647,Id:10b},{Amplifier:2b,Duration:2147483647,Id:8b}],ArmorItems:[{},{},{Count:1b,id:"minecraft:iron_chestplate",tag:{Damage:0,Enchantments:[{id:"minecraft:thorns",lvl:2s}]}},{}],Attributes:[{Base:80.0d,Name:"minecraft:generic.max_health"},{Base:0.4d,Name:"minecraft:generic.movement_speed"},{Base:2.0d,Name:"minecraft:generic.attack_damage"},{Base:0.3d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],CustomName:'{"text":"ﾌﾟﾘｽﾞﾑｽﾗｲﾑ"}',Health:80.0f,Passengers:[{ActiveEffects:[{Amplifier:1b,Duration:2147483647,Id:10b}],Attributes:[{Base:100.0d,Name:"minecraft:generic.max_health"},{Base:0.5d,Name:"minecraft:generic.knockback_resistance"}],CustomName:'{"text":"ﾌﾟﾘｽﾞﾑｽﾗｲﾑ"}',Health:100.0f,id:"minecraft:guardian"}],id:"minecraft:slime",ArmorDropChances:[0.085f,0.085f,0.0f,0.085f]}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

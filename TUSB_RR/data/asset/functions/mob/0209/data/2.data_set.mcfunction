@@ -1,0 +1,6 @@
+#> asset:mob/0209/data/2.data_set
+#
+# mob_cb6d16710919698cf6f39bf3
+
+# ﾌﾞﾚｲｽﾞｸﾘｰﾊﾟｰ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:1b,Duration:2147483647,Id:14b},{Amplifier:2b,Duration:2147483647,Id:11b},{Amplifier:2b,Duration:2147483647,Id:12b}],Attributes:[{Base:40.0d,Name:"minecraft:generic.max_health"},{Base:0.5d,Name:"minecraft:generic.movement_speed"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],CustomName:'{"text":"ﾌﾞﾚｲｽﾞｸﾘｰﾊﾟｰ"}',ExplosionRadius:3b,Fuse:7s,Health:40.0f,Passengers:[{ActiveEffects:[{Amplifier:1b,Duration:2147483647,Id:14b},{Amplifier:2b,Duration:2147483647,Id:11b}],ArmorItems:[{},{},{Count:1b,id:"minecraft:iron_chestplate",tag:{Damage:0,Enchantments:[{id:"minecraft:thorns",lvl:2s}]}},{}],Attributes:[{Base:60.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],CustomName:'{"text":"ﾌﾞﾚｲｽﾞｸﾘｰﾊﾟｰ"}',Health:60.0f,id:"minecraft:blaze",ArmorDropChances:[0.085f,0.085f,0.0f,0.085f]}],id:"minecraft:creeper",powered:1b}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

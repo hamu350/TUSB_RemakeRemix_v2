@@ -1,0 +1,6 @@
+#> asset:mob/0102/data/2.data_set
+#
+# mob_764e0e5c86d4291a58e04c11
+
+# キューブスナイパー
+data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{AbsorptionAmount:50s,Attributes:[{Base:10.0d,Name:"minecraft:generic.attack_damage"}],Passengers:[{ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{Damage:0,Enchantments:[{id:"minecraft:fire_protection",lvl:10s}],RepairCost:1000000000,display:{color:14483456}}},{Count:1b,id:"minecraft:leather_leggings",tag:{Damage:0,Enchantments:[{id:"minecraft:fire_protection",lvl:10s}],RepairCost:1000000000,display:{color:14483456}}},{Count:1b,id:"minecraft:leather_chestplate",tag:{Damage:0,Enchantments:[{id:"minecraft:fire_protection",lvl:10s}],RepairCost:1000000000,display:{color:14483456}}},{Count:1b,id:"minecraft:netherrack",tag:{Enchantments:[{id:"minecraft:fire_protection",lvl:10s}],RepairCost:1000000000}}],Attributes:[{Base:200.0d,Name:"minecraft:generic.max_health"}],CustomName:'{"text":"キューブスナイパー"}',HandItems:[{Count:1b,id:"minecraft:bow",tag:{Damage:0,Enchantments:[{id:"minecraft:power",lvl:2s},{id:"minecraft:flame",lvl:1s}],RepairCost:1000000000}}],id:"minecraft:skeleton",Health:200.0f,ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],HandDropChances:[0.0f,0.085f]}],Size:2,id:"minecraft:magma_cube"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

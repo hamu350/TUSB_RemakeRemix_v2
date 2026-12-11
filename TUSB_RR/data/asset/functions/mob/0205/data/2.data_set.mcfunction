@@ -1,0 +1,6 @@
+#> asset:mob/0205/data/2.data_set
+#
+# mob_79e7219f185ba7380085c08e
+
+# 小匠
+data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{Attributes:[{Base:20.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:0.4d,Name:"minecraft:generic.movement_speed"}],CustomName:'{"text":"小匠"}',CustomNameVisible:1b,ExplosionRadius:1b,Fuse:1s,Health:20.0f,id:"minecraft:creeper",powered:1b}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

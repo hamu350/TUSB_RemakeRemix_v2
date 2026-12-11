@@ -1,0 +1,6 @@
+#> asset:mob/0361/data/2.data_set
+#
+# mob_7dc76cd19b732363849060a3
+
+# ジョウヤダケ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:0b,Duration:1000000,Id:14b,ShowParticles:0b}],Anger:32767s,ArmorItems:[{},{Count:1b,id:"minecraft:iron_leggings",tag:{Damage:0}},{},{Count:1b,id:"minecraft:brown_mushroom_block"}],Attributes:[{Base:20.0d,Name:"minecraft:generic.max_health"},{Base:48.0d,Name:"minecraft:generic.follow_range"},{Base:0.1d,Name:"minecraft:generic.knockback_resistance"},{Base:0.2d,Name:"minecraft:generic.movement_speed"},{Base:4.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"ジョウヤダケ"}',HandItems:[],Health:100.0f,IsBaby:1b,Passengers:[{CustomName:'{"text":"ジョウヤダケの臭気"}',Duration:80,Effects:[{Amplifier:1b,Duration:100,Id:4b,ShowParticles:1b},{Amplifier:0b,Duration:100,Id:15b,ShowParticles:1b}],Particle:"minecraft:ambient_entity_effect",Radius:1.0f,id:"minecraft:area_effect_cloud"}],Silent:1b,id:"minecraft:zombified_piglin",ArmorDropChances:[0.085f,0.0f,0.085f,0.0f]}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

@@ -1,0 +1,4 @@
+#> asset:mob/0771/data/2.data_set
+#
+# mob_83c158c8046757b1ff595139
+data modify storage asset: mob set value {Fire:99s,Motion:[-3.1d,1.5d,-0.5d],damage:5.0d,id:"minecraft:arrow",life:1200s,pickup:1b}

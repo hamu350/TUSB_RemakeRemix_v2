@@ -1,0 +1,6 @@
+#> asset:mob/0001/data/2.data_set
+#
+# mob_53427cf82de25876c28546ac
+
+# ｱｰﾏｰｿﾞﾝﾋﾞ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:2b,Duration:2147483647,Id:8b}],ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{Damage:0}},{Count:1b,id:"minecraft:chainmail_leggings",tag:{Damage:0}},{Count:1b,id:"minecraft:leather_chestplate",tag:{Damage:0}},{Count:1b,id:"minecraft:chainmail_helmet",tag:{Damage:0}}],Attributes:[{Base:10.0d,Name:"minecraft:generic.max_health"},{Base:0.15d,Name:"minecraft:generic.movement_speed"},{Base:1.0d,Name:"minecraft:generic.attack_damage"},{Base:0.0d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"},{Base:1.0d,Name:"minecraft:zombie.spawn_reinforcements"}],CustomName:'{"text":"ｱｰﾏｰｿﾞﾝﾋﾞ"}',HandItems:[{Count:1b,id:"minecraft:iron_axe",tag:{Damage:0}},{Count:1b,id:"minecraft:shield",tag:{Damage:0}}],Health:10.0f,id:"minecraft:zombie",ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],HandDropChances:[0.0f,0.0f]}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

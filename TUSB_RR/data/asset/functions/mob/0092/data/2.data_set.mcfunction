@@ -1,0 +1,6 @@
+#> asset:mob/0092/data/2.data_set
+#
+# mob_0daec9d40412d2117310d905
+
+# アンデスアーチャー
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[],ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{Damage:0,display:{color:3093109}}},{Count:1b,id:"minecraft:iron_leggings",tag:{Damage:0}},{Count:1b,id:"minecraft:leather_chestplate",tag:{Damage:0,display:{color:13487103}}},{Count:1b,id:"minecraft:iron_helmet",tag:{Damage:0}}],Attributes:[{Base:50.0d,Name:"minecraft:generic.max_health"},{Base:48.0d,Name:"minecraft:generic.follow_range"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:0.3d,Name:"minecraft:generic.movement_speed"},{Base:5.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"アンデスアーチャー"}',DeathLootTable:"usb:entities/ice/mob2",HandItems:[{Count:1b,id:"minecraft:bow",tag:{Damage:0,Enchantments:[{id:"minecraft:power",lvl:3s},{id:"minecraft:punch",lvl:1s}],RepairCost:1000000000}},{}],Health:50.0f,Silent:1b,id:"minecraft:skeleton",ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],HandDropChances:[0.0f,0.085f]}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

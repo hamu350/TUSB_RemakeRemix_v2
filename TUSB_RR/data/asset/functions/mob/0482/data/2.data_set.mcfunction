@@ -1,0 +1,6 @@
+#> asset:mob/0482/data/2.data_set
+#
+# mob_056652be6ee4696bb23ba43f
+
+# フラッシュバインド
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:0b,Duration:700,Id:14b,ShowParticles:0b},{Amplifier:-10b,Duration:700,Id:25b,ShowParticles:0b}],Attributes:[{Base:100.0d,Name:"minecraft:generic.max_health"},{Base:48.0d,Name:"minecraft:generic.follow_range"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:0.65d,Name:"minecraft:generic.movement_speed"},{Base:0.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"フラッシュバインド"}',Health:100.0f,Lifetime:1800,Passengers:[{CustomName:'{"text":"フラッシュバインドオーラ"}',Duration:600,Effects:[],Particle:"minecraft:end_rod",Passengers:[{Duration:600,Effects:[{Amplifier:-20b,Duration:80,Id:25b},{Amplifier:5b,Duration:80,Id:4b},{Amplifier:0b,Duration:10,Id:15b},{Amplifier:5b,Duration:80,Id:2b}],Particle:"minecraft:block minecraft:air",Radius:1.55f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"}],Radius:0.001f,id:"minecraft:area_effect_cloud"},{id:"minecraft:ender_pearl"}],Silent:1b,id:"minecraft:endermite"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

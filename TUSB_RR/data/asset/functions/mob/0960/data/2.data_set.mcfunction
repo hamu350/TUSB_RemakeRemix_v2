@@ -1,0 +1,6 @@
+#> asset:mob/0960/data/2.data_set
+#
+# mob_37cd3fb377d218b555ac3bbc
+
+# LWS02
+data modify storage asset: mob set value {CustomDisplayTile:1b,CustomName:'{"text":"LWS02"}',DeathLootTable:"minecraft:empty",DisplayData:0,DisplayOffset:14,DisplayState:{Name:"minecraft:fire",Properties:{age:"0",east:"false",north:"false",south:"false",up:"false",west:"false"}},DisplayTile:"fire",Invulnerable:1b,Motion:[0.0d,0.1d,0.0d],NoGravity:1b,PortalCooldown:10,Tags:["CooldownRequired"],id:"minecraft:spawner_minecart",SpawnCount:16s,MaxNearbyEntities:99s,SpawnRange:16s,RequiredPlayerRange:80s,Delay:-1s,MaxSpawnDelay:6s,MinSpawnDelay:6s,SpawnPotentials:[{data:{entity:{CustomName:'{"text":"ファンタズムゲート"}',Duration:40,Effects:[{Amplifier:10b,Duration:80,Id:7b}],Particle:"minecraft:explosion",Passengers:[{Glowing:1b,id:"minecraft:ender_pearl"},{ActiveEffects:[{Amplifier:127b,Duration:2147483647,Id:14b,ShowParticles:0b}],Attributes:[{Base:200.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:80.0d,Name:"minecraft:generic.follow_range"}],Color:16b,CustomName:'{"text":"QuatreShot"}',DeathLootTable:"minecraft:empty",Health:200.0f,NoGravity:1b,Silent:1b,id:"minecraft:shulker"}],Radius:0.01f,RadiusOnUse:0.0f,ReapplicationDelay:0,WaitTime:180,id:"minecraft:area_effect_cloud"}},weight:1}]}

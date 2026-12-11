@@ -1,3 +1,3 @@
 #> asset:mob/data_reset
-# mobのデータがなかった場合に消し飛ばす
+# storage reset
 data remove storage asset: mob
