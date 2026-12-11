@@ -1,4 +1,4 @@
-#> world_manager:area/move/chaos
+#> world_manager:area/move/chaos_skyland
 # 混沌世界に移動したときの演出
 
 execute at @s run playsound minecraft:entity.evoker.prepare_attack master @s ~ ~ ~ 4 1 0

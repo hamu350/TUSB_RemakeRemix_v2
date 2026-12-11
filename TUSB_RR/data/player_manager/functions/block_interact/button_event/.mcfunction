@@ -2,8 +2,10 @@
 
 ## inf_boss
 execute if entity @s[advancements={player_manager:block_interact/button_event={inf_boss=true}}] run function mob_manager:boss/infinity_boss/makeup/1
-
 execute if entity @s[advancements={player_manager:block_interact/button_event={inf_boss_2=true}}] run function player_manager:block_interact/sign_event/infinity_boss/admission
+
+# 焼却炉
+execute if entity @s[advancements={player_manager:block_interact/button_event={incinerator=true}}] positioned -2719 86 -365 run function player_manager:block_interact/button_event/incinerator
 
 ## スキル設定場の超作業台
 execute unless entity @s[advancements={player_manager:block_interact/button_event={super_craft=false,super_craft2=false}}] run function player_manager:block_interact/button_event/super_craft/

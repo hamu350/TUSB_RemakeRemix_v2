@@ -68,6 +68,7 @@
     ### 経験値
     scoreboard objectives add NextExp dummy "必要経験値"
     scoreboard objectives add ExpToLevel dummy "次のレベルアップまでの経験値"
+    scoreboard objectives add TotalXp dummy
     scoreboard players set $Global TotalXp 0
 
     ### 各ジョブのレベルと残り経験値

@@ -60,6 +60,36 @@
                 }
             }
         },
+        "incinerator": {
+            "trigger": "minecraft:item_used_on_block",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "reference",
+                        "name": "player_manager:is_interactable"
+                    }
+                ],
+                "location": {
+                    "block": {
+                        "tag": "minecraft:buttons"
+                    },
+                    "position": {
+                        "x": {
+                            "min": -2720,
+                            "max": -2718
+                            },
+                        "y": {
+                            "min": 86,
+                            "max": 88
+                        },
+                        "z": {
+                            "min": -366,
+                            "max": -364
+                        }
+                    }
+                }
+            }
+        },
         "game_master": {
             "trigger": "minecraft:item_used_on_block",
             "conditions": {
@@ -171,6 +201,7 @@
         [
             "inf_boss",
             "inf_boss_2",
+            "incinerator",
             "game_master",
             "super_craft",
             "super_craft2",
