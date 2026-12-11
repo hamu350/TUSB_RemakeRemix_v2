@@ -1,0 +1,6 @@
+#> asset:mob/0190/data/2.data_set
+#
+# mob_491662301d74ecd3fcb756eb
+
+# ﾎﾜｲﾄｱﾀｯｶｰ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:-2b,Duration:100000,Id:25b,ShowParticles:0b},{Amplifier:1b,Duration:100000,Id:8b,ShowParticles:0b}],ArmorItems:[{},{},{},{Count:1b,id:"minecraft:player_head",tag:{SkullOwner:{Id:[I;703315884,-1800319224,-2031452376,954312125],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FmMTEwMjRlY2Y5YWM5Yjc4OTQ3NWZmNGExMzVmNzFkYTA0MzJlYTlmZjY0YzE3ZWZlMzViMjkzMzRmZCJ9fX0="}]}}}}],Attributes:[{Base:40.0d,Name:"minecraft:generic.max_health"},{Base:48.0d,Name:"minecraft:generic.follow_range"},{Base:0.0d,Name:"minecraft:generic.knockback_resistance"},{Base:0.4d,Name:"minecraft:generic.movement_speed"},{Base:20.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"ﾎﾜｲﾄｱﾀｯｶｰ"}',HandItems:[{Count:1b,id:"minecraft:stone_sword",tag:{Damage:0,Enchantments:[{id:"minecraft:fire_aspect",lvl:1s}]}},{}],Health:40.0f,SkeletonType:1b,id:"minecraft:wither_skeleton",ArmorDropChances:[0.085f,0.085f,0.085f,0.0f],HandDropChances:[0.0f,0.085f]}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

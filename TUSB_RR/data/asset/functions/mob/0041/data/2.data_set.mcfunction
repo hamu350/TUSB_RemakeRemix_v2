@@ -1,0 +1,6 @@
+#> asset:mob/0041/data/2.data_set
+#
+# mob_b2f128aefca02019376f3289
+
+# カースドゾンビ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[],ArmorItems:[{Count:1b,id:"minecraft:chainmail_boots",tag:{Damage:0}},{Count:1b,id:"minecraft:chainmail_leggings",tag:{Damage:0}},{Count:1b,id:"minecraft:chainmail_chestplate",tag:{Damage:0}},{Count:1b,id:"minecraft:spawner"}],Attributes:[{Base:100.0d,Name:"minecraft:generic.max_health"},{Base:48.0d,Name:"minecraft:generic.follow_range"},{Base:0.3d,Name:"minecraft:generic.knockback_resistance"},{Base:0.2d,Name:"minecraft:generic.movement_speed"},{Base:8.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"カースドゾンビ"}',DeathLootTable:"usb:entities/ice/mob2",HandItems:[{Count:1b,id:"minecraft:iron_axe",tag:{Damage:0}},{Count:1b,id:"minecraft:iron_hoe",tag:{Damage:0}}],Health:100.0f,IsVillager:1b,VillagerProfession:3,id:"minecraft:zombie_villager",VillagerData:{type:"minecraft:plains",profession:"minecraft:armorer",level:1},ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],HandDropChances:[0.0f,0.0f]}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

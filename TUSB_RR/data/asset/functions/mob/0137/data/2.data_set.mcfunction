@@ -1,0 +1,6 @@
+#> asset:mob/0137/data/2.data_set
+#
+# mob_15d9a900f3404f4fb822df67
+
+# ﾎﾜｲﾄｼｭｰﾀｰ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:-1b,Duration:10000,Id:25b,ShowParticles:0b}],ArmorItems:[{},{},{},{Count:1b,id:"minecraft:player_head",tag:{SkullOwner:{Id:[I;-1487329071,1070679702,-1139950398,-1057902015],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JkMmUxOTllMjc5ZWRjNDgxMThjMTg1OTdhYjgwMWNhMmJhMmY3OGM5NzExNTVkNGQ2MGYxZmI0MGRlNjY0OSJ9fX0="}]}}}}],Attributes:[{Base:40.0d,Name:"minecraft:generic.max_health"},{Base:48.0d,Name:"minecraft:generic.follow_range"},{Base:0.0d,Name:"minecraft:generic.knockback_resistance"},{Base:1.0d,Name:"minecraft:generic.movement_speed"},{Base:60.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"ﾎﾜｲﾄｼｭｰﾀｰ"}',HandItems:[{Count:1b,id:"minecraft:bow",tag:{Damage:0,Enchantments:[{id:"minecraft:flame",lvl:1s}]}},{}],Health:40.0f,Motion:[0.0d,2.0d,0.0d],SkeletonType:0b,id:"minecraft:skeleton",ArmorDropChances:[0.085f,0.085f,0.085f,0.0f],HandDropChances:[0.0f,0.085f]}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

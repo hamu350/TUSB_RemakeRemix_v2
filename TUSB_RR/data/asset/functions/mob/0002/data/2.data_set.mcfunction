@@ -1,0 +1,6 @@
+#> asset:mob/0002/data/2.data_set
+#
+# mob_ad851ded2d121878705c6666
+
+# おさかナイト
+data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{Attributes:[{Base:40.0d,Name:"minecraft:generic.max_health"},{Base:0.0d,Name:"minecraft:generic.follow_range"}],DeathLootTable:"minecraft:empty",Health:40.0f,Passengers:[{ActiveEffects:[{Amplifier:127b,Duration:2147483647,Id:14b,ShowParticles:0b}],ArmorItems:[{Count:1b,id:"minecraft:golden_boots",tag:{Damage:0}},{Count:1b,id:"minecraft:golden_leggings",tag:{Damage:0}},{Count:1b,id:"minecraft:golden_chestplate",tag:{Damage:0}},{Count:1b,id:"minecraft:golden_helmet",tag:{Damage:0}}],Attributes:[{Base:80.0d,Name:"minecraft:generic.max_health"}],CustomName:'{"text":"おさかナイト"}',CustomNameVisible:1b,DeathLootTable:"usb:entities/table/mob2",HandItems:[{Count:1b,id:"minecraft:golden_sword",tag:{Damage:0}},{Count:1b,id:"minecraft:shield",tag:{BlockEntityTag:{Base:4,id:"minecraft:banner"},Damage:0}}],Health:80.0f,IsBaby:1b,id:"minecraft:zombie",ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],HandDropChances:[0.0f,0.0f]}],id:"minecraft:guardian"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

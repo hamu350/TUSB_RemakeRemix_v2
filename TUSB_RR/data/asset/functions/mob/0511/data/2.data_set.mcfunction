@@ -1,0 +1,6 @@
+#> asset:mob/0511/data/2.data_set
+#
+# mob_775660c5170ca046125f915d
+
+# 天変の閃光
+data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{FireworksItem:{id:"minecraft:firework_rocket",Count:1b},Life:32,LifeTime:2,Passengers:[{ActiveEffects:[{Amplifier:127b,Duration:2147483647,Id:14b}],Attributes:[{Base:250.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:60.0d,Name:"minecraft:generic.follow_range"},{Base:30.0d,Name:"minecraft:generic.attack_damage"}],Health:250.0f,Passengers:[{ActiveEffects:[{Amplifier:0b,Duration:2000000000,Id:14b}],Attributes:[{Base:250.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:80.0d,Name:"minecraft:generic.follow_range"},{Base:30.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"天変の閃光"}',DeathLootTable:"minecraft:empty",Elder:1b,Health:250.0f,Silent:1b,id:"minecraft:elder_guardian"},{id:"minecraft:ender_pearl"},{CustomName:'{"text":"DEATHCOUNT"}',Duration:20,Effects:[{Amplifier:20b,Duration:200,Id:7b}],Particle:"minecraft:end_rod",Radius:0.01f,RadiusOnUse:0.0f,ReapplicationDelay:0,WaitTime:500,id:"minecraft:area_effect_cloud"}],id:"minecraft:bat"}],id:"minecraft:firework_rocket"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

@@ -1,4 +1,0 @@
-#> asset:mob/0260.calcifer/data/2.data_set
-
-data remove storage asset: mob
-data modify storage asset: mob set value {Passengers: [{Passengers: [{Particle: "flame", Radius: 0.85f, ReapplicationDelay: 0, CustomName: '{"text":"火のオーラ"}', Duration: 80, id: "minecraft:area_effect_cloud", Effects: [{ShowParticles: 0b, Duration: 6, Id: 12b, Amplifier: 127b}], CustomNameVisible: 0b}], CustomName: '{"text":"カルシファー"}', Size: 1, Attributes: [{Base: 0.6d, Name: "generic.knockback_resistance"}, {Base: 32.0d, Name: "generic.follow_range"}], Silent: 1b, DeathLootTable: "empty", id: "minecraft:magma_cube", AbsorptionAmount: 150.0f, Tags: ["CanFire"], ActiveEffects: [{ShowParticles: 0b, Duration: 2147483647, Id: 1b, Amplifier: 8b}]}], Health: 0.0f, DeathTime: 19s, Xp: 0, VillagerData: {profession: "minecraft:farmer", level: 1, type: "minecraft:plains"}, id: "minecraft:villager"}

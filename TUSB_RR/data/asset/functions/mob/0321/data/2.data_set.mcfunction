@@ -1,0 +1,6 @@
+#> asset:mob/0321/data/2.data_set
+#
+# mob_4b6fb418ff89e9e63cbea11f
+
+# アブナイダケ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:0b,Duration:1000000,Id:14b,ShowParticles:0b}],Anger:32767s,ArmorItems:[{},{Count:1b,id:"minecraft:iron_leggings",tag:{Damage:0}},{},{Count:1b,id:"minecraft:red_mushroom_block"}],Attributes:[{Base:10.0d,Name:"minecraft:generic.max_health"},{Base:48.0d,Name:"minecraft:generic.follow_range"},{Base:0.1d,Name:"minecraft:generic.knockback_resistance"},{Base:0.4d,Name:"minecraft:generic.movement_speed"},{Base:5.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"アブナイダケ"}',HandItems:[],Health:100.0f,IsBaby:1b,Passengers:[{CustomName:'{"text":"アブナイダケの臭気"}',Duration:80,Effects:[{Amplifier:3b,Duration:100,Id:2b,ShowParticles:1b},{Amplifier:0b,Duration:100,Id:7b,ShowParticles:1b}],Particle:"minecraft:ambient_entity_effect",Radius:1.0f,id:"minecraft:area_effect_cloud"}],Silent:1b,id:"minecraft:zombified_piglin",ArmorDropChances:[0.085f,0.0f,0.085f,0.0f]}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

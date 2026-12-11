@@ -1,0 +1,4 @@
+#> asset:mob/0881/data/2.data_set
+#
+# mob_157d1582d5d58b626d599a39
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{FireworksItem:{id:"minecraft:firework_rocket",tag:{Fireworks:{Explosions:[{Colors:[I;16777215],FadeColors:[I;16711680],Flicker:1b,Trail:1b,Type:2b},{Colors:[I;16711680],FadeColors:[I;0],Flicker:1b,Type:1b}],Flight:0b}},Count:1b},Life:2,LifeTime:40,Passengers:[{ActiveEffects:[{Amplifier:1b,Duration:2147483647,Id:14b,ShowParticles:0b},{Amplifier:1b,Duration:2147483647,Id:12b,ShowParticles:0b}],Passengers:[{id:"minecraft:ghast"}],id:"minecraft:bat"}],id:"minecraft:firework_rocket"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

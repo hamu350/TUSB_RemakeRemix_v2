@@ -1,0 +1,6 @@
+#> asset:mob/0632/data/2.data_set
+#
+# mob_2d1be7945d50e8a65a2d46d5
+
+# ストームオーラ
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:127b,Duration:2147483647,Id:14b,ShowParticles:0b},{Amplifier:5b,Duration:2147483647,Id:20b,ShowParticles:0b}],Attributes:[{Base:3.0d,Name:"minecraft:generic.max_health"}],Health:3.0f,Passengers:[{AbsorptionAmount:80.0f,ActiveEffects:[{Amplifier:127b,Duration:2147483647,Id:14b,ShowParticles:0b},{Amplifier:127b,Duration:2147483647,Id:20b,ShowParticles:0b},{Amplifier:-1b,Duration:2147483647,Id:25b,ShowParticles:0b}],Attributes:[{Base:80.0d,Name:"minecraft:generic.max_health"}],DeathLootTable:"minecraft:empty",Health:80.0f,Passengers:[{CustomName:'{"text":"ストームオーラ"}',Duration:80,Effects:[],Particle:"minecraft:explosion",Passengers:[{CustomName:'{"text":"ストーム"}',Duration:80,Effects:[{Amplifier:70b,Duration:4,Id:25b}],Particle:"minecraft:block minecraft:air",Radius:1.55f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"}],Radius:0.001f,id:"minecraft:area_effect_cloud"},{id:"minecraft:ender_pearl"}],Silent:1b,Size:0,id:"minecraft:slime"}],Silent:1b,id:"minecraft:bat"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

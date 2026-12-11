@@ -1,0 +1,6 @@
+#> asset:mob/0136/data/2.data_set
+#
+# mob_c2141038b8d97147fa4e8d33
+
+# 防衛回路S
+data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:0b,Duration:2147483647,Id:24b,ShowParticles:0b}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{Damage:0,display:{color:2497833}}},{Count:1b,id:"minecraft:leather_leggings",tag:{Damage:0,display:{color:2497833}}},{Count:1b,id:"minecraft:leather_chestplate",tag:{Damage:0,display:{color:2497833}}},{Count:1b,id:"minecraft:structure_block"}],Attributes:[{Base:150.0d,Name:"minecraft:generic.max_health"},{Base:0.25d,Name:"minecraft:generic.movement_speed"},{Base:10.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"防衛回路S"}',DeathLootTable:"usb:entities/ice/mob1",HandDropChances:[0.0f,0.0f],HandItems:[{Count:1b,id:"minecraft:redstone",tag:{Enchantments:[{id:"minecraft:fire_aspect",lvl:1s}]}},{Count:1b,id:"minecraft:redstone",tag:{Enchantments:[{id:"minecraft:fire_aspect",lvl:1s}]}}],Health:150.0f,Tags:["SkillMob","WarpOnly"],id:"minecraft:skeleton"}],Silent:1b,VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}
