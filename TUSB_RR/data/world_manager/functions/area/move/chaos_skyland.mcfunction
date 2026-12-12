@@ -6,4 +6,4 @@ title @s subtitle {"text":"= Chaos Sky Land =","italic":true,"color":"dark_purpl
 title @s title {"text":"混沌世界","color": "dark_purple","bold":true,"underlined":true}
 
 ### Adv処理
-tag @s add Adv
+tag @s remove Adv

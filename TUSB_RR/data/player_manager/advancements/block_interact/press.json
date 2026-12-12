@@ -12,10 +12,10 @@
 		"unlock_tocult": {
 			"trigger": "minecraft:impossible"
 		},
-		"new_dimension": {
+		"hugu": {
 			"trigger": "minecraft:impossible"
 		},
-		"GM": {
+		"game_master": {
 			"trigger": "minecraft:impossible"
 		}
 	},
@@ -25,8 +25,8 @@
 			"trading_show_status",
 			"trading_show_conquer",
 			"unlock_tocult",
-			"new_dimension",
-			"GM"
+			"hugu",
+			"game_master"
 		]
 	]
 }

@@ -13,10 +13,10 @@ execute if entity @s[advancements={player_manager:block_interact/press={trading_
 ### もうトカルト解除の感圧版を押してないなら
 execute if entity @s[advancements={player_manager:block_interact/press={unlock_tocult=true}}] if predicate world_manager:area/skyland positioned 203 147 -20 align xyz unless entity @s[dx=0] run advancement revoke @s only player_manager:block_interact/press unlock_tocult
 
-### もう新ディメ説明の感圧版を押してないなら
-execute if entity @s[advancements={player_manager:block_interact/press={new_dimension=true}}] if predicate world_manager:area/skyland positioned -77 263 -84 align xyz unless entity @s[dx=0] run advancement revoke @s only player_manager:block_interact/press new_dimension
+### もうhuguの感圧版を押してないなら
+execute if entity @s[advancements={player_manager:block_interact/press={hugu=true}}] in minecraft:overworld positioned -1892 96 -134 align xyz unless entity @s[dx=0] run advancement revoke @s only player_manager:block_interact/press hugu
 
-### もうGMの感圧版を押してないなら
-execute if entity @s[advancements={player_manager:block_interact/press={GM=true}}] in minecraft:overworld positioned -3014 101 0 align xyz unless entity @s[dx=0] run advancement revoke @s only player_manager:block_interact/press GM
+### もうgame_masterの感圧版を押してないなら
+execute if entity @s[advancements={player_manager:block_interact/press={game_master=true}}] in minecraft:overworld positioned -3014 101 0 align xyz unless entity @s[dx=0] run advancement revoke @s only player_manager:block_interact/press game_master
 
 advancement revoke @s only player_manager:block_interact/pressing

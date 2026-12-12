@@ -51,10 +51,10 @@ execute positioned -63 15 28 align xyz if entity @s[dx=0] run advancement grant 
 execute positioned 203 147 -20 align xyz if entity @s[dx=0] if entity @s[advancements={player_manager:block_interact/press={unlock_tocult=false}}] run function world_manager:warp/overworld/unlock_tocult/
 execute positioned 203 147 -20 align xyz if entity @s[dx=0] run advancement grant @s only player_manager:block_interact/press unlock_tocult
 
-### 新ディメ
-execute positioned -77 263 -84 align xyz if entity @s[dx=0] if entity @s[advancements={player_manager:block_interact/press={new_dimension=false}}] run function world_manager:dimension/new_dimension/description
-execute positioned -77 263 -84 align xyz if entity @s[dx=0] run advancement grant @s only player_manager:block_interact/press new_dimension
-
 ### GM
-execute positioned -2990 71 -41 align xyz if entity @s[dx=0] if entity @s[advancements={player_manager:block_interact/press={GM=false}}] run function mob_manager:boss/game_master/makeup/
-execute positioned -2990 71 -41 align xyz if entity @s[dx=0] run advancement grant @s only player_manager:block_interact/press GM
+execute positioned -2990 71 -41 align xyz if entity @s[dx=0] if entity @s[advancements={player_manager:block_interact/press={game_master=false}}] run function mob_manager:boss/game_master/makeup/1
+execute positioned -2990 71 -41 align xyz if entity @s[dx=0] run advancement grant @s only player_manager:block_interact/press game_master
+
+### hugu
+execute positioned -1892 96 -134 align xyz if entity @s[dx=0] if entity @s[advancements={player_manager:block_interact/press={hugu=false}}] run function world_manager:area/move/hugu
+execute positioned -1892 96 -134 align xyz if entity @s[dx=0] run advancement grant @s only player_manager:block_interact/press hugu
