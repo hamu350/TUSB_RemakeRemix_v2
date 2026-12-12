@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:1.4d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.7d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:2.0d,AttributeName:\"minecraft:generic.armor\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:4.0d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:-0.05d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:0.09d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,3]}],Enchantments:[{id:\"minecraft:fire_protection\",lvl:10s},{id:\"minecraft:blast_protection\",lvl:2s},{id:\"minecraft:projectile_protection\",lvl:1s},{id:\"minecraft:smite\",lvl:10s},{id:\"minecraft:bane_of_arthropods\",lvl:5s},{id:\"minecraft:sharpness\",lvl:12s},{id:\"minecraft:fire_aspect\",lvl:1s}],HideFlags:60,RepairCost:1000000000,display:{Lore:['{\"text\":\"\"}','{\"text\":\"§8著者 マクス・ウェル\"}','{\"text\":\"§8コピーのコピー\"}'],Name:'{\"text\":\"§f§l§n不思議なノート\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

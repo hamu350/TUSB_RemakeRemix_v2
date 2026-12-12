@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:-0.5d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:3.0d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,4]},{Amount:-0.5d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,5]},{Amount:3.0d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,6]}],BlockEntityTag:{Base:0,Patterns:[{Color:15,Pattern:\"cbo\"},{Color:9,Pattern:\"hhb\"},{Color:9,Pattern:\"ts\"},{Color:9,Pattern:\"cs\"},{Color:9,Pattern:\"bo\"},{Color:15,Pattern:\"gru\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:5s},{id:\"minecraft:mending\",lvl:1s}],HideFlags:32,RepairCost:1000000000,display:{Lore:['{\"text\":\"§rとても大切にされていると分かる抱き枕。\"}','{\"text\":\"§r大きくて少し歩きづらい。\"}'],Name:'{\"text\":\"§3§lイカちゃん抱き枕\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

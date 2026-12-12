@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:slime_spawn_egg",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{id:\"minecraft:slime\"},RepairCost:1000000000}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:2b,Duration:400,Id:11b,ShowParticles:1b},{Amplifier:0b,Duration:400,Id:12b,ShowParticles:1b},{Amplifier:4b,Duration:400,Id:15b,ShowParticles:1b},{Amplifier:4b,Duration:400,Id:2b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§8§o飲むと体が硬化して\"}','{\"text\":\"§8§o防御力が上がり、炎にも強くなるが、\"}','{\"text\":\"§8§o足が遅くなり、目も見えにくくなる。\"}'],Name:'{\"text\":\"§f鋼鉄のポーション\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

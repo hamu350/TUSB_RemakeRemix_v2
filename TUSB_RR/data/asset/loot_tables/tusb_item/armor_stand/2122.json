@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:armor_stand",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{Tags:[\"SignStand\",\"WidowMaker\",\"TypeChecked\"],id:\"minecraft:armor_stand\"},Invisible:1b,Invulnerable:1b,NoGravity:1b,RepairCost:1000000000,display:{Lore:['{\"text\":\"§2半径15m以内のすべてに\"}','{\"text\":\"§2等しく§7死§2を与える。\"}'],Name:'{\"text\":\"§c全滅の印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

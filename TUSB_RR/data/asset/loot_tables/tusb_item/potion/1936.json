@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:99b,Duration:5,Id:19b,ShowParticles:1b},{Amplifier:99b,Duration:120,Id:9b,ShowParticles:1b},{Amplifier:-99b,Duration:120,Id:9b,ShowParticles:1b},{Amplifier:2b,Duration:1,Id:23b,ShowParticles:1b},{Amplifier:-10b,Duration:120,Id:8b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:26b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:empty\",display:{Lore:['{\"text\":\"§e飲むと§2毒状態等§eになるが、\"}','{\"text\":\"§a体内の毒§eを中和し、\"}','{\"text\":\"§eわずかに§c腹が満たされる\"}','{\"text\":\"§eケンコー飲料である。\"}','{\"text\":\"§7尚、味は薄い。\"}'],Name:'{\"text\":\"§2§lドクダヨ茶\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

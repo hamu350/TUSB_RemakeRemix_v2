@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_chestplate",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:feather_falling\",lvl:15s},{id:\"minecraft:thorns\",lvl:2s}]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

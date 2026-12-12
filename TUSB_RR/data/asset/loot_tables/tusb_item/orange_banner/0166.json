@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:orange_banner",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Patterns:[{Color:15,Pattern:\"mr\"},{Color:1,Pattern:\"mc\"},{Color:15,Pattern:\"sc\"},{Color:15,Pattern:\"tts\"},{Color:15,Pattern:\"bts\"},{Color:15,Pattern:\"bo\"}],id:\"minecraft:banner\"}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

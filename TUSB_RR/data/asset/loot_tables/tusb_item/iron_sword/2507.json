@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.45d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-0.09d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:3.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Damage:251,Enchantments:[{id:\"minecraft:sharpness\",lvl:16s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§9§l諸刃の剣\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

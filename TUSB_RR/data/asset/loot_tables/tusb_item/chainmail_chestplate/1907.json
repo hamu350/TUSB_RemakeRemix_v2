@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chainmail_chestplate",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.4875d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-20.0d,AttributeName:\"minecraft:generic.armor\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:240,Enchantments:[{id:\"minecraft:thorns\",lvl:20s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§0§lチェックメイト\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

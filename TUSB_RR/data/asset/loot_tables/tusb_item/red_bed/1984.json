@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:red_bed",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:knockback\",lvl:9999s},{id:\"minecraft:efficiency\",lvl:9999s},{id:\"minecraft:fire_aspect\",lvl:9999s},{id:\"minecraft:smite\",lvl:9999s},{id:\"minecraft:bane_of_arthropods\",lvl:9999s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"ファイナルベント\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

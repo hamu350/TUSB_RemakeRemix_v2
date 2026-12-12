@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:fire_protection\",lvl:3s},{id:\"minecraft:fire_aspect\",lvl:3s},{id:\"minecraft:flame\",lvl:3s}],RepairCost:1000000000}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

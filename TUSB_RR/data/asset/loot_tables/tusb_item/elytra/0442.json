@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:elytra",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,TrialItem:1b,Unbreakable:1b,display:{Lore:['{\"text\":\"§f装備して\"}','{\"text\":\"§f§l落下中に§fジャンプキー\"}','{\"text\":\"§fで滑空できるよ！\"}','{\"text\":\"§fそれでも飛べないときは\"}','{\"text\":\"§fリログで直ります。\"}']}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

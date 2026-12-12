@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:2b,Duration:100,Id:1b,ShowParticles:1b},{Amplifier:20b,Duration:40,Id:5b,ShowParticles:1b},{Amplifier:3b,Duration:400,Id:4b,ShowParticles:1b},{Amplifier:3b,Duration:200,Id:9b,ShowParticles:1b},{Amplifier:3b,Duration:200,Id:11b,ShowParticles:1b},{Amplifier:3b,Duration:270,Id:17b,ShowParticles:1b},{Amplifier:2b,Duration:200,Id:20b,ShowParticles:1b},{Amplifier:1b,Duration:200,Id:15b,ShowParticles:1b}],HideFlags:63,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§5§l深淵様が入っているお風呂を再現したもの。\"}','{\"text\":\"§5§l飲むとお腹壊す。\"}'],Name:'{\"text\":\"§5§l深淵様の湯\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

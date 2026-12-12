@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:trapped_chest",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{LootTable:\"usb:chests/rank10\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank10\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

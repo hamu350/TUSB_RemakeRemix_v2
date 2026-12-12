@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:15.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"AttackPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-3.0d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"AtkSpeedPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:10.0d,AttributeName:\"minecraft:generic.armor\",Name:\"ArmorPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Damage:0,display:{Lore:['{\"text\":\"§r幅広い剣身で攻撃を受け止める大剣\"}'],Name:'{\"text\":\"§r§l剣士の大剣\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

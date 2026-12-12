@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:fishing_rod",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:2,Enchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:1s},{id:\"minecraft:lure\",lvl:2s},{id:\"minecraft:luck_of_the_sea\",lvl:4s}],RepairCost:1000000000}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:4.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:0.05d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,4]},{Amount:-0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,5]},{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,6]},{Amount:4.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,7]},{Amount:0.05d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,8]}],BlockEntityTag:{Base:15,Patterns:[{Color:0,Pattern:\"flo\"},{Color:0,Pattern:\"mr\"},{Color:0,Pattern:\"bo\"},{Color:15,Pattern:\"bo\"},{Color:14,Pattern:\"mc\"},{Color:15,Pattern:\"flo\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:thorns\",lvl:2s},{id:\"minecraft:fire_aspect\",lvl:20s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§4§lレッド・アイ・シールド\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:'/summon AreaEffectCloud ~ ~ ~ {ReapplicantDelay:20,Radius:1f,RadiusOnUse:0f,DurationOnUse:0f,Duration:2147483647,RadiusPerTick:0f,WaitTime:0,Age:0,CustomNameVisible:true,Particle:mobSpell,Effects:[{Id:1b,Duration:400,Amplifier:1b,ShowParticles:true},{Id:8b,Duration:400,Amplifier:19b,ShowParticles:true},{Id:11b,Duration:400,Amplifier:4b,ShowParticles:true}],CustomName:\" §a§l❣\"}',CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:0b,conditionMet:1b,id:\"minecraft:command_block\",powered:0b},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"エリアエフェクトコマンド\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:armor_stand",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{ArmorItems:[{Count:0b,id:\"minecraft:iron_boots\",tag:{Damage:0}},{},{},{}],DisabledSlots:1973790,HandItems:[{Count:1b,id:\"minecraft:wooden_sword\",tag:{Damage:0,display:{Name:'{\"text\":\"木刀\"}'}}},{}],Invisible:1b,Marker:0b,NoBasePlate:1b,NoGravity:0b,Pose:{LeftLeg:[0.0f,0.0f,30.0f],RightArm:[90.0f,90.0f,30.0f],RightLeg:[0.0f,1.0f,0.0f]},ShowArms:1b,Small:0b,id:\"minecraft:armor_stand\"},RepairCost:1000000000,display:{Lore:['{\"text\":\"§7剣§fや§6他のツール類§fを飾る事ができる台\"}','{\"text\":\"§c※撤去する場合は奈落へ落として下さい\"}'],Name:'{\"text\":\"§f§l飾り台\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

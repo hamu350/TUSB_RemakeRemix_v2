@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:firework_rocket",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Fireworks:{Explosions:[{Colors:[I;16777215],FadeColors:[I;16711680],Flicker:1b,Trail:1b,Type:2b},{Colors:[I;16711680],FadeColors:[I;0],Flicker:1b,Type:1b}],Flight:0b}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

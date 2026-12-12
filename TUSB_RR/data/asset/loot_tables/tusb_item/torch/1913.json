@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:torch",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:6.0d,AttributeName:\"minecraft:generic.follow_range\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:6.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.4d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:0.2d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,4]}],Enchantments:[{id:\"minecraft:fire_aspect\",lvl:5s},{id:\"minecraft:flame\",lvl:5s},{id:\"minecraft:knockback\",lvl:3s},{id:\"minecraft:sharpness\",lvl:5s},{id:\"minecraft:smite\",lvl:5s}],HideFlags:60,display:{Lore:['{\"text\":\"探検家が捨てていった松明\"}','{\"text\":\"少し力がみなぎってくる\"}'],Name:'{\"text\":\"§cテンポラリートーチ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

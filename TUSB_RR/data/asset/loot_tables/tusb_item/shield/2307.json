@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.2d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:-0.2d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],BlockEntityTag:{Base:9,Patterns:[{Color:15,Pattern:\"gra\"},{Color:7,Pattern:\"sku\"},{Color:0,Pattern:\"bri\"},{Color:0,Pattern:\"tts\"},{Color:9,Pattern:\"gru\"},{Color:0,Pattern:\"gra\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:mending\",lvl:1s},{id:\"minecraft:sharpness\",lvl:5s}],HideFlags:32,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r簡単に復元できる素材でできた盾。\"}','{\"text\":\"§r足元が濡れやすく注意が必要。\"}'],Name:'{\"text\":\"§b§l氷の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

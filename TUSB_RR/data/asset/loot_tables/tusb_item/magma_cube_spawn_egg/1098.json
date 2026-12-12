@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:magma_cube_spawn_egg",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{id:\"minecraft:magma_cube\"},RepairCost:1000000000}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

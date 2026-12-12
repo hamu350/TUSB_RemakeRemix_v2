@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:29b,Duration:20,Id:7b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§4§o強力な治癒力を求めたが故に開発された\"}','{\"text\":\"§4§oロスト・オブ・ライブズの効果は\"}','{\"text\":\"§4§oアンデッドへの効果が薄かった。\"}','{\"text\":\"§4§oそこで我々は「発酵したクモの目」を\"}','{\"text\":\"§4§o配合することで効果を反転させた。\"}','{\"text\":\"§4§o予想通り、アンデッドMOBに対して絶大な効果を\"}','{\"text\":\"§4§o誇るようになったが、当然のように\"}','{\"text\":\"§4§oアンデッドでないMOBへの効果は薄くなった\"}'],Name:'{\"text\":\"ロスト・オブ・デッド\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

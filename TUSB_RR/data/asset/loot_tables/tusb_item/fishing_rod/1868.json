@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:fishing_rod",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.03d,AttributeName:\"minecraft:generic.luck\",Name:\"anmin\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.03d,AttributeName:\"minecraft:generic.luck\",Name:\"anmin\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]}],Damage:62,Enchantments:[{id:\"minecraft:lure\",lvl:8s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§3なにか色々代用できそうな物で\"}','{\"text\":\"§3自作した釣竿。適当に作ったにしては\"}','{\"text\":\"§3凄まじい性能だが、§c3§3回使えば壊れる\"}'],Name:'{\"text\":\"§9§lシーグリード\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

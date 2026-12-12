@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:end_crystal",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:20.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-0.02d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:12.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Enchantments:[{id:\"minecraft:knockback\",lvl:2},{id:\"minecraft:sharpness\",lvl:5}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§d§lクリストフェル\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

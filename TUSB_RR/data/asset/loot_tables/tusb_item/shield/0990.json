@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Base:9,Patterns:[{Color:15,Pattern:\"bri\"},{Color:15,Pattern:\"cbo\"},{Color:15,Pattern:\"flo\"},{Color:15,Pattern:\"sc\"},{Color:15,Pattern:\"cs\"},{Color:14,Pattern:\"mr\"},{Color:15,Pattern:\"flo\"},{Color:9,Pattern:\"bts\"},{Color:9,Pattern:\"tts\"},{Color:7,Pattern:\"gru\"}],id:\"minecraft:banner\"},Damage:0}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Base:13,Patterns:[{Color:15,Pattern:\"ms\"},{Color:13,Pattern:\"cs\"},{Color:15,Pattern:\"bs\"},{Color:13,Pattern:\"bo\"},{Color:13,Pattern:\"cr\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:5s}]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

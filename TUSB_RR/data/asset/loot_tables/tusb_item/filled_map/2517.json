@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:filled_map",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Decorations:[{id:\"exitN1\",rot:0.0d,type:3b,x:-21.0d,z:-69.0d},{id:\"exitN2\",rot:0.0d,type:3b,x:108.0d,z:-46.0d},{id:\"exitN3\",rot:0.0d,type:3b,x:-16.0d,z:-88.0d},{id:\"exitN4\",rot:0.0d,type:3b,x:-96.0d,z:56.0d},{id:\"shopN1\",rot:45.0d,type:6b,x:-50.0d,z:34.0d},{id:\"enterN1\",rot:180.0d,type:5b,x:36.0d,z:8.0d},{id:\"enterN2\",rot:180.0d,type:5b,x:22.0d,z:-40.0d},{id:\"exitN5\",rot:0.0d,type:2b,x:203.0d,z:-20.0d}],display:{Name:'{\"text\":\"§r§7§n通常世界\"}'},map:1}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

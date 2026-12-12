@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:12.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HealthPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.25d,AttributeName:\"minecraft:generic.max_health\",Name:\"HealthPlus\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:0,display:{Lore:['{\"text\":\"§r森の香りが心地よい\"}','{\"text\":\"§r持つ者の生命力を増幅させる杖\"}'],Name:'{\"text\":\"§r§l白魔導士のクロージャ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

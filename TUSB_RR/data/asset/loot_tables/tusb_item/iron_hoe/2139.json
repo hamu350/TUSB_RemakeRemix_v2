@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_hoe",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:220,Enchantments:[{id:\"minecraft:looting\",lvl:15s}],HideFlags:63,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§7スゴ腕の狩人が使っていたとされる\"}','{\"text\":\"§r§7どんな物でも切り刻めるナイフ\"}','{\"text\":\"§r§7衰弱したモンスターに使うと\"}','{\"text\":\"§r§7多く素材を剥ぎ取れるという\"}'],Name:'{\"text\":\"§r§6§l剥ぎ取りナイフ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

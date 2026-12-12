@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:armor_stand",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{ActiveEffects:[{Amplifier:0b,Duration:110,Id:21b,ShowParticles:0b},{Amplifier:\"128b\",Duration:100,Id:25b,ShowParticles:0b}],ArmorItems:[{},{},{},{Count:1b,id:\"minecraft:beacon\",tag:{AttributeModifiers:[{Amount:-1,AttributeName:\"minecraft:generic.max_health\",Name:\"minus\",Operation:0,UUID:[I;0,6,0,2]}]}}],Attributes:[{Base:1.0d,Name:\"minecraft:generic.max_health\"}],DeathTime:0s,DisabledSlots:31,Glowing:1b,Health:1.0f,Invisible:1b,Invulnerable:1b,Marker:1b,Motion:[0.0d,2.0d,0.0d],NoBasePlate:1b,NoGravity:0b,Pose:{Head:[0.0f,0.0f,180.0f]},ShowArms:0b,Small:0b,Team:\"Yellow\",id:\"minecraft:armor_stand\"},RepairCost:1000000000,display:{Lore:['{\"text\":\"§f使用すると上空へ飛び出し\"}','{\"text\":\"§f少しの間滞空して目印となる\"}'],Name:'{\"text\":\"§f§l凧風船\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

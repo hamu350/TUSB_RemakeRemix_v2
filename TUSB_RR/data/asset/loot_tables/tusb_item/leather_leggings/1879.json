@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_leggings",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:blast_protection\",lvl:10s},{id:\"minecraft:feather_falling\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"スイカの妖精のズボン\"}',color:10662730}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

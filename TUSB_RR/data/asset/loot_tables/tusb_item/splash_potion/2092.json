@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:29b,Duration:20,Id:6b}],HideFlags:32,Potion:\"minecraft:long_strength\",display:{Lore:['{\"text\":\"§4§o元々は治癒の効果をより強力に引き出す\"}','{\"text\":\"§4§o為の実験で出来た失敗作だったが、\"}','{\"text\":\"§4§oその異常な治癒力で生物であるならば\"}','{\"text\":\"§4§o特殊な処理が発生し、そのままアイテム\"}','{\"text\":\"§4§oすら落とさずに消滅させれるという\"}','{\"text\":\"§4§o恐ろしい効果を持つ。\"}','{\"text\":\"§4§oこれはプレイヤーも例外ではなく、\"}','{\"text\":\"§4§o持っている物がロストする。\"}','{\"text\":\"§4§o尚、クリエイティブ状態のような\"}','{\"text\":\"§4§o「無敵状態」でもコレを浴びたら\"}','{\"text\":\"§4§o容赦なく即死する。\"}','{\"text\":\"§4§oアンデットにも少しだけ効果があるが、\"}','{\"text\":\"§4§o即死には至らないので注意。\"}'],Name:'{\"text\":\"§8ロスト・オブ・ライブズ(絶対的即死)\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:1024.0d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-7.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:0,display:{Lore:['{\"text\":\"§eｲﾝｽﾄﾗｸｼｮﾝ・ﾜﾝ！\"}','{\"text\":\"§e百発のｽﾘｹﾝで倒せぬ\"}','{\"text\":\"§e相手だからといって、\"}','{\"text\":\"§e一発の力に頼ってはならぬ。\"}','{\"text\":\"§e一千発のｽﾘｹﾝを投げるのだ！\"}'],Name:'{\"text\":\"§8ニンジャソード\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

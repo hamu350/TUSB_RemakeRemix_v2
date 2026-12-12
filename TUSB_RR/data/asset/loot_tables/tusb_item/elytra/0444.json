@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:elytra",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:400,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],HideFlags:1,RepairCost:1000000000}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

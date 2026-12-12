@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:filled_map",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Decorations:[{id:\"frameU1\",rot:45.0d,type:4b,x:1287.0d,z:179.0d},{id:\"enterU1\",rot:180.0d,type:5b,x:880.0d,z:-228.0d},{id:\"frameU2\",rot:45.0d,type:4b,x:1092.0d,z:28.0d},{id:\"exitU1\",rot:0.0d,type:3b,x:1287.0d,z:170.0d}],display:{Name:'{\"text\":\"§r§9§n地下世界\"}'},map:3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

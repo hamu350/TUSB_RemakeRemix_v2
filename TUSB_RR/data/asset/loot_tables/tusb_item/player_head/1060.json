@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{SkullOwner:{Id:[I;158514641,1267091963,-1630756013,-129426863],Name:\"MHF_LavaSlime\",Properties:{textures:[{Signature:\"uSLIqwtE75i5nzsUQHdR+lYUFlBtToFVcnfi0pDvc3Cch1wv6pUggI8ZSjvWxpNoAmuu/nM2iYZ3CEl4R69AHph2ry2BxL5nZvORnPZSlHNYqG3j32QuAgToN2WZItQ9U/XObLnd412svz/CdZVfUqcQM3TIGaRW4RDjj8HDoJnj/zaHNd09GhKM8dKSbiZnQuEAMOUoLxRnGhqEXeVhLZRuScKxariStWgqoZXEsk2I2eYuiEwFA4Lb0pFzXr2k7OmRH9nSJh5A+/PKXZn2eQ+C+U2BWjeBgHCd6jY926/NQDlOPJD8f15EDvP7b5HujRnvGhaDNa/divOCBTHn0d8FcJv93MAGrrzl+BiMFgWPlumqxWq03S1GOtddI4zK4gLxZBdNneNVrp4s80KRnrrK6FPZh1Yio7hKL+cyOyWvHjtdn5CofA8TzEcyKlL/8sJ6Red8GgKzEd7WN6O4eeJaoq2257SLol6wB3+Si5Lscv/n3se7bpA6/qMlHKDovR3dyDCfhBpmbyvIrQEhgPON31eR8iKDSrxw68iDWfX0E7Q/T1RiUpUF69DeyfZiaQo56dXU9ndDFPorU86gXquGNM4oKecmNyB70ZsH/VD87SnoH9K4uAaH23vXDoUX4Zwg36olNbJAImQ8KojX/WwX27mVxtA3cHqGd5U9XXo=\",Value:\"eyJ0aW1lc3RhbXAiOjE0NTgxMjc0MjM0NTUsInByb2ZpbGVJZCI6IjA5NzJiZGQxNGI4NjQ5ZmI5ZWNjYTM1M2Y4NDkxYTUxIiwicHJvZmlsZU5hbWUiOiJNSEZfTGF2YVNsaW1lIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zODk1N2Q1MDIzYzkzN2M0YzQxYWEyNDEyZDQzNDEwYmRhMjNjZjc5YTlmNmFiMzZiNzZmZWYyZDdjNDI5In19fQ==\"}]}}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

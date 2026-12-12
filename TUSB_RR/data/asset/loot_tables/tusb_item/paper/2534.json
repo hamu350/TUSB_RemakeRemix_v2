@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:paper",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§6３分間変わったアイテムが釣れるようになります\"}','{\"text\":\"§r§n釣り堀-海幸彦-\"}'],Name:'{\"text\":\"§r§l釣りチケ3分\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

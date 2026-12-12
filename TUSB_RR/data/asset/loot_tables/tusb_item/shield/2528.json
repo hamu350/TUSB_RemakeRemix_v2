@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.08d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:6.0d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:-0.08d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:6.0d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,4]}],BlockEntityTag:{Base:3,Patterns:[{Color:0,Pattern:\"bo\"},{Color:0,Pattern:\"cr\"},{Color:0,Pattern:\"flo\"},{Color:0,Pattern:\"ms\"},{Color:0,Pattern:\"cs\"},{Color:0,Pattern:\"bt\"},{Color:9,Pattern:\"sc\"},{Color:3,Pattern:\"mr\"},{Color:9,Pattern:\"cbo\"},{Color:0,Pattern:\"mc\"},{Color:0,Pattern:\"bo\"},{Color:0,Pattern:\"gra\"},{Color:0,Pattern:\"tts\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s},{id:\"minecraft:knockback\",lvl:2s},{id:\"minecraft:sharpness\",lvl:10s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§b§l金剛の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

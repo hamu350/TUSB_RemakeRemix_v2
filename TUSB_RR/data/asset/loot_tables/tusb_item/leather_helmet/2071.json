@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.02d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:1,Slot:\"head\",UUID:[I;0,3,0,1]},{Amount:0.02d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,2]},{Amount:0.5d,AttributeName:\"minecraft:generic.armor_toughness\",Name:\"wax100\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,3]}],CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:16b,ShowParticles:1b}],Damage:0,Enchantments:[{id:\"minecraft:fire_protection\",lvl:3s},{id:\"minecraft:fire_aspect\",lvl:10s},{id:\"minecraft:flame\",lvl:5s},{id:\"minecraft:protection\",lvl:3s}],HideFlags:60,RepairCost:1000000000,display:{Name:'{\"text\":\"§c§lリベラフレイム\"}',color:16711680}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

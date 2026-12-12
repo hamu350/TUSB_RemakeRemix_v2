@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.1d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:0.1d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,4]}],BlockEntityTag:{Base:13,Patterns:[{Color:15,Pattern:\"flo\"},{Color:15,Pattern:\"sc\"},{Color:13,Pattern:\"flo\"},{Color:13,Pattern:\"cr\"},{Color:15,Pattern:\"sku\"},{Color:13,Pattern:\"tts\"},{Color:7,Pattern:\"gru\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[],HideFlags:32,RepairCost:-2147483648,display:{Lore:['{\"text\":\"§9狩人に馴染みやすい盾。\"}'],Name:'{\"text\":\"§2§l狩人の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spawner",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Delay:-1s,MaxNearbyEntities:16s,MaxSpawnDelay:700s,MinSpawnDelay:100s,RequiredPlayerRange:32s,SpawnCount:2s,SpawnPotentials:[{data:{entity:{DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:0b,Duration:2147483647,Id:14b,ShowParticles:0b}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],ArmorItems:[{},{},{Count:0b,id:\"minecraft:leather_chestplate\",tag:{Damage:0,display:{color:8454143}}},{Count:0b,id:\"minecraft:player_head\",tag:{SkullOwner:{Id:[I;1543673539,1421822741,-2038737721,100240263],Name:\"anminmakura\",Properties:{textures:[{Value:\"eyJ0aW1lc3RhbXAiOjE0NjUzODQ1OTg0MzcsInByb2ZpbGVJZCI6IjRiMjJmMDliNTM4ZjQ3ZDdiN2VhYzc5YWIyMjI3NmZkIiwicHJvZmlsZU5hbWUiOiJhbm1pbm1ha3VyYSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMWZmODg4M2U2MzVmM2E5N2NhODcxMjk0ODgwMWU2ODk1YjI2OTZjMDY1ZWM3YmRkNGY0YmFlZGRmYmEyNDYifX19\"}]}}}}],Attributes:[{Base:180.0d,Name:\"minecraft:generic.max_health\"}],CustomName:'{\"text\":\"冷凍銃\"}',DeathLootTable:\"usb:entities/ice/mob3\",HandDropChances:[0.0f,0.0f],HandItems:[{Count:0b,id:\"minecraft:bow\",tag:{Damage:0,Enchantments:[{id:\"minecraft:power\",lvl:3s}]}},{Count:0b,id:\"minecraft:tipped_arrow\",tag:{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:-20b,Duration:0,Id:16b,ShowParticles:1b},{Amplifier:3b,Duration:60,Id:20b,ShowParticles:0b},{Amplifier:5b,Duration:60,Id:2b,ShowParticles:0b}],Potion:\"minecraft:water\"}}],Health:180.0f,Passengers:[{CustomName:'{\"text\":\"冷凍オーラー\"}',Duration:60,Particle:\"minecraft:item minecraft:packed_ice\",Radius:1.0f,id:\"minecraft:area_effect_cloud\"}],id:\"minecraft:skeleton\"}],Silent:1b,VillagerData:{level:1,profession:\"minecraft:farmer\",type:\"minecraft:plains\"},Xp:0,id:\"minecraft:villager\"}},weight:1}],SpawnRange:4s,id:\"minecraft:mob_spawner\"},display:{Name:'{\"text\":\"冷凍銃のスポナー\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

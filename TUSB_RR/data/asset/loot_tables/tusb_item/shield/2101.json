@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],BlockEntityTag:{Base:15,Patterns:[{Color:13,Pattern:\"tts\"},{Color:13,Pattern:\"bts\"},{Color:5,Pattern:\"mr\"},{Color:15,Pattern:\"ss\"},{Color:15,Pattern:\"bri\"},{Color:15,Pattern:\"cbo\"},{Color:5,Pattern:\"mc\"},{Color:15,Pattern:\"cr\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:2s},{id:\"minecraft:thorns\",lvl:5s},{id:\"minecraft:knockback\",lvl:2s},{id:\"minecraft:sharpness\",lvl:20s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§2§l不気味な盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

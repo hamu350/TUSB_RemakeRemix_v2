@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:119b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:0b,Duration:1800,Id:21b,ShowParticles:0b},{Amplifier:9b,Duration:1800,Id:22b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§9脳に働きかけ、\"}','{\"text\":\"§d自分の体力§9を§3§l錯覚§9させる雫。\"}','{\"text\":\"§1§mうそつきは耐久型のはじまり\"}'],Name:'{\"text\":\"§3§l空音の雫\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

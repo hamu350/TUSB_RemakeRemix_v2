@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:3b,Duration:1200,Id:5b,ShowParticles:1b},{Amplifier:1b,Duration:1200,Id:11b,ShowParticles:1b},{Amplifier:0b,Duration:2400,Id:17b,ShowParticles:1b},{Amplifier:0b,Duration:2400,Id:19b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§2§o投げつける薬。\"}','{\"text\":\"§2§oこれを浴びた者は、攻撃力と防御力が上昇するが、\"}','{\"text\":\"§2§o代償として飢餓と毒状態になる。\"}'],Name:'{\"text\":\"§cバーサーク\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

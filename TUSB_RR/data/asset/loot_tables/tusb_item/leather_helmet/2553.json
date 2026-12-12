@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.08d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:2,Slot:\"head\",UUID:[I;0,3,0,1]},{Amount:0.08d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"HaruEditor\",Operation:2,Slot:\"head\",UUID:[I;0,3,0,2]},{Amount:2.0d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:thorns\",lvl:3s},{id:\"minecraft:feather_falling\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:3s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§e§l雷光\"}',color:16776960}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

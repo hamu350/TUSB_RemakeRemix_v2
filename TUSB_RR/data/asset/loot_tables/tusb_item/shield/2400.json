@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:0.1d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,4]}],BlockEntityTag:{Base:11,Patterns:[{Color:0,Pattern:\"cr\"},{Color:0,Pattern:\"tts\"},{Color:0,Pattern:\"bts\"},{Color:0,Pattern:\"cbo\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[],HideFlags:32,RepairCost:1000000000,display:{Lore:['{\"text\":\"§9白魔導士に馴染みやすい盾。\"}'],Name:'{\"text\":\"§f§l白魔導士の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

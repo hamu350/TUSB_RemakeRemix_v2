@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:5b,Duration:100,Id:18b,ShowParticles:1b},{Amplifier:5b,Duration:100,Id:4b,ShowParticles:1b},{Amplifier:1b,Duration:140,Id:9b,ShowParticles:1b},{Amplifier:2b,Duration:50,Id:10b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7その辺の草から成分を採取し、\"}','{\"text\":\"§7薬として配合したもの。\"}','{\"text\":\"§7まずい、にがい、効能低し！\"}','{\"text\":\"§7最低ラインの回復効果を\"}','{\"text\":\"§7持っている以外は薬として怪しい。\"}'],Name:'{\"text\":\"§2§l苦汁\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

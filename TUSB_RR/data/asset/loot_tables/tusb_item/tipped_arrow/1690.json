@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:23b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:1b,ShowParticles:0b},{Amplifier:10b,Duration:300,Id:2b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:5b,ShowParticles:0b},{Amplifier:10b,Duration:300,Id:18b,ShowParticles:0b},{Amplifier:6b,Duration:20,Id:6b,ShowParticles:0b},{Amplifier:6b,Duration:20,Id:7b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:8b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:10b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:11b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:12b,ShowParticles:0b},{Amplifier:10b,Duration:300,Id:19b,ShowParticles:0b},{Amplifier:10b,Duration:300,Id:20b,ShowParticles:0b},{Amplifier:0b,Duration:100,Id:25b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7刺さった者の全能力を封じ弱体化させ、\"}','{\"text\":\"§7体力が少ない者を即死させる。\"}'],Name:'{\"text\":\"§5§km§9§ky§b§kt§a§kh§e§ki§6§kc§c§ka§d§kl§f§l シャイニングプリズム §d§km§c§ky§6§kt§e§kh§a§ki§b§kc§9§ka§5§kl§r\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

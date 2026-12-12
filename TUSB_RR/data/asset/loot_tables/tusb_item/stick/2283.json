@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stick",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"NoSpeed\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-1.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"NoSpeed\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]}],Enchantments:[{id:\"minecraft:thorns\",lvl:30s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§f持つと木偶の坊になれる\"}','{\"text\":\"§f絶対にはｔ…もとい、動きたくない人のための棒。\"}'],Name:'{\"text\":\"§6木偶の棒\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

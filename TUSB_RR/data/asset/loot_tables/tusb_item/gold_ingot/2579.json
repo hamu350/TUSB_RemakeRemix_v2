@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:fortune\",lvl:10s},{id:\"minecraft:looting\",lvl:10s}],RepairCost:1000000000,display:{Lore:['{\"text\":\"§e§l富豪の魂§eが刻み込まれている\"}'],Name:'{\"text\":\"§e§l黄金の夢\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

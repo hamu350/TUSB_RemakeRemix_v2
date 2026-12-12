@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.01d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,1]},{Amount:0.8d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax100\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,2]},{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:15s},{id:\"minecraft:fire_protection\",lvl:15s},{id:\"minecraft:blast_protection\",lvl:15s},{id:\"minecraft:projectile_protection\",lvl:15s},{id:\"minecraft:thorns\",lvl:15s}],HideFlags:60,display:{Lore:['{\"text\":\"§f§l神秘的な力を秘めている。\"}'],Name:'{\"text\":\"§f§l§n§kaオールドイブリース§ka\"}',color:0}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

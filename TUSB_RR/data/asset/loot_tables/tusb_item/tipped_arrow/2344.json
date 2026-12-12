@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:127b,Duration:3,Id:23b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7撃ち込まれるとツボを刺激し、相手を満腹にさせる。\"}'],Name:'{\"text\":\"§6§l満腹の矢\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

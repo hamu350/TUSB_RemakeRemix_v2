@@ -1,0 +1,7 @@
+#> asset:mob/4101/data/2.data_set
+#
+# 4101.dracoon
+
+# §lどらクーン
+
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ArmorDropChances:[0.0f,0.085f,0.085f,0.1f],ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{display:{color:0},ench:[{id:0s,lvl:0s},{id:8s,lvl:10s},{id:4,lvl:10}]}},{},{},{Count:1b,Damage:5,id:"minecraft:dragon_head",tag:{display:{Name:'{"text":"大当たりw"}'}}}],Attributes:[{Base:0.15d,Name:"minecraft:generic.movement_speed"},{Base:40.0d,Name:"minecraft:generic.max_health"}],CustomName:'{"text":"§lどらクーン"}',CustomNameVisible:1b,DeathLootTable:"minecraft:empty",HandDropChances:[0.05f,0.5f],HandItems:[{Count:1b,Damage:0s,id:"minecraft:bow",tag:{AttributeModifiers:[{Amount:-0.0125d,AttributeName:"minecraft:generic.max_health",Name:"wax",Operation:2,Slot:"mainhand",UUID:[I;993979891,-1905046002,-1692252393,-402719724]},{Amount:0.1d,AttributeName:"minecraft:generic.movement_speed",Name:"wax",Operation:0,Slot:"mainhand",UUID:[I;993979890,-1905046001,-1692252390,-402719723]}],Enchantments:[{id:"minecraft:power",lvl:5}],HideFlags:32,RepairCost:1000000000,display:{Name:'{"text":"§5§lトンボキリ"}'}}},{Count:1b,id:"minecraft:tipped_arrow",tag:{CustomPotionEffects:[{Amplifier:1b,Duration:60,Id:24b},{Amplifier:1b,Duration:60,Id:25b}],HideFlags:32,display:{Lore:['{"text":"§7相手を風船のように浮かせる矢。"}'],Name:'{"text":"§9§lバルーン・アローン"}'}}}],Health:40.0f,Silent:1b,id:"minecraft:wither_skeleton"}],id:"minecraft:villager"}

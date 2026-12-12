@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"Rare10\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,1]}],CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:26b,ShowParticles:1b},{Amplifier:1b,Duration:0,Id:27b,ShowParticles:1b},{Amplifier:2b,Duration:4800,Id:1b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:2b,ShowParticles:0b},{Amplifier:1b,Duration:4000,Id:3b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:4b,ShowParticles:0b},{Amplifier:2b,Duration:20,Id:6b,ShowParticles:0b},{Amplifier:2b,Duration:4800,Id:8b,ShowParticles:0b},{Amplifier:1b,Duration:40,Id:9b,ShowParticles:0b},{Amplifier:2b,Duration:3880,Id:11b,ShowParticles:0b},{Amplifier:1b,Duration:7200,Id:12b,ShowParticles:0b},{Amplifier:2b,Duration:3480,Id:13b,ShowParticles:0b},{Amplifier:4b,Duration:20,Id:14b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:19b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:20b,ShowParticles:0b},{Amplifier:1b,Duration:40,Id:25b,ShowParticles:0b}],HideFlags:63,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§dランダムで様々な効果を与えます.\"}','{\"text\":\"§dどんな効果は飲むまでのお楽しみ\"}'],Name:'{\"text\":\"§a§lは§b§lて§c§lな§6§lポーション\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

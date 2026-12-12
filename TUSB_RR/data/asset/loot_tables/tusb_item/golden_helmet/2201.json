@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,display:{Name:'{\"text\":\"安全第一\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

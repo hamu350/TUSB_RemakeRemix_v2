@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],BlockEntityTag:{Base:15,Patterns:[{Color:13,Pattern:\"gru\"},{Color:13,Pattern:\"mc\"},{Color:5,Pattern:\"mc\"},{Color:13,Pattern:\"flo\"},{Color:15,Pattern:\"sku\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:2s},{id:\"minecraft:thorns\",lvl:5s},{id:\"minecraft:knockback\",lvl:2s},{id:\"minecraft:bane_of_arthropods\",lvl:10s}],HideFlags:32,RepairCost:-2147483648,display:{Name:'{\"text\":\"§5§l禍々しい盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:barrier",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§7ひゃひゃひゃ！ ...ま、ここに来たからには\"}','{\"text\":\"§7何か目的があって来たんだろう？\"}'],Name:'{\"text\":\"§3§l酒好きの村人\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

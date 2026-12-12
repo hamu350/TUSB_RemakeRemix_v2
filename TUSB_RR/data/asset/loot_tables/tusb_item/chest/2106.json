@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chest",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Items:[{Count:2b,Slot:0b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:1b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:2b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:3b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:4b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:5b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:6b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:7b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:8b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:9b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:10b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:11b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:12b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:13b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:14b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:15b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:16b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:17b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:18b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:19b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:20b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:21b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:22b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:23b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:24b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:25b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}},{Count:2b,Slot:26b,id:\"minecraft:carrot_on_a_stick\",tag:{Damage:0}}],Lock:\"\",id:\"minecraft:chest\"},display:{Lore:[],Name:'{\"text\":\"§f人参棒筒\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

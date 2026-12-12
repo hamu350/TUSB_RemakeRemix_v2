@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Text1:'{\"text\":\"\"}',Text2:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ minecraft:double_stone_slab 8\"},\"text\":\"右クリック！\"}',Text3:'{\"text\":\"\"}',Text4:'{\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:knockback\",lvl:0s}],HideFlags:17,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§3設置して右クリック\"}'],Name:'{\"text\":\"§r§7滑らか石ダブルハーフ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

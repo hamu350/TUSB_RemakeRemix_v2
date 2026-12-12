@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_chestplate",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:5.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,1]},{Amount:0.2d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,2]},{Amount:3.0d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:5s},{id:\"minecraft:fire_protection\",lvl:5s},{id:\"minecraft:feather_falling\",lvl:5s},{id:\"minecraft:blast_protection\",lvl:5s},{id:\"minecraft:projectile_protection\",lvl:5s}],RepairCost:1000000000}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

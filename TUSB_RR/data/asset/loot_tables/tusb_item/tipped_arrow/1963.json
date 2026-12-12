@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:111b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:-2b,Duration:60,Id:11b,ShowParticles:0b},{Amplifier:2b,Duration:60,Id:20b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7刺さった者の防御力を下げた後、呪う。\"}'],Name:'{\"text\":\"§d§lバイオレットプリズム\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"Anmin\",Operation:0,UUID:[I;0,1332223396,0,1332223396]}],BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"black\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\\\\n/execute @e[r\\\\u003d256,type\\\\u003dItem,c\\\\u003d1] ~ ~ ~ \\\\nparticle spell ~ ~ ~ 0.01 1 0.01 0.05 700 force\\\\n\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"black\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\\\\n/playsound entity.enderdragon.hurt master @a[r\\\\u003d256] ~ ~ ~ 10 1.9 1\\\\n\"},\"translate\":\"\\\\u003d----%1$s----\\\\u003d\",\"with\":[{\"strikethrough\":true,\"color\":\"dark_purple\",\"text\":\"飛\"}]}',Text3:'{\"bold\":true,\"color\":\"black\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\\\\n/tp @a[r\\\\u003d5] @e[r\\\\u003d256,type\\\\u003dItem,c\\\\u003d1]\\\\n\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\\\\n/setblock ~ ~ ~ minecraft:air\\\\n\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§e使用すると、最も近い落ちているｱｲﾃﾑに、\"}','{\"text\":\"§e周囲の§b5m§eのﾌﾟﾚｲﾔｰ全員をﾃﾚﾎﾟｰﾄする事が\"}','{\"text\":\"§e出来る印板。\"}','{\"text\":\"§c欠点としてｱｲﾃﾑが散乱していると\"}','{\"text\":\"§cうまく行きたい場所にﾃﾚﾎﾟｰﾄできない。\"}','{\"text\":\"§eレアリティ：§d★★★\"}'],Name:'{\"text\":\"§5§l気まぐれなﾃﾚﾎﾟｰﾄ印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-100.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-100.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:1,Slot:\"offhand\",UUID:[I;0,2,0,2]}],Damage:42,Enchantments:[{id:\"minecraft:sharpness\",lvl:999s},{id:\"minecraft:knockback\",lvl:999s}],RepairCost:1000000000,display:{Lore:['{\"text\":\"§5§l慈悲の剣とも呼ばれており,\"}','{\"text\":\"§5§l相手を平等に殺すとされている\"}','{\"text\":\"§9§l限りなく脆い為すぐに壊れてしまう慈悲はない\"}'],Name:'{\"text\":\"§6カーテナ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

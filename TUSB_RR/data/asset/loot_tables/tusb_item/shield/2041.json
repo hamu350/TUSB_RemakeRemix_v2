@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:60.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:-0.5d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.3d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:-0.5d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,4]},{Amount:0.5d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,5]},{Amount:-0.5d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,6]},{Amount:20.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,7]},{Amount:-0.5d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,8]},{Amount:20.0d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,9]},{Amount:-0.5d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,10]},{Amount:5.0d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,11]},{Amount:-0.5d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,12]},{Amount:60.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,13]},{Amount:-0.5d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,14]},{Amount:0.3d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,15]},{Amount:-0.5d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,16]},{Amount:0.5d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,17]},{Amount:-0.5d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,18]},{Amount:20.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,19]},{Amount:-0.5d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,20]},{Amount:20.0d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,21]},{Amount:-0.5d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,22]},{Amount:5.0d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,23]},{Amount:-0.5d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,24]}],BlockEntityTag:{Base:5,Patterns:[{Color:13,Pattern:\"cre\"},{Color:15,Pattern:\"bt\"},{Color:15,Pattern:\"tt\"},{Color:15,Pattern:\"mc\"},{Color:15,Pattern:\"cbo\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:2s}],HideFlags:32,RepairCost:-2147483648,display:{Lore:['{\"text\":\"§a弱い者ほど強くなれる不思議な盾。\"}'],Name:'{\"text\":\"§2§lミステリアスな盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

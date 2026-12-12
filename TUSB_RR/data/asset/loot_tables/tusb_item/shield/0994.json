@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.1d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:0.1d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,4]}],BlockEntityTag:{Base:15,Patterns:[{Color:12,Pattern:\"cr\"},{Color:14,Pattern:\"tts\"},{Color:14,Pattern:\"bts\"},{Color:14,Pattern:\"mr\"},{Color:15,Pattern:\"cbo\"},{Color:15,Pattern:\"sku\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[],HideFlags:32,RepairCost:1000000000}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

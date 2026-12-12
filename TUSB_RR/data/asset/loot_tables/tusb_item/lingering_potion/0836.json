@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:lingering_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:26b,ShowParticles:1b},{Amplifier:126b,Duration:0,Id:1b,ShowParticles:1b},{Amplifier:-20b,Duration:350,Id:8b,ShowParticles:0b},{Amplifier:100b,Duration:5,Id:25b,ShowParticles:0b},{Amplifier:1b,Duration:300,Id:20b,ShowParticles:0b}],Potion:\"minecraft:long_weakness\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

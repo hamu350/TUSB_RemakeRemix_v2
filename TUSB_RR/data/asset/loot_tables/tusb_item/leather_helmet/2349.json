@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.1d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"HaruEditor\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:respiration\",lvl:2s},{id:\"minecraft:aqua_affinity\",lvl:2s},{id:\"minecraft:depth_strider\",lvl:2s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§9§o潜水服\"}',color:32960}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

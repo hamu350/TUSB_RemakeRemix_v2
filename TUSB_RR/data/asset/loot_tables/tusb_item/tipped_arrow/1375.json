@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:127b,Duration:0,Id:16b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:1b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:3b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:5b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:8b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:10b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:11b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:12b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:16b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:22b,ShowParticles:0b},{Amplifier:118b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b}],Potion:\"minecraft:water\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

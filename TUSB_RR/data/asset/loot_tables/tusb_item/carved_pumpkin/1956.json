@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carved_pumpkin",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.04d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:0.5d,AttributeName:\"minecraft:generic.armor\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:4.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,4]},{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,5]},{Amount:1.0d,AttributeName:\"minecraft:generic.armor\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,6]},{Amount:3.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,7]},{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,8]},{Amount:10.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,9]},{Amount:4.0d,AttributeName:\"minecraft:generic.armor\",Name:\"wax\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,10]},{Amount:15.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,11]}],Enchantments:[],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§6§lハロウィンヘッド\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

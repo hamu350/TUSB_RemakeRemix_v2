@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"Anmin\",Operation:0,UUID:[I;0,1451711004,0,1451711004]}],BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/particle fireworksSpark ~ ~ ~ 15 15 15 0.5 10000 normal\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-1 ~-1 ~-1 ~1 ~1 ~1 minecraft:air\"},\"translate\":\"\\\\u003d----%1$s----\\\\u003d\",\"with\":[{\"strikethrough\":true,\"color\":\"black\",\"text\":\"無\"}]}',Text3:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/playsound entity.endermen.teleport master @p ~ ~ ~ 1 1.4 0\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ minecraft:air\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"デバック用。使用すると、\"}','{\"text\":\"「半径」1ブロック付近\"}','{\"text\":\"に設置されている\"}','{\"text\":\"あらゆるブロックを消す。\"}','{\"text\":\"取り扱い注意な\"}'],Name:'{\"text\":\"無の印板ｽﾓｰﾙ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

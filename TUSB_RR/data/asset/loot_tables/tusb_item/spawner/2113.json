@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spawner",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Delay:-1s,MaxNearbyEntities:0s,MaxSpawnDelay:60s,MinSpawnDelay:60s,RequiredPlayerRange:16s,SpawnCount:0s,SpawnPotentials:[{data:{entity:{Block:\"minecraft:barrier\",BlockState:{Name:\"minecraft:barrier\"},DropItem:0b,Time:1,id:\"minecraft:falling_block\"}},weight:1}],SpawnRange:0s,id:\"minecraft:mob_spawner\"},display:{Lore:['{\"text\":\"装飾に使うってみかんさんが\"}','{\"text\":\"言ってたから作ったやつ。\"}'],Name:'{\"text\":\"何もはいっていない(ようにみえる)スポナー\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

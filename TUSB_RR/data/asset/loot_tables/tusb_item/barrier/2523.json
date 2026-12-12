@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:barrier",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§7...ま、来ちまったもんはしょうがねぇ。\"}','{\"text\":\"§7精々命を大事にしな！\"}','{\"text\":\"§7ここは他と比べて容赦ねぇからな！\"}'],Name:'{\"text\":\"§3§l酒好きの村人\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

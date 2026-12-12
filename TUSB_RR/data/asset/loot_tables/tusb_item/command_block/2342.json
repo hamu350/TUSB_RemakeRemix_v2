@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:'/summon AreaEffectCloud ~ ~-1 ~ {ReapplicationDelay:100,Radius:4.5f,RadiusOnUse:0f,DurationOnUse:0f,Duration:2147483647,RadiusPerTick:0f,WaitTime:0,Age:0,Particle:take,CustomName:\"♨\",CustomNameVisible:true,Effects:[{Id:10b,Amplifier:0b,Duration:100,ShowParticles:1b}],Tags:[HotSpring,SystemEntity]}',CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:0b,conditionMet:1b,id:\"minecraft:command_block\",powered:0b},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"温泉メイン\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:\"/setblock ~ ~ ~ end_gateway 0 replace {ExactTeleport:1b,ExitPortal:{}}\",CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:0b,conditionMet:0b,id:\"minecraft:command_block\",powered:0b},display:{Lore:['{\"text\":\"(+NBT)\"}']}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

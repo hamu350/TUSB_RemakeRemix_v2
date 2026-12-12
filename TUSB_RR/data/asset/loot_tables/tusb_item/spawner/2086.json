@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spawner",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Delay:-5000s,MaxNearbyEntities:0s,MaxSpawnDelay:-1s,MinSpawnDelay:-1s,RequiredPlayerRange:70s,SpawnCount:0s,SpawnData:{entity:{BeamTarget:{X:-100,Y:0,Z:0},Pos:[0.0d,-1000.0d,0.0d],Rotation:[0.0f,0.0f],ShowBottom:0b,id:\"minecraft:end_crystal\"}},SpawnRange:0s,id:\"minecraft:mob_spawner\"},Enchantments:[],RepairCost:1000000000,display:{Lore:['{\"text\":\"§f周りへ§e光§fを放つブロック\"}','{\"text\":\"§b巡回型§f：時計回りに回転し続けます\"}'],Name:'{\"text\":\"§c§oレーザー照射装置§b(巡回型)\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

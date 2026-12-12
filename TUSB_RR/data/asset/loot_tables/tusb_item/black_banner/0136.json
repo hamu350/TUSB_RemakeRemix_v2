@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:black_banner",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Patterns:[{Color:11,Pattern:\"cre\"}],id:\"minecraft:banner\"},display:{Lore:['{\"text\":\"(+NBT)\"}']}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

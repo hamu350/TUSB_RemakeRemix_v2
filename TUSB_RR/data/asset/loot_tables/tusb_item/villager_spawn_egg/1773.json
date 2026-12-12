@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:villager_spawn_egg",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{ActiveEffects:[{Amplifier:4b,Duration:17280000,Id:11b,ShowParticles:0b},{Amplifier:127b,Duration:17290000,Id:14b,ShowParticles:0b},{Amplifier:0b,Duration:17290000,Id:20b,ShowParticles:0b}],Age:-1728000,ArmorItems:[{},{},{},{Count:0b,id:\"minecraft:player_head\",tag:{SkullOwner:{Id:[I;1192530328,-1008188616,-1161891223,-1191506810],Properties:{textures:[{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWY5YTNiZTcxOGZiMjRhYzI3ZWUxNTU3ZDkyZWU4ODdhNzM1NWI1YTdkYThlNmQ0ZjliZjRmYjRjNTY4In19fQ==\"}]}}}}],Attributes:[{Base:1.0d,Name:\"minecraft:generic.max_health\"},{Base:0.15d,Name:\"minecraft:generic.movement_speed\"},{Base:0.0d,Name:\"minecraft:generic.knockback_resistance\"}],CustomName:'{\"text\":\"Grumm\"}',DeathLootTable:\"minecraft:empty\",DeathTime:19s,HandItems:[{},{}],Health:1.0f,Offers:{Recipes:[]},Profession:0,Silent:1b,Tags:[\"SystemEntity\"],VillagerData:{level:1,profession:\"minecraft:farmer\",type:\"minecraft:plains\"},Xp:0,id:\"minecraft:villager\"},RepairCost:-2147483648,display:{Lore:['{\"text\":\"§6村人§fの品種改良により完成した§c卵\"}','{\"text\":\"§f繁殖力を犠牲に§c鬼の耐久力§fを持つ\"}','{\"text\":\"§e§o大きくなるまで責任持って育ててね！\"}'],Name:'{\"text\":\"§f§lゆっくりの§c卵\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

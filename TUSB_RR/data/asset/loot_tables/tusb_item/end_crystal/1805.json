@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:end_crystal",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:2.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]}],HideFlags:60,display:{Name:'{\"text\":\"§e§lエストレーヤ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

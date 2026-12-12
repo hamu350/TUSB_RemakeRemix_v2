@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_hoe",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:4.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:0,UUID:[I;0,374423714,0,374423714]},{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:0,UUID:[I;0,374423714,0,374423714]},{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:2,UUID:[I;0,374423714,0,374423714]}],Damage:1134,Enchantments:[{id:\"minecraft:looting\",lvl:-32768s},{id:\"minecraft:fortune\",lvl:-32768s},{id:\"minecraft:sharpness\",lvl:24s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§c鍬じゃないよ、鎌だよ。\"}','{\"text\":\"§r§cお古で弱くなっててもいいならどうぞ。\"}','{\"text\":\"\"}','{\"text\":\"§r§8§l※攻撃力変動効果無効\"}'],Name:'{\"text\":\"§4§l首刈り鎌\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

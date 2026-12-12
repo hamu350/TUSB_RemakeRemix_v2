@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:0b,Duration:1800,Id:16b},{Amplifier:3b,Duration:1800,Id:4b},{Amplifier:3b,Duration:1800,Id:18b},{Amplifier:1b,Duration:600,Id:8b},{Amplifier:1b,Duration:600,Id:19b}],HideFlags:32,Potion:\"minecraft:strong_healing\",display:{Lore:['{\"text\":\"§1§o容量用法を守って正しくお使いください。\"}'],Name:'{\"text\":\"§3眠くならない薬\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

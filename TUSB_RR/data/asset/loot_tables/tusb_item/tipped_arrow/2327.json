@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:4b,Duration:1200,Id:5b},{Amplifier:1b,Duration:1200,Id:10b},{Amplifier:127b,Duration:1,Id:25b},{Amplifier:127b,Duration:1,Id:8b},{Amplifier:0b,Duration:1,Id:6b}],HideFlags:32,Potion:\"minecraft:strength\",display:{Lore:['{\"text\":\"§7刺さった者を強化し、回復を促す。\"}'],Name:'{\"text\":\"§a§l活力の矢\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:1.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SpeedPlus\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HealthPlus\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:0,display:{Lore:['{\"text\":\"§r美味しそうな香りを放つ\"}','{\"text\":\"§rどこまでも走れそうに思わせる杖\"}'],Name:'{\"text\":\"§r§l召喚士のタクト\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

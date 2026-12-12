@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:fire_protection\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:2s}],HideFlags:62,RepairCost:1000000000,display:{Lore:['{\"text\":\"§7ハンター用に作られた頭用装備\"}'],Name:'{\"text\":\"§f§lハンターキャップ\"}',color:14409701}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chainmail_boots",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"speedUp\",Operation:0,UUID:[I;0,793579751,0,793579751]}],Damage:0,Enchantments:[{id:\"minecraft:depth_strider\",lvl:4s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§b一、水中で速い\"}','{\"text\":\"§r§b一、陸上でもちょっと速い\"}','{\"text\":\"§r§b一、金曜日はカレーのひ\"}'],Name:'{\"text\":\"§r§lたぁびん\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

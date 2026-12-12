@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:123b,Duration:6000,Id:16b,ShowParticles:1b},{Amplifier:0b,Duration:320,Id:9b,ShowParticles:0b},{Amplifier:1b,Duration:600,Id:10b,ShowParticles:0b},{Amplifier:1b,Duration:6000,Id:11b,ShowParticles:0b},{Amplifier:0b,Duration:6000,Id:12b,ShowParticles:0b},{Amplifier:5b,Duration:2400,Id:22b,ShowParticles:0b},{Amplifier:1b,Duration:20,Id:14b,ShowParticles:0b},{Amplifier:3b,Duration:6000,Id:1b,ShowParticles:0b},{Amplifier:0b,Duration:6000,Id:3b,ShowParticles:0b},{Amplifier:0b,Duration:6000,Id:16b,ShowParticles:0b},{Amplifier:3b,Duration:6000,Id:5b,ShowParticles:0b},{Amplifier:1b,Duration:6000,Id:6b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7様々な作物を混ぜ合わせて作られたポーション。\"}','{\"text\":\"§9見た目は悪い§7が、その効果は･･･？\"}'],Name:'{\"text\":\"§8§l廃ポーション\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

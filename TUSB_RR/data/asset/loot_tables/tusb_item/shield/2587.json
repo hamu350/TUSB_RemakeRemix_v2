@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:0.1d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,4]}],BlockEntityTag:{Base:7,Patterns:[{Color:7,Pattern:\"gra\"},{Color:15,Pattern:\"gru\"},{Color:8,Pattern:\"dls\"},{Color:8,Pattern:\"drs\"},{Color:10,Pattern:\"cr\"},{Color:10,Pattern:\"mr\"},{Color:2,Pattern:\"mc\"},{Color:8,Pattern:\"flo\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[],HideFlags:32,RepairCost:-2147483648,display:{Lore:['{\"text\":\"§9黒魔導士に馴染みやすい盾。\"}'],Name:'{\"text\":\"§8§l黒魔導士の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

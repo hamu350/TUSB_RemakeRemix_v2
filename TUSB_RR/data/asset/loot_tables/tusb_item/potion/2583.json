@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:2b,Duration:1200,Id:1b,ShowParticles:1b},{Amplifier:2b,Duration:1200,Id:8b,ShowParticles:1b},{Amplifier:0b,Duration:1200,Id:10b,ShowParticles:1b},{Amplifier:-100b,Duration:0,Id:12b,ShowParticles:1b}],HideFlag:0,HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§6§o飲み薬。これを飲んだ者は、\"}','{\"text\":\"§6§o跳躍力と速度が上がり、\"}','{\"text\":\"§6§o傷の直りが早くなる体に生まれ変わる。\"}'],Name:'{\"text\":\"§e黄金蜂蜜酒\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

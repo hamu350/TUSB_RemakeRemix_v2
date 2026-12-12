@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:white_stained_glass",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:1.2d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,1,0,1]},{Amount:3.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,1,0,2]}],Enchantments:[{id:\"minecraft:knockback\",lvl:3s}],display:{Name:'{\"text\":\"アルクトゥルス\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

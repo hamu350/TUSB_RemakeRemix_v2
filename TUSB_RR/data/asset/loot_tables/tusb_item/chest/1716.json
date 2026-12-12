@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chest",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Lock:\"\",LootTable:\"usb:chests/enjoy\",id:\"minecraft:chest\"},RepairCost:1000000000,display:{Lore:['{\"text\":\"§eなにか§cアイテム§eが入っている\"}'],Name:'{\"text\":\"§dお楽しみセット\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

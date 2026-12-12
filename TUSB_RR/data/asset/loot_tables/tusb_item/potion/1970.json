@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:1b,Duration:1,Id:6b},{Amplifier:4b,Duration:100,Id:11b},{Amplifier:10b,Duration:100,Id:2b},{Amplifier:-10b,Duration:100,Id:8b},{Amplifier:10b,Duration:600,Id:4b},{Amplifier:1b,Duration:600,Id:5b}],HideFlags:32,Potion:\"minecraft:fire_resistance\",display:{Lore:['{\"text\":\"§2§o即効性の§4§m飲める劇§2§o薬。\"}','{\"text\":\"§2§o5秒間無敵になり、\"}','{\"text\":\"§2§o肉体を再生・活性化させる。\"}','{\"text\":\"§2§oただし、30秒間掘る事が出来ない。\"}','{\"text\":\"§6§l宣伝：§e§lバリキドリンクで！\"}','{\"text\":\"§6§l宣伝：§e§l今夜もパーティ！パーティー！\"}','{\"text\":\"§0§lﾋﾞｮｳｷ、ﾄｼﾖﾘ、ﾖﾛｼｻﾝ、ﾋﾞｮｳｷ、ﾄｼﾖﾘ、ﾖﾛｼｻﾝ\"}'],Name:'{\"text\":\"§e§lバリキドリンク\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

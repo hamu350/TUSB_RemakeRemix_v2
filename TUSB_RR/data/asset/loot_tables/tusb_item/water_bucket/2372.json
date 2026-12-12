@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:water_bucket",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.05d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:4.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:-0.03d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Enchantments:[{id:\"minecraft:knockback\",lvl:3s},{id:\"minecraft:sharpness\",lvl:4s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§4§l熱湯\"}',color:16711808}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

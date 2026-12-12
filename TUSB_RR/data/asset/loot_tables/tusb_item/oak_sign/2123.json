@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"Anmin\",Operation:0,UUID:[I;0,2102751324,0,2102751324]}],BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"dark_purple\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/scoreboard players set @e[r\\\\u003d15] SystemFlag 1 {Invulnerable:false,DeathTime:0s}\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"dark_purple\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/execute @e[r\\\\u003d15,score_SystemFlag_min\\\\u003d1] ~ ~ ~ /particle witchMagic ~ ~ ~ 0.3 0.3 0.3 0 100 normal\"},\"translate\":\"\\\\u003d----%1$s----\\\\u003d\",\"with\":[{\"strikethrough\":true,\"color\":\"red\",\"text\":\"滅\"}]}',Text3:'{\"bold\":true,\"color\":\"dark_purple\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/kill @e[r\\\\u003d15,score_SystemFlag_min\\\\u003d1]\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ minecraft:air\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§2半径15m以内のすべてに\"}','{\"text\":\"§2等しく§7死§2を与える。\"}','{\"text\":\"§eレアリティ：§d★★★\"}'],Name:'{\"text\":\"§c全滅の印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

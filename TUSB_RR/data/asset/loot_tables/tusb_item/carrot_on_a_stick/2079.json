@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:7s},{id:\"minecraft:smite\",lvl:7s},{id:\"minecraft:bane_of_arthropods\",lvl:7s},{id:\"minecraft:knockback\",lvl:1s},{id:\"minecraft:fire_aspect\",lvl:7s}],RepairCost:-2147483648,display:{Name:'{\"text\":\"§4§lレッドキャロット\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

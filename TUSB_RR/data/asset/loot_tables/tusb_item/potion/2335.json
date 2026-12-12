@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:2b,Duration:1200,Id:1b,ShowParticles:1b},{Amplifier:2b,Duration:1200,Id:16b,ShowParticles:1b},{Amplifier:0b,Duration:100,Id:9b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§3§oコレを飲んだものは目がさえ\"}','{\"text\":\"§3§o何となく足が早くなる感覚に陥る。\"}'],Name:'{\"text\":\"§b深夜のテンション\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

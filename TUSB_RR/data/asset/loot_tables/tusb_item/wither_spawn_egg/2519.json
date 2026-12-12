@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wither_spawn_egg",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],RepairCost:1000000000,display:{Name:'{\"text\":\"§r§7§l通常世界§rの鍵卵\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

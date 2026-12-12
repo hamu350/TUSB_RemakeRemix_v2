@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_leggings",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:0,Slot:\"legs\",UUID:[I;0,5,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:5s},{id:\"minecraft:projectile_protection\",lvl:5s},{id:\"minecraft:thorns\",lvl:7s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§7§lミラーアーマー\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

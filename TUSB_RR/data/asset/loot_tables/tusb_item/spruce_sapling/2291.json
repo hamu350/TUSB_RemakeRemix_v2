@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spruce_sapling",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.5d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:4.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Enchantments:[{id:\"minecraft:thorns\",lvl:5},{id:\"minecraft:knockback\",lvl:3},{id:\"minecraft:looting\",lvl:5}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§9§l棘松\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

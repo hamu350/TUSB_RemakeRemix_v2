@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:beacon",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:6.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:4.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Enchantments:[{id:\"minecraft:knockback\",lvl:5s}],RepairCost:1000000000,display:{Lore:['{\"text\":\"§5§l不思議な力で敵を寄せ付けないと\"}','{\"text\":\"§5§l言われている§r§0らしい\"}','{\"text\":\"§5§l置くだけで体力回復、移動速度上昇、等の\"}','{\"text\":\"§5§l様々な効果を与える。\"}','{\"text\":\"§8置いたあとはそれなりの対価も貰います。\"}'],Name:'{\"text\":\"§6§lベーコン\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cake",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"anmin\",Operation:1,Slot:\"offhand\",UUID:[I;0,2,0,1]}],Enchantments:[{id:\"minecraft:thorns\",lvl:5s}],display:{Lore:['{\"text\":\"§4凄まじい悪臭が漂っている...。\"}'],Name:'{\"text\":\"§5§l固形化ケーキ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

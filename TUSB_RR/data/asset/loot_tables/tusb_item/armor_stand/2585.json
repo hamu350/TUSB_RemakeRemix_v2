@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:armor_stand",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{Tags:[\"SignStand\",\"BlackUpgrader\",\"TypeChecked\"],id:\"minecraft:armor_stand\"},Invisible:1b,Invulnerable:1b,NoGravity:1b,RepairCost:-2147483648,display:{Lore:['{\"text\":\"§r§e使用すると、付近に設置されている\"}','{\"text\":\"§r§7黒素材§r§eを強化することが出来る。\"}','{\"text\":\"§r§7砂利§r§eは§r§7灰色羊毛§r§eに、\"}','{\"text\":\"§r§7灰色羊毛§r§eは§r§7安山岩§r§eに変化する。\"}'],Name:'{\"text\":\"§7§l黒材強化の印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

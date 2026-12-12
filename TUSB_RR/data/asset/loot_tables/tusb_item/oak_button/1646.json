@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_button",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CanPlaceOn:[\"minecraft:command_block\"],Enchantments:[],RepairCost:1000000000,display:{Lore:['{\"text\":\"§r必要ないはずのボタン。\"}'],Name:'{\"text\":\"§4§lAdv.§f§lボタン\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

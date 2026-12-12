@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.5d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.5d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"HaruEditor\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:-0.25d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:-0.25d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,4]},{Amount:-0.5d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,5]},{Amount:-0.5d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,6]},{Amount:0.2d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,7]},{Amount:0.2d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,8]},{Amount:0.2d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,8]}],BlockEntityTag:{Base:15,Patterns:[{Color:6,Pattern:\"mr\"},{Color:2,Pattern:\"br\"},{Color:2,Pattern:\"tl\"},{Color:15,Pattern:\"flo\"},{Color:10,Pattern:\"bts\"},{Color:10,Pattern:\"tts\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:thorns\",lvl:5s},{id:\"minecraft:knockback\",lvl:10s}],HideFlags:32,RepairCost:1000000000,Unbreakable:1b,display:{Lore:['{\"text\":\"§5悪夢の化身§3が用いる盾。\"}','{\"text\":\"§3近寄った者を§8§l無間地獄§3へ\"}','{\"text\":\"§3引きずり込むと言われている。\"}'],Name:'{\"text\":\"§9§kr§5§l§n悪夢の盾§9§kr\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

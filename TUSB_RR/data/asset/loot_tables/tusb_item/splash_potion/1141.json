@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-127b,Duration:10,Id:5b},{Amplifier:1b,Duration:10,Id:7b},{Amplifier:1b,Duration:350,Id:15b}],Potion:\"minecraft:strong_healing\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

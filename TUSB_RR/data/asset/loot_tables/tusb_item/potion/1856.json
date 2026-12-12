@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:0b,Duration:1,Id:6b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§6心が温まるスープ。\"}','{\"text\":\"§6飲むとHPが回復する。\"}'],Name:'{\"text\":\"§e§lコーンスープ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

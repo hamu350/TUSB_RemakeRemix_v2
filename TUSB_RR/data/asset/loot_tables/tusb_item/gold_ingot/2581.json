@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:100s},{id:\"minecraft:knockback\",lvl:100s},{id:\"minecraft:fire_aspect\",lvl:100s}],Legacy:1b,RepairCost:-2147483648,display:{Name:'{\"text\":\"黄金の夢\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

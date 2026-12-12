@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:7.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK+\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,1]},{Amount:0.7d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS+\",Operation:2,Slot:\"head\",UUID:[I;0,3,0,2]}],Enchantments:[{id:\"minecraft:protection\",lvl:7s}],RepairCost:-2147483648,SkullOwner:{Id:[I;0,202,0,2],Properties:{textures:[{Value:\"eyJ0aW1lc3RhbXAiOjE0NTk0MzQyNTgxNjAsInByb2ZpbGVJZCI6IjRiMjJmMDliNTM4ZjQ3ZDdiN2VhYzc5YWIyMjI3NmZkIiwicHJvZmlsZU5hbWUiOiJhbm1pbm1ha3VyYSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kNjQ1NDJlOWZmYzFjMDg0N2I2MDExM2UxNjFmODNhZWZlMmQ4NzJiNTFiMmU0NzQ1MWUxODZlZTlhYWVkNjkifX19\"}]}},display:{Name:'{\"text\":\"§4§l忍者の魂\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

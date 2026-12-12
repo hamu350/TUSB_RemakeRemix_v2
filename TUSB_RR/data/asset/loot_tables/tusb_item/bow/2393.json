@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.5d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:power\",lvl:10s},{id:\"minecraft:infinity\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:5s}],RepairCost:1000000000,display:{Name:'{\"text\":\"疾風の弓\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

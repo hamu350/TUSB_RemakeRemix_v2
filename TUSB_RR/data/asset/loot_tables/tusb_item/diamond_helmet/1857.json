@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:3.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,1]},{Amount:0.04d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,2]},{Amount:3.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:10},{id:\"minecraft:fire_protection\",lvl:3},{id:\"minecraft:unbreaking\",lvl:2},{id:\"minecraft:projectile_protection\",lvl:2}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§b§lゴスウィット\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

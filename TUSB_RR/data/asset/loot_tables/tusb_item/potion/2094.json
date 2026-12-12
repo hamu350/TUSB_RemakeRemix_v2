@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:16b,Duration:1200,Id:1b,ShowParticles:1b},{Amplifier:0b,Duration:200,Id:9b,ShowParticles:1b},{Amplifier:1b,Duration:1200,Id:16b,ShowParticles:1b},{Amplifier:1b,Duration:1200,Id:22b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§3氷土にて多大な功績を残した探検家が\"}','{\"text\":\"§3先住民により教わった特殊なレシピを\"}','{\"text\":\"§3使用して作った薬。\"}','{\"text\":\"§3ハイになれる。\"}'],Name:'{\"text\":\"§r§6ヴァイキングの秘薬\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

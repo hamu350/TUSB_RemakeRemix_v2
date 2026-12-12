@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone_pickaxe",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.7d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"anmin\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-0.7d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"anmin\",Operation:1,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:-0.7d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"anmin\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:-0.7d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"anmin\",Operation:1,Slot:\"offhand\",UUID:[I;0,2,0,4]}],Damage:100,Enchantments:[],RepairCost:1000000000,display:{Lore:['{\"text\":\"§8耐久性はお察し下さい。\"}'],Name:'{\"text\":\"§7§lウールピッケル\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

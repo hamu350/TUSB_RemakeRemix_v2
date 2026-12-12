@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:pig_spawn_egg",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{ActiveEffects:[{Amplifier:0b,Duration:100000000,Id:14b,ShowParticles:0b}],Age:-100000000,Attributes:[{Base:0.01d,Name:\"minecraft:generic.max_health\"},{Base:0.0d,Name:\"minecraft:generic.movement_speed\"}],CustomName:'{\"text\":\"椅子\"}',DeathLootTable:\"minecraft:empty\",DeathTime:19s,Health:0.01f,NoAI:1b,Saddle:1b,Silent:1b,Tags:[\"SystemEntity\"],id:\"minecraft:pig\"},RepairCost:1000000000,display:{Lore:['{\"text\":\"§d§n630万回§f§nの§d§nテスト§fにも耐えた§6設置型の椅子\"}','{\"text\":\"§6人参棒§fを使う事で向きを変えられます\"}','{\"text\":\"§c§l※使い方は正しく守ってください\"}'],Name:'{\"text\":\"§e§lPIG§9アームチェア\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

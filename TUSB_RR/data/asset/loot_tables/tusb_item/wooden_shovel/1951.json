@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wooden_shovel",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"NoDamage\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:20s},{id:\"minecraft:bane_of_arthropods\",lvl:8s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§a棕櫚の葉を編み込んで作られた\"}','{\"text\":\"§a害虫駆除専用の道具。\"}'],Name:'{\"text\":\"§2ハエたたき\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

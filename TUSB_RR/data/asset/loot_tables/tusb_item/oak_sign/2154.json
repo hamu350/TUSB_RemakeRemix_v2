@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"Anmin\",Operation:0,UUID:[I;0,606307997,0,606307997]}],BlockEntityTag:{CommandStats:{AffectedItemsName:\"@a[r=6]\",AffectedItemsObjective:\"SignAffItems\"},Text1:'{\"bold\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\\\\n\\\\n/scoreboard players set @a[r\\\\u003d6] SignAffItems 0\\\\n\\\\n\"},\"translate\":\"\\\\u003d--%1$s--\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"green\",\"text\":\"羊毛32\"}]}',Text2:'{\"bold\":true,\"color\":\"green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\\\\n\\\\n/clear @p minecraft:wool -1 0\\\\n\\\\n\"},\"translate\":\"\\\\u003d---%1$s---\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"取引\"}]}',Text3:'{\"bold\":true,\"color\":\"green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\\\\n\\\\n/clear @p[r\\\\u003d6,score_SignAffItems_min\\\\u003d32] minecraft:wool -1 32\\\\n\\\\n\"},\"translate\":\"\\\\u003d---%1$s---\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"内容\"}]}',Text4:'{\"bold\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"\\\\n\\\\n/execute @p[r\\\\u003d6,score_SignAffItems_min\\\\u003d32] ~ ~ ~ \\\\n/summon Item ~ ~ ~ {Item:{id:minecraft:emerald,Count:1b,Damage:0s,},\\\\nRiding:{id:Bat,HealF:0.001f,ActiveEffects:[{Id:14b,Amplifier:0b,Duration:100,ShowParticles:false},{Id:7b,Amplifier:0b,Duration:100,ShowParticles:false}]}}\\\\n\\\\n\"},\"translate\":\"\\\\u003d-%1$s-\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"green\",\"text\":\"ｴﾒﾗﾙﾄﾞ1\"}]}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§eｲﾝﾍﾞﾝﾄﾘｰ内に下記で要求されたｱｲﾃﾑがあった場合、\"}','{\"text\":\"§eそのｱｲﾃﾑと引き換えに入手する事が出来る印板。\"}','{\"text\":\"§a取引内容：羊毛が32個をｴﾒﾗﾙﾄﾞ1個と交換する。\"}','{\"text\":\"§c※看板が照屋な性格の為、近くに２人以上いると\"}','{\"text\":\"§c  恥ずかしがって取引ができなくなります。\"}','{\"text\":\"§eレアリティ：§2★☆☆\"}','{\"text\":\"§e属性：§5永続型\"}'],Name:'{\"text\":\"§a取引§fの印板(§a羊毛 → ｴﾒﾗﾙﾄﾞ§f)\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

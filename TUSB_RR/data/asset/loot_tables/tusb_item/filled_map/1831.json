@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:filled_map",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Decorations:[{id:\"exitG1\",rot:0.0d,type:3b,x:79.0d,z:747.0d},{id:\"frameG1\",rot:45.0d,type:4b,x:71.0d,z:738.0d},{id:\"enterG1\",rot:180.0d,type:5b,x:-32.0d,z:745.0d}],display:{Name:'{\"text\":\"§r§6§nガリバーランド\"}'},map:5}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:filled_map",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Decorations:[{id:\"enterC1\",rot:180.0d,type:5b,x:-2483.0d,z:-138.0d},{id:\"shopC1\",rot:45.0d,type:6b,x:-1935.0d,z:-136.0d},{id:\"shopC2\",rot:45.0d,type:6b,x:-1739.0d,z:-137.0d},{id:\"frameC1\",rot:45.0d,type:4b,x:-2322.0d,z:-131.0d},{id:\"frameC2\",rot:45.0d,type:4b,x:-2228.0d,z:-164.0d},{id:\"frameC3\",rot:45.0d,type:4b,x:-1904.0d,z:-71.0d}],display:{Name:'{\"text\":\"§r§f§nクラウディア\"}'},map:2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

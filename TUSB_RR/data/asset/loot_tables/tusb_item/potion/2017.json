@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:3b,ShowParticles:1b},{Amplifier:-128b,Duration:0,Id:8b,ShowParticles:1b},{Amplifier:-1b,Duration:100,Id:25b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§3服用すると5秒の間\"}','{\"text\":\"§3空中を平行移動できる。\"}'],Name:'{\"text\":\"§a§lホバーギフト\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+#> asset:mob/4000/data/2.data_set
+#
+# 4000.the_old_one
+
+# The Old One
+
+data modify storage asset: mob set value {Passengers:[{ActiveEffects:[{Amplifier:0b,Duration:200000,Id:14b,ShowParticles:0b}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{Damage:0,Enchantments:[{id:"minecraft:fire_protection",lvl:10s},{id:"minecraft:depth_strider",lvl:10s}],Unbreakable:1b,display:{color:65288}}},{Count:1b,id:"minecraft:leather_leggings",tag:{Damage:0,Enchantments:[{id:"minecraft:fire_protection",lvl:10s}],Unbreakable:1b,display:{color:65288}}},{Count:1b,id:"minecraft:leather_chestplate",tag:{Damage:0,Enchantments:[{id:"minecraft:fire_protection",lvl:10s}],Unbreakable:1b,display:{color:65288}}},{Count:1b,id:"minecraft:player_head",tag:{SkullOwner:{Id:[I;-150459416,-1372435907,-1753096572,921448955],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQ0NTQ3OTg1Yzg1NDkxMDdmMjE0ZTJkMWEzYjRlZTcxODczMmM3MzI2NDgxYjcxZTdkOTAxNGYyN2I2NGJkNiJ9fX0="}]}}}}],Attributes:[{Base:444,Name:"minecraft:generic.max_health"},{Base:0.45d,Name:"minecraft:generic.movement_speed"},{Base:40,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"The Old One","color":"green","bold":true,"italic":true}',HandDropChances:[0.0f,0.085f],HandItems:[{Count:1b,id:"minecraft:diamond_sword",tag:{Damage:0,Enchantments:[{id:"minecraft:sharpness",lvl:10s}]}},{}],Health:444.0f,IsBaby:1b,id:"minecraft:zombie"}],Tags:["Garbage"],id:"minecraft:villager"}

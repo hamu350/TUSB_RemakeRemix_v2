@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"Anmin\",Operation:0,UUID:[I;0,606307997,0,606307997]}],BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/particle cloud ~ ~ ~ 0.001 0.0001 0.001 2 500 normal\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-4 ~-1 ~-4 ~4 ~-1 ~4 minecraft:tripwire 0 replace minecraft:air 0\"},\"translate\":\"\\\\u003d----%1$s----\\\\u003d\",\"with\":[{\"strikethrough\":true,\"text\":\"梁\"}]}',Text3:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-4 ~ ~-4 ~4 ~ ~4 minecraft:carpet 0 replace minecraft:air 0\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ minecraft:carpet\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§b９ｘ９§eに貧弱な足場を設置する。\"}','{\"text\":\"§eレアリティ：§2★☆☆\"}'],Name:'{\"text\":\"§7ハリボテ§fの印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.5d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:0.5d,AttributeName:\"minecraft:generic.armor_toughness\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:3s},{id:\"minecraft:smite\",lvl:2s},{id:\"minecraft:knockback\",lvl:3s}],HideFlags:60,display:{Name:'{\"text\":\"§e§lエステレラ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

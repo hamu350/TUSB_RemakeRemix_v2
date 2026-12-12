@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[],BlockEntityTag:{Base:14,Patterns:[{Color:15,Pattern:\"bri\"},{Color:15,Pattern:\"cbo\"},{Color:15,Pattern:\"flo\"},{Color:15,Pattern:\"sc\"},{Color:14,Pattern:\"mc\"},{Color:15,Pattern:\"cs\"},{Color:14,Pattern:\"mr\"},{Color:15,Pattern:\"flo\"},{Color:14,Pattern:\"bts\"},{Color:14,Pattern:\"tts\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:fire_aspect\",lvl:10000s}],HideFlags:32,RepairCost:-2147483648,Unbreakable:1,display:{Lore:['{\"text\":\"§c触れたものは永久に燃え続ける…。\"}'],Name:'{\"text\":\"§4§l永久の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

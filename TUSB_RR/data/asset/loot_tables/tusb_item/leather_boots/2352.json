@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_boots",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:fire_aspect\",lvl:10s},{id:\"minecraft:projectile_protection\",lvl:1s},{id:\"minecraft:fire_protection\",lvl:10s},{id:\"minecraft:thorns\",lvl:1s},{id:\"minecraft:blast_protection\",lvl:1s},{id:\"minecraft:protection\",lvl:1s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§c§l火鼠の皮衣\"}',color:16711808}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

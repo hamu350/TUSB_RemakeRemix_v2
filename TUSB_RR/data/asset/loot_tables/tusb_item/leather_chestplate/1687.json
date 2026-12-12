@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_chestplate",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.25d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,1]},{Amount:1.0d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"anmin\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,2]},{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,3]},{Amount:0.35d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"anmin\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,4]},{Amount:0.35d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,5]},{Amount:0.35d,AttributeName:\"minecraft:generic.armor_toughness\",Name:\"anmin\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,6]},{Amount:0.4d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"anmin\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,7]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:15s},{id:\"minecraft:fire_protection\",lvl:15s},{id:\"minecraft:feather_falling\",lvl:15s},{id:\"minecraft:projectile_protection\",lvl:15s},{id:\"minecraft:respiration\",lvl:2s},{id:\"minecraft:aqua_affinity\",lvl:15s},{id:\"minecraft:thorns\",lvl:15s},{id:\"minecraft:depth_strider\",lvl:15s}],RepairCost:1000000000,Unbreakable:1b,display:{Name:'{\"text\":\"§5§km§9§ky§b§kt§a§kh§e§ki§6§kc§c§ka§d§kl§f§l§n アウターレジェンド §d§km§c§ky§6§kt§e§kh§a§ki§b§kc§9§ka§5§kl§r\"}',color:16777215}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

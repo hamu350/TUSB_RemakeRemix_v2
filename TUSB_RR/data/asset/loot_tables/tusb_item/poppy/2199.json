@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poppy",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.5d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:30.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]}],display:{Name:'{\"text\":\"§l§c奈落の花\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

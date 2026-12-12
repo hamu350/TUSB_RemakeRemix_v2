@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:filled_map",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Decorations:[{id:\"frame\",rot:45.0d,type:4b,x:0.0d,z:0.0d},{id:\"enterD1\",rot:180.0d,type:5b,x:1317.0d,z:1561.0d},{id:\"exitG1\",rot:0.0d,type:3b,x:0.0d,z:0.0d}],display:{Name:'{\"text\":\"§r§b§nトカルトコルデ\"}'},map:6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

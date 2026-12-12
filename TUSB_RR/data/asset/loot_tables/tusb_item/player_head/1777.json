@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{SkullOwner:{Id:[I;1860738951,-1858846238,-1578619768,283511767],Name:\"satori_rento\",Properties:{textures:[{Signature:\"F+L/ZnegDJlBIbQTDYNI0qG4SqTkRGsvmQb+R1KaluxHOFY21rlZA2tltwjkMDDHSl3d8e9kS5fCb/2+LMVVuY/ZKgEtIj/2gYWT6bS1O0tqIuiz/KyVPFVGysRzMW/l1V1gc3PXfx3fxZxluRNKIvv7uKZtPFXOt/CwaXDEkmwFJ7mz42oJkHyOBz3kh1CHX9jV1X6JPlK4z+LL+X35/5k8iP1izwA5hgd8RoHfL8Smo+TIGHQlxV4L4wGxCfBQtO6i4l9myYQAXi8YEDGk8dwc1VKDMOvJFKStrbB5j8aQsZUPabrHfhA4VTYn/H/RRO6dBt2Fegu11IqAnKSnHhtcCyIax7t8VkRlojxmgJBgxeRQv+IStLixoEqBU4SnfO4xvHFIInjpzGQKmhhHl142rgp8Rwz/2g51C1d/cpnNfOedo8XGcXMRdKEBpRlev56rZluMiu6qi/sgPTi32zZZO/Z0p6fcY1iifj/H04ZPeGP8lda1Bh+wa8/uwMBANhgjpMYPfvQjlZ2weJLQ4G0q6KtZdXPHFpfQPtoLMGaJyQakugvkKcYYuHGiIVzbLObouhFwL2CZP0AdJ+dkqh4GGhwUZZI+FkIvvCuKjpjKqdKvck4pPzEtF1ES9iw2GWwjmKW6P81s2SromnmxEImRdHnqYVyobXaujzEwr6I=\",Value:\"eyJ0aW1lc3RhbXAiOjE0NDgwMjE5NzkwMjIsInByb2ZpbGVJZCI6IjZlZTg5Zjg3OTEzNDQxZTJhMWU4MmM4ODEwZTYwYmQ3IiwicHJvZmlsZU5hbWUiOiJzYXRvcmlfcmVudG8iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0YTBlMzNiYzU4MWIxNTkxNzVhY2JhZjI2OGZhODI4NGQ3MjE4ODM0NWZkZmJkMzM3ZjU2YWRhZGMzZCIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19\"}]}},display:{Name:'{\"text\":\"§3§lれんと\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

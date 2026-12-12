@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shears",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CanDestroy:[\"minecraft:vine\"],Damage:0,Enchantments:[{id:\"minecraft:efficiency\",lvl:4s}],HideFlags:9,RepairCost:1000000000,display:{Lore:['{\"text\":\"§eアドベンチャーで設置されている\"}','{\"text\":\"§e蔦を回収することが出来るハサミ。\"}','{\"text\":\"§e性能面も通常のハサミより高い。\"}'],Name:'{\"text\":\"§6§ladv.ハサミ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

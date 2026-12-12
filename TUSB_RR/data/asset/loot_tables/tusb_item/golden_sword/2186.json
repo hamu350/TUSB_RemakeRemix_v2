@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:efficiency\",lvl:6s},{id:\"minecraft:mending\",lvl:6s}],RepairCost:1000000000,display:{Name:'{\"text\":\"壊れにくい剣\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

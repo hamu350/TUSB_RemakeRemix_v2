@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:fishing_rod",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:lure\",lvl:0s}],HideFlags:1,RepairCost:1000000000,display:{Lore:['{\"text\":\"§6ただの釣り竿\"}'],Name:'{\"text\":\"§f普通の釣り竿\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

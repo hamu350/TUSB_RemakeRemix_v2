@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:5.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"MainDamage\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.8d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"DamageBonus\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:-1.0d,AttributeName:\"minecraft:generic.armor\",Name:\"NoArmor\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:-1.0d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"NoKB\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,4]},{Amount:0.8d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"DamageBonus\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,5]},{Amount:-1.0d,AttributeName:\"minecraft:generic.armor\",Name:\"NoArmor\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,6]},{Amount:-1.0d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"NoKB\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,7]}],BlockEntityTag:{Base:15,Patterns:[{Color:14,Pattern:\"dls\"},{Color:14,Pattern:\"drs\"},{Color:14,Pattern:\"ms\"},{Color:14,Pattern:\"cs\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:5s}],HideFlags:33,RepairCost:1000000000,display:{Lore:['{\"text\":\"§7盾とは何だったのか…。\"}','{\"text\":\"§7いや、しかし攻撃は最大の防御とも…。\"}'],Name:'{\"text\":\"§f殺戮の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

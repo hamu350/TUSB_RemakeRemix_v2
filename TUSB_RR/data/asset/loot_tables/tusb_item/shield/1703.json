@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.12d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.12d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.12d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:0.12d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,4]},{Amount:0.12d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,5]},{Amount:0.12d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,6]},{Amount:0.12d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,7]},{Amount:0.12d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,8]},{Amount:0.12d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,9]},{Amount:0.12d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,10]},{Amount:0.12d,AttributeName:\"minecraft:generic.armor\",Name:\"AMR\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,11]},{Amount:0.12d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,12]}],BlockEntityTag:{Base:7,Patterns:[{Color:3,Pattern:\"dls\"},{Color:3,Pattern:\"drs\"},{Color:3,Pattern:\"sc\"},{Color:7,Pattern:\"mr\"},{Color:9,Pattern:\"tts\"},{Color:9,Pattern:\"bts\"},{Color:9,Pattern:\"cbo\"},{Color:9,Pattern:\"cr\"},{Color:3,Pattern:\"mc\"},{Color:15,Pattern:\"bo\"},{Color:3,Pattern:\"bo\"},{Color:15,Pattern:\"flo\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:12s},{id:\"minecraft:knockback\",lvl:12s},{id:\"minecraft:sharpness\",lvl:12s}],HideFlags:32,RepairCost:1000000000,display:{Lore:['{\"text\":\"§3時と共に強くなる盾。\"}'],Name:'{\"text\":\"§f§ktime§3§l時送りの盾§f§ktime\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

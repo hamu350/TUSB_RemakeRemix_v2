@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:'/summon ArmorStand ~ ~1 ~ {NoGravity:0b,HurtByTimestamp:0,Attributes:[0:{Base:20.0d,Name:\"generic.maxHealth\"},1:{Base:0.0d,Name:\"generic.knockbackResistance\"},2:{Base:0.699999988079071d,Name:\"generic.movementSpeed\"},3:{Base:0.0d,Name:\"generic.armor\"}],Invulnerable:1b,CustomName:\"shop\",ArmorItems:[0:{},1:{},2:{},3:{id:\"minecraft:leather_helmet\",Count:1b,tag:{display:{color:10040115}},Damage:0s}],CustomNameVisible:1b}',CustomName:'{\"text\":\"@\"}',SuccessCount:1,TrackOutput:0b,auto:0b,conditionMet:1b,id:\"minecraft:command_block\",powered:0b},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"shop村人マーカー\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

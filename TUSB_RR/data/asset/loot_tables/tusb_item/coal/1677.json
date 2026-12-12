@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:coal",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:fortune\",lvl:5},{id:\"minecraft:silk_touch\",lvl:1},{id:\"minecraft:luck_of_the_sea\",lvl:2}],RepairCost:1000000000,display:{Name:'{\"text\":\"choco_chip_coal\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

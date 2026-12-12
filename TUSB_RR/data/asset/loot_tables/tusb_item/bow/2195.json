@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:7.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"anmin\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:7.0d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:7.0d,AttributeName:\"minecraft:generic.armor_toughness\",Name:\"anmin\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:7.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"anmin\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:7.0d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:7.0d,AttributeName:\"minecraft:generic.armor_toughness\",Name:\"anmin\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:power\",lvl:7s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§9§l天之麻古弓\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

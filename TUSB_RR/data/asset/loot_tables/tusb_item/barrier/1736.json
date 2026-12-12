@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:barrier",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§7要するにじゃ...このトカルト・コルデの各地に\"}','{\"text\":\"§7特別なお酒を売っているもんがおる。\"}','{\"text\":\"§7そやつらから酒を買って、わしと取引するのじゃ。\"}'],Name:'{\"text\":\"§3§lちょっとは優しい酒好きの村人\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

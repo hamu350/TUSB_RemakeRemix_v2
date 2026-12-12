@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:6b,Duration:100,Id:2b,ShowParticles:1b},{Amplifier:1b,Duration:1,Id:23b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:empty\",display:{Name:'{\"text\":\"§8§lイカスミ§r\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

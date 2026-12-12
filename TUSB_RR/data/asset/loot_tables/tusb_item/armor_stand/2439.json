@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:armor_stand",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{Tags:[\"SignStand\",\"GravelStacker\",\"TypeChecked\"],id:\"minecraft:armor_stand\"},Invisible:1b,Invulnerable:1b,NoGravity:1b,RepairCost:1000000000,display:{Lore:['{\"text\":\"§e上空に向けて、§7砂利§eを設置する\"}','{\"text\":\"§bﾜｰﾅﾝｶｽｺﾞｲ-§e奴を召喚する。\"}'],Name:'{\"text\":\"§7§l積み上げの印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

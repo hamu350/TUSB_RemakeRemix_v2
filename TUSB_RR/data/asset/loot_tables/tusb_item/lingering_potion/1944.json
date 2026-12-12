@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:lingering_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:0b,Duration:0,Id:1b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:2b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:3b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:4b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:5b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:8b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:9b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:10b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:11b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:13b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:15b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:16b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:17b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:18b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:19b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:20b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:22b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:24b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:25b,ShowParticles:0b},{Amplifier:0b,Duration:0,Id:26b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:27b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§6毒を以て毒を制すというコンセプトで\"}','{\"text\":\"§6作られたポーション。解毒薬の上位互換で\"}','{\"text\":\"§6マイナス効果のみを除去する。\"}'],Name:'{\"text\":\"§e§lノンデメリット\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:\"/blockdata ~ ~-2 ~{auto:1b}\",CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:0b,conditionMet:0b,id:\"minecraft:command_block\",powered:0b},display:{Lore:['{\"text\":\"§3§lスポナーを置く際に便利\"}'],Name:'{\"text\":\"§f§l２ﾏｽ下のｺﾏﾌﾞﾛを常時実行にする\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

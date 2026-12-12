@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"Anmin\",Operation:0,UUID:[I;0,606307997,0,606307997]}],BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/execute @e[r\\\\u003d11,type\\\\u003dSheep] ~ ~ ~ particle cloud ~ ~ ~ 0.01 1 0.01 0.01 100 normal\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tp @e[r\\\\u003d11,type\\\\u003dSheep] @p\"},\"translate\":\"\\\\u003d---%1$s---\\\\u003d\",\"with\":[{\"bold\":true,\"strikethrough\":true,\"color\":\"white\",\"text\":\"\\\\u003d羊\\\\u003d\"}]}',Text3:'{\"bold\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/playsound entity.horse.jump master @a[r\\\\u003d11] ~ ~ ~ 10 2.0 1\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/execute @p ~ ~ ~ /entitydata @e[type\\\\u003dSheep,r\\\\u003d11] {Attributes:[{Name:generic.movementSpeed,Base:0.0d}],Motion:[0d,0d,0d]}\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§e使用すると、印板から半径§b11m§eの§r§f§l羊§eを、\"}','{\"text\":\"§e使用者にﾃﾚﾎﾟｰﾄさせ、§8静止§eさせる印板。\"}','{\"text\":\"§eレアリティ：§2★☆☆\"}','{\"text\":\"§e属性：§5永続型\"}'],Name:'{\"text\":\"§a羊集の印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

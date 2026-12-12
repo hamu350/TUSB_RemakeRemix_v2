@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_axe",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:20,Enchantments:[{id:\"minecraft:knockback\",lvl:5s},{id:\"minecraft:efficiency\",lvl:5s}],RepairCost:1000000000,display:{Name:'{\"text\":\"ボロバット\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

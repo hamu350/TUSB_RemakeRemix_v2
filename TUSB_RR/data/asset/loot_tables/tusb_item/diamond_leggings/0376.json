@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_leggings",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.07d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:2,Slot:\"legs\",UUID:[I;0,5,0,1]},{Amount:0.12d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:2,Slot:\"legs\",UUID:[I;0,5,0,2]},{Amount:0.12d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:2,Slot:\"legs\",UUID:[I;0,5,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:5s},{id:\"minecraft:fire_protection\",lvl:5s},{id:\"minecraft:feather_falling\",lvl:5s},{id:\"minecraft:blast_protection\",lvl:5s},{id:\"minecraft:projectile_protection\",lvl:5s}],RepairCost:-2147483648}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

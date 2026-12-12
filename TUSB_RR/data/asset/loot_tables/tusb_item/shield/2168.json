@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:-1.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,4]}],BlockEntityTag:{Base:6,Patterns:[{Color:15,Pattern:\"lud\"},{Color:15,Pattern:\"rd\"},{Color:6,Pattern:\"mc\"},{Color:2,Pattern:\"tt\"},{Color:10,Pattern:\"bt\"},{Color:6,Pattern:\"cbo\"},{Color:15,Pattern:\"tts\"},{Color:15,Pattern:\"bts\"},{Color:15,Pattern:\"bo\"},{Color:15,Pattern:\"cbo\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[],HideFlags:32,RepairCost:-2147483648,display:{Lore:['{\"text\":\"§c自らの移動を縛ることで\"}','{\"text\":\"§c潜在能力を引き出す盾。\"}'],Name:'{\"text\":\"§5§l呪縛の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

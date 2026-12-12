@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:27b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:12b,ShowParticles:0b},{Amplifier:-2b,Duration:100,Id:11b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7刺さった者の火への耐性を消滅させた後、柔らかくする。\"}'],Name:'{\"text\":\"§6§lオレンジプリズム\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

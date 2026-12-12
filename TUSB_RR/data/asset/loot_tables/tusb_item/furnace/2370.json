@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:furnace",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{BurnTime:10000s,CustomName:'{\"text\":\"熱を帯びた竈\"}',Items:[{Count:1b,Slot:1b,id:\"minecraft:red_stained_glass_pane\",tag:{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:2b}],RepairCost:1000000000,display:{Name:'{\"text\":\"§r§4§r§4灼熱の赤板\"}'}}}],id:\"minecraft:furnace\"},Enchantments:[],HideFlags:63,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§4溶岩一杯分§rの§c§l熱§rを持った§7§l竈\"}','{\"text\":\"§r§5ｱｲﾃﾑ状態§rならば§c§l熱§rは保存され続けるが\"}','{\"text\":\"§r設置した瞬間から、§c§l熱§rは逃げていく\"}'],Name:'{\"text\":\"§r§4§o§l熱を帯びた竈\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

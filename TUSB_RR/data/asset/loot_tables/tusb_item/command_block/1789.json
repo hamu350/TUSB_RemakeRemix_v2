@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:\"/replaceitem entity @e[c=1,type=!Player] slot.armor.head minecraft:daylight_detector\",CustomName:'{\"text\":\"@\"}',SuccessCount:1,TrackOutput:0b,auto:0b,conditionMet:1b,id:\"minecraft:command_block\",powered:0b},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"アタマ変更\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"Anmin\",Operation:0,UUID:[I;0,187151960,0,187151960]}],BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"yellow\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/summon MinecartSpawner ~ ~1 ~ {CustomName:Garbage,CustomDisplayTile:true,DisplayTile:minecraft:beacon,DisplayData:0,DisplayOffset:14,MaxNearbyEntities:99s,RequiredPlayerRange:99s,MaxSpawnDelay:32000s,MinSpawnDelay:32000s,Delay:0s,SpawnCount:1s,SpawnRange:0s,EntityId:FireworksRocketEntity,SpawnData:{CustomName:\\\\\"Collector\\\\\",Life:1,LifeTime:2},Riding:{CustomName:Garbage,id:MinecartSpawner,CustomDisplayTile:true,DisplayTile:minecraft:beacon,DisplayData:0,DisplayOffset:16,MaxNearbyEntities:99s,RequiredPlayerRange:99s,MaxSpawnDelay:32000s,MinSpawnDelay:32000s,Delay:0s,SpawnCount:45s,SpawnRange:60s,EntityId:FallingSand,SpawnData:{Block:minecraft:torch,Data:0b,Time:1b,HurtEntities:true,FallHurtMax:300f,FallDistance:300f,DropItem:false,Riding:{id:FireworksRocketEntity,Life:0,LifeTime:30,FireworksItem:{id:fireworks,Damage:0s,Count:1b,tag:{Fireworks:{Flight:0b,Explosions:[{Type:2b,Flicker:true,Colors:[16777215],FadeColors:[16776960]}]}}}}}},SpawnPotentials:[{Weight:1}]}\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"yellow\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/particle flame ~ ~ ~ 0.5 0.5 0.5 0.2 1000 normal\"},\"translate\":\"\\\\u003d---%1$s---\\\\u003d\",\"with\":[{\"strikethrough\":true,\"color\":\"gold\",\"text\":\"照\"}]}',Text3:'{\"bold\":true,\"color\":\"yellow\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/execute @a[r\\\\u003d60] ~ ~ ~ /playsound entity.player.levelup master @a[c\\\\u003d1] ~ ~ ~ 10 0.8 10\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ minecraft:air\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§e設置後クリックすると、半径60ﾌﾞﾛｯｸに\"}','{\"text\":\"§e照明弾を撃ち上げ、その後落下地点に§6§l松明§eを設置する。\"}','{\"text\":\"§e弾に当たらないよう§c注意§e。\"}','{\"text\":\"§eレアリティ：§2★☆☆\"}'],Name:'{\"text\":\"§6照明弾の印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

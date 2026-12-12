@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{CommandStats:{AffectedItemsName:\"@a[r=6]\",AffectedItemsObjective:\"SignAffItems\"},Text1:'{\"bold\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/scoreboard players set @a[r\\\\u003d6] SignAffItems 0\"},\"translate\":\"\\\\u003d--%1$s--\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"ﾊｲｴｰﾃﾙ17個\"}]}',Text2:'{\"bold\":true,\"color\":\"green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/clear @p minecraft:potion 8201 0 {CustomPotionEffects:[{ShowParticles:0b,Duration:10,Id:14b,Amplifier:2b}]}\"},\"translate\":\"\\\\u003d---%1$s---\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"aqua\",\"text\":\"まとめ\"}]}',Text3:'{\"bold\":true,\"color\":\"green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/clear @p[r\\\\u003d6,score_SignAffItems_min\\\\u003d17] minecraft:potion 8201 17 {CustomPotionEffects:[{ShowParticles:0b,Duration:10,Id:14b,Amplifier:2b}]}\"},\"translate\":\"\\\\u003d---%1$s---\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"aqua\",\"text\":\"内容\"}]}',Text4:'{\"bold\":true,\"color\":\"dark_green\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/execute @p[r\\\\u003d6,score_SignAffItems_min\\\\u003d17] ~ ~ ~ /summon ArmorStand ~ ~ ~ {Small:1b,NoBasePlate:1b,NoGravity:1b,Invisible:0b,DisabledSlots:2039326,Invulnerable:0b,Marker:0b,DeathTime:19s,Fire:2000s,Equipment:[{id:potion,Count:16b,Damage:8201s,tag:{CustomPotionEffects:[{ShowParticles:0b,Duration:10,Id:14b,Amplifier:2b}],HideFlags:32,display:{Lore:[§2マナがぽちょっと詰まった飲み物],Name:§3ハイエーテル}}},{},{},{},{}],Pose:{Head:[180f,0f,0f],LeftLeg:[176f,0f,0f],RightLeg:[176f,0f,0f],RightArm:[225f,5f,155f]},Attributes:[{Name:generic.maxHealth,Base:40d}],HealF:40f,DropChances:[1f,0f,0f,0f,0f],CustomNameVisible:1b,CustomName:§b§l§n右クリック.....で受け取り}\"},\"translate\":\"\\\\u003d-%1$s-\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"dark_aqua\",\"text\":\"16個まとめ\"}]}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§eｲﾝﾍﾞﾝﾄﾘｰ内に下記で要求されたﾎﾟｰｼｮﾝがあった場合\"}','{\"text\":\"§eそのｱｲﾃﾑをまとめる事が出来る印板。\"}','{\"text\":\"§aまとめ内容：ﾊｲｴｰﾃﾙ17個を16個にまとめる。\"}','{\"text\":\"§c※看板が照屋な性格の為、近くに２人以上いると\"}','{\"text\":\"§c恥ずかしがってまとめる事ができなくなります。\"}','{\"text\":\"§eレアリティ：§2★☆☆\"}','{\"text\":\"§e属性：§5永続型\"}'],Name:'{\"text\":\"§bアイテムまとめ§f印板\\\\\"§3ﾊｲｴｰﾃﾙ§f\\\\\"\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

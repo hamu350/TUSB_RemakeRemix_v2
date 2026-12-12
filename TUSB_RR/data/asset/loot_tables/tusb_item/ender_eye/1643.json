@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_eye",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CanPlaceOn:[\"minecraft:end_portal_frame\"],Enchantments:[{id:\"minecraft:knockback\",lvl:1s}],HideFlags:17,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§7アドベンチャーエリアでも使える。\"}'],Name:'{\"text\":\"§r§6§lAdv.エンダーアイ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

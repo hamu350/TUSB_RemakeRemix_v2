@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Text1:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/blockdata ~ ~-1 ~ {Lock:\\\\\"\\\\\"}\"},\"text\":\"\"}',Text2:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/playsound block.glass.break master @a ~ ~ ~ 1 2 0\"},\"text\":\"\"}',Text3:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/particle iconcrack_373 ~ ~-1 ~ 0.1 0.5 0.1 0.2 200\"},\"text\":\"\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ air\"},\"text\":\"\"}',id:\"minecraft:sign\"},display:{Lore:['{\"text\":\"§rデバッグ用、y-1にある\"}','{\"text\":\"§rチェストの鍵を解除する\"}'],Name:'{\"text\":\"§r鍵解除\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

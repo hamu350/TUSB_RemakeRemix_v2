@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[],Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:2s},{id:\"minecraft:unbreaking\",lvl:5s},{id:\"minecraft:power\",lvl:2s},{id:\"minecraft:infinity\",lvl:1s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§2§lトリスタンの弓\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

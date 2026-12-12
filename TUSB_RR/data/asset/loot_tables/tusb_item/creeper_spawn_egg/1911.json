@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:creeper_spawn_egg",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{ActiveEffects:[{Amplifier:0b,Duration:100,Id:14b,ShowParticles:0b}],Fuse:0s,Tags:[\"TypeChecked\"],id:\"minecraft:creeper\"},HideFlags:16,display:{Lore:['{\"text\":\"§e取り扱い注意\"}'],Name:'{\"text\":\"§e§lチンした卵\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

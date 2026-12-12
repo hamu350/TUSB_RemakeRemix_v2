@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:jack_o_lantern",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:feather_falling\",lvl:15s},{id:\"minecraft:blast_protection\",lvl:15s}]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

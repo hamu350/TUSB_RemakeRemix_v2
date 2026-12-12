@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:barrier",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§7...お前さんの役に立つかわからんが、\"}','{\"text\":\"§7良いもんを最近拾ってな。\"}','{\"text\":\"§7ヒッヒッヒッ、どうだ？ 気になるだろう！？\"}'],Name:'{\"text\":\"§3§l酒好きの村人\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

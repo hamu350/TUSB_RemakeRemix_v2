@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:20s},{id:\"minecraft:knockback\",lvl:8s}],Legacy:1b,display:{Name:'{\"text\":\"§f§lリン酸カルシウム\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+#> asset:mob/4804/data/2.data_set
+#
+# 4804.spetsnaz
+
+# Спецназ
+
+data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:2,Duration:1200000,Id:12b},{Amplifier:0,Duration:1200000,Id:24b,ShowParticles:0b}],ArmorItems:[{Count:65b,id:"minecraft:iron_boots",tag:{Enchantments:[{id:"minecraft:protection",lvl:10},{id:"minecraft:projectile_protection",lvl:10},{id:"minecraft:depth_strider",lvl:5}]}},{},{},{}],Attributes:[{Base:0.8d,Name:"minecraft:generic.movement_speed"},{Base:250,Name:"minecraft:generic.attack_damage"},{Base:99,Name:"minecraft:generic.follow_range"},{Base:1000,Name:"minecraft:generic.max_health"}],CustomName:'{"text":"Спецназ"}',CustomNameVisible:1,Health:1000.0f,Passengers:[{ActiveEffects:[{Amplifier:0,Duration:1200000,Id:12b,ShowParticles:0b},{Amplifier:127,Duration:1200000,Id:14b,ShowParticles:0b}],ArmorItems:[{},{},{},{Count:65b,id:"minecraft:iron_helmet"}],Attributes:[{Base:300,Name:"minecraft:generic.attack_damage"},{Base:99,Name:"minecraft:generic.follow_range"},{Base:500,Name:"minecraft:generic.max_health"},{Base:0.7d,Name:"minecraft:generic.knockback_resistance"}],CustomName:'{"text":"SVDS Dragunov"}',Health:500.0f,PersistenceRequired:1,Silent:1,Tags:["FloatingRequired"],id:"minecraft:guardian"}],PersistenceRequired:1,Tags:["AbyssWarp","SkillMob","CanFire","PaleRiderR","akuu"],Team:"Boss",id:"minecraft:spider"}],Profession:0,id:"minecraft:villager"}

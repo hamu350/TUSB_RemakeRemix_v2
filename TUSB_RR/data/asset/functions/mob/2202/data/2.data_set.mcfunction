@@ -1,30 +1,7 @@
 #> asset:mob/2202/data/2.data_set
-data remove storage asset: mob
+#
+# 2202.eikaku
 
-### idを設定
-data modify storage asset: mob.id set value "skeleton"
+# 鋭角様
 
-### 体力等nbtを設定
-# 体力
-data modify storage asset: mob.Health set value 450
-# 名前
-data modify storage asset: mob.CustomName set value '{"text":"bold":true,"color":"yellow","text":"鋭角様"}'
-# 死亡時のルートテーブル
-data modify storage asset: mob.DeathLootTable set value "empty"
-data modify storage asset: mob.custom_spawn_rules set value {sky_light_limit:{min_inclusive:0,max_inclusive:15},block_light_limit:{min_inclusive:0,max_inclusive:15}}
-### Attributes
-# 最大体力
-data modify storage asset: mob.Attributes append value {Name:generic.max_health, Base:450}
-### ArmorItems
-summon armor_stand -2000.0 0.0 0.0 {Tags:["ItemHolder"]}
-item replace entity @e[tag=ItemHolder,limit=1] armor.head with dragon_egg{Enchantments:[{id:"minecraft:protection",lvl:1s}]} 1
-item replace entity @e[tag=ItemHolder,limit=1] armor.chest with leather_chestplate{Unbreakable:1b,Enchantments:[{id:"minecraft:protection",lvl:1s}],display:{color:16772608}} 1
-item replace entity @e[tag=ItemHolder,limit=1] armor.legs with leather_leggings{Unbreakable:1b,Enchantments:[{id:"minecraft:protection",lvl:1s}],display:{color:16772608}} 1
-item replace entity @e[tag=ItemHolder,limit=1] armor.feet with leather_boots{Unbreakable:1b,Enchantments:[{id:"minecraft:protection",lvl:1s}],display:{color:16772608}} 1
-item replace entity @e[tag=ItemHolder,limit=1] weapon.mainhand with bow{display:{Name:'{"text":"sharpbow","color":"yellow","bold":true}'},Enchantments:[{id:"minecraft:power",lvl:30s}]} 1
-data modify storage asset: mob.ArmorItems set from entity @e[tag=ItemHolder,limit=1] ArmorItems
-data modify storage asset: mob.HandItems set from entity @e[tag=ItemHolder,limit=1] HandItems
-kill @e[tag=ItemHolder,limit=1]
-data modify storage asset: mob.ArmorDropChances set value [0.0F,0.0F,0.0F,0.0F]
-data modify storage asset: mob.HandDropChances set value [0.0F,0.0F]
-data modify storage asset: mob.ActiveEffects append value {Id:14,Amplifier:126,Duration:-1,ShowParticles:0b}
+data modify storage asset: mob set value {ActiveEffects:[{Amplifier:126,Duration:-1,Id:14b,ShowParticles:0b}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{Enchantments:[{id:"minecraft:protection",lvl:1s}],Unbreakable:1b,display:{color:16772608}}},{Count:1b,id:"minecraft:leather_leggings",tag:{Enchantments:[{id:"minecraft:protection",lvl:1s}],Unbreakable:1b,display:{color:16772608}}},{Count:1b,id:"minecraft:leather_chestplate",tag:{Enchantments:[{id:"minecraft:protection",lvl:1s}],Unbreakable:1b,display:{color:16772608}}},{Count:1b,id:"minecraft:dragon_egg",tag:{Enchantments:[{id:"minecraft:protection",lvl:1s}]}}],Attributes:[{Base:450,Name:"minecraft:generic.max_health"}],CustomName:'{"bold":true,"color":"yellow","text":"鋭角様"}',DeathLootTable:"minecraft:empty",HandDropChances:[0.0f,0.0f],HandItems:[{Count:1b,id:"minecraft:bow",tag:{Enchantments:[{id:"minecraft:power",lvl:30s}],display:{Name:'{"text":"sharpbow","color":"yellow","bold":true}'}}},{}],Health:450,custom_spawn_rules:{block_light_limit:{max_inclusive:15,min_inclusive:0},sky_light_limit:{max_inclusive:15,min_inclusive:0}},id:"minecraft:skeleton"}

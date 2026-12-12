@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wooden_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:looting\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"宝殺の剣\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

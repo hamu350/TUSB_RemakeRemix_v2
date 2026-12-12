@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.99d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-0.99d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]}],CustomPotionEffects:[{Amplifier:20b,Duration:200,Id:5b,ShowParticles:0b},{Amplifier:5b,Duration:200,Id:4b,ShowParticles:0b},{Amplifier:25b,Duration:1,Id:6b,ShowParticles:0b},{Amplifier:1b,Duration:100,Id:9b,ShowParticles:0b},{Amplifier:1b,Duration:200,Id:12b,ShowParticles:0b},{Amplifier:1b,Duration:250,Id:15b,ShowParticles:0b},{Amplifier:-5b,Duration:10,Id:23b,ShowParticles:0b},{Amplifier:5b,Duration:100,Id:11b,ShowParticles:0b},{Amplifier:127b,Duration:2,Id:1b,ShowParticles:0b}],HideFlags:61,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§4§l手にすると最弱の力を手に入れるが\"}','{\"text\":\"§4§l飲み干した瞬間に短時間だが最強の力を手に入れる。\"}','{\"text\":\"\"}','{\"text\":\"§4§l飲まずに§5§l死ぬ§4§lか\"}','{\"text\":\"§4§l飲んで§c§l生きる§4§lか\"}'],Name:'{\"text\":\"§5§lデス§f§l∨§c§lライフ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

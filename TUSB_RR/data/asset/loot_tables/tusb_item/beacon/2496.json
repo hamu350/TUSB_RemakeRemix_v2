@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:beacon",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Levels:0,Lock:\"弄れない仕様\",Primary:0,Secondary:0,id:\"minecraft:beacon\"},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"装飾ビーコン\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

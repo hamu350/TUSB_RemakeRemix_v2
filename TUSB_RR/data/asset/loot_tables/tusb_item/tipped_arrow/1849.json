@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:113b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:8b,ShowParticles:0b},{Amplifier:1b,Duration:1200,Id:24b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7刺さった者の脚力を並にした後、発光させる。\"}'],Name:'{\"text\":\"§a§lグリーンプリズム\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

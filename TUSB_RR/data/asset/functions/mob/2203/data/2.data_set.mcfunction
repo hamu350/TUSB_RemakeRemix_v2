@@ -1,18 +1,7 @@
 #> asset:mob/2203/data/2.data_set
-data remove storage asset: mob
+#
+# 2203.eikakubat
 
-# 鋭角のデータを取得
-# 2202.eikaku
-data modify storage asset:context id set value 2202
-function #asset:mob/get_data
-# コウモリを作る
-data modify storage _: _.id set value "bat"
-data modify storage _: _.Health set value 100
-data modify storage _: _.Attributes append value {Name:generic.armor, Base:20}
-data modify storage _: _.Attributes append value {Name:generic.max_health, Base:100}
-# スポナーから湧かせるための設定
-data modify storage asset: mob.custom_spawn_rules set value {sky_light_limit:{min_inclusive:0,max_inclusive:15},block_light_limit:{min_inclusive:0,max_inclusive:15}}
-# 乗せる
-data modify storage _: _.Passengers append from storage asset: mob
-data modify storage asset: mob set from storage _: _
-data remove storage _: _
+# 鋭角様
+
+data modify storage asset: mob set value {Attributes:[{Base:20,Name:"minecraft:generic.armor"},{Base:100,Name:"minecraft:generic.max_health"}],Health:100,Passengers:[{ActiveEffects:[{Amplifier:126,Duration:-1,Id:14b,ShowParticles:0b}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{Enchantments:[{id:"minecraft:protection",lvl:1s}],Unbreakable:1b,display:{color:16772608}}},{Count:1b,id:"minecraft:leather_leggings",tag:{Enchantments:[{id:"minecraft:protection",lvl:1s}],Unbreakable:1b,display:{color:16772608}}},{Count:1b,id:"minecraft:leather_chestplate",tag:{Enchantments:[{id:"minecraft:protection",lvl:1s}],Unbreakable:1b,display:{color:16772608}}},{Count:1b,id:"minecraft:dragon_egg",tag:{Enchantments:[{id:"minecraft:protection",lvl:1s}]}}],Attributes:[{Base:450,Name:"minecraft:generic.max_health"}],CustomName:'{"bold":true,"color":"yellow","text":"鋭角様"}',DeathLootTable:"minecraft:empty",HandDropChances:[0.0f,0.0f],HandItems:[{Count:1b,id:"minecraft:bow",tag:{Enchantments:[{id:"minecraft:power",lvl:30s}],display:{Name:'{"text":"sharpbow","color":"yellow","bold":true}'}}},{}],Health:450,custom_spawn_rules:{block_light_limit:{max_inclusive:15,min_inclusive:0},sky_light_limit:{max_inclusive:15,min_inclusive:0}},id:"minecraft:skeleton"}],id:"minecraft:bat"}

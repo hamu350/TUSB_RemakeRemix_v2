@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:barrier",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§7...よく最後までスクロールしてくれたな？\"}','{\"text\":\"§7ちゃんと読んでるかの？\"}'],Name:'{\"text\":\"§3§l酒好きの村人\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

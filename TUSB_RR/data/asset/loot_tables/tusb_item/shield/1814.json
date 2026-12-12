@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:3.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.2d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:0.2d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,4]},{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,5]},{Amount:3.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,6]},{Amount:0.2d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,7]},{Amount:0.2d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,8]}],BlockEntityTag:{Base:10,Patterns:[{Color:2,Pattern:\"ss\"},{Color:2,Pattern:\"ss\"},{Color:15,Pattern:\"ms\"},{Color:15,Pattern:\"sc\"},{Color:15,Pattern:\"hhb\"},{Color:15,Pattern:\"ts\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:2s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§5§lエンダーマンの盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

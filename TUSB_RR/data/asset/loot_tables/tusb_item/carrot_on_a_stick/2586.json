@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"AttackPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"AtkSpeedPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:0,display:{Lore:['{\"text\":\"§rマナがなければ殴ればいいじゃない\"}','{\"text\":\"§rというコンセプトで作られた鈍器\"}'],Name:'{\"text\":\"§r§l黒魔導士のメイス\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

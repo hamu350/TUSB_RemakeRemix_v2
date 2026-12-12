@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:'/entitydata @e[type=Villager,r=5,c=1] {CustomName:\"§3§lトカルトの商人\"}',CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:0b,conditionMet:1b,id:\"minecraft:command_block\",powered:0b},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"村人の名前\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.5d,AttributeName:\"minecraft:generic.max_health\",Name:\"maxHPUp\",Operation:2,UUID:[I;0,725795605,0,725795605]},{Amount:0.9d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"AntiKnockback\",Operation:0,UUID:[I;0,725795605,0,725795605]},{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"NoDamage\",Operation:2,UUID:[I;0,725795605,0,725795605]}],Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:1s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§7打たれ強くなるが、\"}','{\"text\":\"§r§7攻撃力は期待できない。\"}','{\"text\":\"\"}','{\"text\":\"§r§8§l※攻撃力変動効果無効\"}'],Name:'{\"text\":\"§f§l守護の剣\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

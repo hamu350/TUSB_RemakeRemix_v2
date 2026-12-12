@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:red_mushroom",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:5.0d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:1.0d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"anmin\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]}],Enchantments:[{id:\"minecraft:sharpness\",lvl:100s},{id:\"minecraft:fortune\",lvl:5s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"§c§lｽｰﾊﾟｰｷﾉｺ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

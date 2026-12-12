@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.06d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:-0.06d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:-0.06d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:-0.06d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,4]},{Amount:-0.06d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"SPD\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,5]},{Amount:-0.06d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,6]}],BlockEntityTag:{Base:15,Patterns:[{Color:7,Pattern:\"bri\"},{Color:15,Pattern:\"cr\"},{Color:15,Pattern:\"sc\"},{Color:15,Pattern:\"cbo\"},{Color:8,Pattern:\"sku\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:thorns\",lvl:6s},{id:\"minecraft:smite\",lvl:6s},{id:\"minecraft:bane_of_arthropods\",lvl:6s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§7§lスケルトンシールド\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

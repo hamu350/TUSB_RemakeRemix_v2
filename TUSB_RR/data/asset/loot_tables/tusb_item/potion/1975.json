@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:2b,Duration:1,Id:6b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§6ｺｰﾝｽｰﾌﾟにﾊﾟﾝﾌﾟｷﾝを加え\"}','{\"text\":\"§6回復量が増加したもの。\"}'],Name:'{\"text\":\"§e§lパンプキンスープ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

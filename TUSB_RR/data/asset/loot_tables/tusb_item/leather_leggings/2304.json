@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_leggings",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:0,Slot:\"legs\",UUID:[I;0,1,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:3s}],HideFlags:63,display:{Name:'{\"text\":\"水着\"}',color:0}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

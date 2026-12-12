@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:97b,Duration:0,Id:23b,ShowParticles:1b},{Amplifier:12b,Duration:60,Id:25b,ShowParticles:0b},{Amplifier:1b,Duration:360,Id:24b,ShowParticles:0b},{Amplifier:0b,Duration:1,Id:7b,ShowParticles:0b},{Amplifier:-5b,Duration:60,Id:11b,ShowParticles:0b}],Damage:0,Enchantments:[{id:\"minecraft:fire_aspect\",lvl:33s},{id:\"minecraft:knockback\",lvl:2s},{id:\"minecraft:smite\",lvl:4s},{id:\"minecraft:sharpness\",lvl:15s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§c§l火剣センサウ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

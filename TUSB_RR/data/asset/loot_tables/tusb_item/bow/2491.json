@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.02d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:3s},{id:\"minecraft:knockback\",lvl:1s},{id:\"minecraft:power\",lvl:7s},{id:\"minecraft:punch\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:3s}],RepairCost:1000000000,display:{Name:'{\"text\":\"螺旋の弓\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

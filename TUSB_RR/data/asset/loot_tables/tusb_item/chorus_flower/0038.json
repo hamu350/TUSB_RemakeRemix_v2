@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chorus_flower",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

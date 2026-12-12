@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chest",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Items:[{Count:64b,Slot:0b,id:\"minecraft:arrow\"},{Count:64b,Slot:1b,id:\"minecraft:arrow\"},{Count:64b,Slot:2b,id:\"minecraft:arrow\"},{Count:64b,Slot:3b,id:\"minecraft:arrow\"},{Count:64b,Slot:4b,id:\"minecraft:arrow\"},{Count:64b,Slot:5b,id:\"minecraft:arrow\"},{Count:64b,Slot:6b,id:\"minecraft:arrow\"},{Count:64b,Slot:7b,id:\"minecraft:arrow\"},{Count:64b,Slot:8b,id:\"minecraft:arrow\"},{Count:64b,Slot:9b,id:\"minecraft:arrow\"},{Count:64b,Slot:10b,id:\"minecraft:arrow\"},{Count:64b,Slot:11b,id:\"minecraft:arrow\"},{Count:64b,Slot:12b,id:\"minecraft:arrow\"},{Count:64b,Slot:13b,id:\"minecraft:arrow\"},{Count:64b,Slot:14b,id:\"minecraft:arrow\"},{Count:64b,Slot:15b,id:\"minecraft:arrow\"},{Count:64b,Slot:16b,id:\"minecraft:arrow\"},{Count:64b,Slot:17b,id:\"minecraft:arrow\"},{Count:64b,Slot:18b,id:\"minecraft:arrow\"},{Count:64b,Slot:19b,id:\"minecraft:arrow\"},{Count:64b,Slot:20b,id:\"minecraft:arrow\"},{Count:64b,Slot:21b,id:\"minecraft:arrow\"},{Count:64b,Slot:22b,id:\"minecraft:arrow\"},{Count:64b,Slot:23b,id:\"minecraft:arrow\"},{Count:64b,Slot:24b,id:\"minecraft:arrow\"},{Count:64b,Slot:25b,id:\"minecraft:arrow\"},{Count:64b,Slot:26b,id:\"minecraft:arrow\"}],id:\"minecraft:chest\"},display:{Name:'{\"text\":\"§r矢筒\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

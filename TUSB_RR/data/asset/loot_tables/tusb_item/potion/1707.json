@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:127b,Duration:0,Id:16b,ShowParticles:1b},{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:10b,Duration:10,Id:25b,ShowParticles:0b},{Amplifier:0b,Duration:1,Id:7b,ShowParticles:0b},{Amplifier:3b,Duration:120,Id:1b,ShowParticles:0b},{Amplifier:6b,Duration:100,Id:8b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7短時間の間、敵から逃げるのに\"}','{\"text\":\"§7特化された体を手に入れる。\"}','{\"text\":\"§7忍者のように身軽に動く事ができる。\"}'],Name:'{\"text\":\"§e§lΣジャンパー\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

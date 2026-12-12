@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:feather",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.4d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.4d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"anmin\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.15d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:0.15d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"anmin\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,4]},{Amount:0.15d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,5]},{Amount:0.15d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"anmin\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,6]}],Enchantments:[{id:\"minecraft:thorns\",lvl:20s}],Legacy:1b,RepairCost:1000000000,display:{Lore:['{\"text\":\"§f§lあなたは§c§l決意§f§lを抱いた。\"}'],Name:'{\"text\":\"§f§khope§c§lホ§6§lー§e§lプ§a§lオ§3§lブ§9§lド§5§lリ§d§lー§c§lム§f§khope\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

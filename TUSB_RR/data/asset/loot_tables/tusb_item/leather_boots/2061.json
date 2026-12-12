@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_boots",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:2,Slot:\"feet\",UUID:[I;0,6,0,1]},{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:2,Slot:\"feet\",UUID:[I;0,6,0,2]}],Damage:0,Enchantments:[{id:\"minecraft:feather_falling\",lvl:9s},{id:\"minecraft:blast_protection\",lvl:9s},{id:\"minecraft:projectile_protection\",lvl:9s},{id:\"minecraft:respiration\",lvl:3s},{id:\"minecraft:aqua_affinity\",lvl:3s},{id:\"minecraft:depth_strider\",lvl:1s},{id:\"minecraft:mending\",lvl:1s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§a§lユグドラシル\"}',color:65280}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

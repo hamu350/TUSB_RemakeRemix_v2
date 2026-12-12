@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_horse_armor",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:3000.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:0,Slot:\"chest\",UUID:[I;0,815420532,0,815420532]},{Amount:2500.0d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:0,Slot:\"chest\",UUID:[I;0,815420532,0,815420532]},{Amount:3.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,815420532,0,815420532]},{Amount:2.5d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,815420532,0,815420532]}],Enchantments:[{id:\"minecraft:sharpness\",lvl:3s},{id:\"minecraft:knockback\",lvl:5s}],RepairCost:1000000000,display:{Lore:['{\"text\":\"§b§l高い攻撃力を誇る伝説のドラゴン\"}','{\"text\":\"§8§lのウロコ\"}','{\"text\":\"§b§lどんな相手でも粉砕する、\"}','{\"text\":\"§b§lその破壊力は計り知れない。\"}','{\"text\":\"§b§lなお胸に着ければ威力が発揮できるが\"}','{\"text\":\"§b§l持つだけでは\"}','{\"text\":\"§b§l1000分の1程度しか発揮されない。\"}'],Name:'{\"text\":\"§b§l青 眼 の 白 龍 の 鱗\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

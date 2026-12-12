@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:14b,Duration:500,Id:3b},{Amplifier:3b,Duration:10,Id:7b},{Amplifier:15b,Duration:100,Id:17b},{Amplifier:1b,Duration:100,Id:9b},{Amplifier:1b,Duration:100,Id:15b},{Amplifier:1b,Duration:100,Id:16b}],HideFlags:32,Potion:\"minecraft:fire_resistance\",display:{Lore:['{\"text\":\"§e曰くつきの黄色い増強剤。\"}','{\"text\":\"§e服用すると、常人の体力では即倒してしまう程の\"}','{\"text\":\"§e痛みと渇きが襲い、死に至るとされている。\"}','{\"text\":\"§eもしこの名状しがたい薬に飲み込まれなければ\"}','{\"text\":\"§e数秒ではあるが§4§l壊力§eを得るだろうと推測されている。\"}'],Name:'{\"text\":\"§e§l- ｲｴﾛｰﾃﾞﾋﾞﾙ -\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:6.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1629355762,0,1629355762]}],CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:97b,Duration:0,Id:23b,ShowParticles:1b},{Amplifier:6b,Duration:60,Id:10b,ShowParticles:0b},{Amplifier:1b,Duration:320,Id:9b,ShowParticles:0b}],HideFlags:63,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§a回復効果がある薬草を凝縮し煮詰めたもの\"}','{\"text\":\"§aその効果は絶大であり、\"}','{\"text\":\"§a触れただけで体力が湧き溢れてくる。\"}'],Name:'{\"text\":\"§aグリーンハーブ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

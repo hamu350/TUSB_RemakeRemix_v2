@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_chestplate",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.05d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,1]},{Amount:-0.01d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,2]},{Amount:2.0d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:2s},{id:\"minecraft:blast_protection\",lvl:5s},{id:\"minecraft:unbreaking\",lvl:3s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§5怨霊の服\"}',color:14135}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

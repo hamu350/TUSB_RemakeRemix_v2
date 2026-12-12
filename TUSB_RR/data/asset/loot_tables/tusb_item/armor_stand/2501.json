@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:armor_stand",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CanPlaceOn:[\"minecraft:redstone_block\"],Enchantments:[],EntityTag:{Tags:[\"SignStand\",\"RedSealBreaker\",\"TypeChecked\"],id:\"minecraft:armor_stand\"},Invisible:1b,Invulnerable:1b,NoGravity:1b,RepairCost:1000000000,display:{Lore:['{\"text\":\"§4ﾚｯﾄﾞｽﾄｰﾝﾌﾞﾛｯｸ§eに貼り付けて起動すると\"}','{\"text\":\"§6§lAdv.ｴﾘｱ§eの§c§l色ガラス§eで覆われている\"}','{\"text\":\"§e封印を解除する事ができる。\"}'],Name:'{\"text\":\"§c§l解結晶の印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

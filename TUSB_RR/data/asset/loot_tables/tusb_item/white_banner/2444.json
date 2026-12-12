@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:white_banner",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Patterns:[{Color:3,Pattern:\"gru\"},{Color:3,Pattern:\"gru\"},{Color:0,Pattern:\"gra\"},{Color:15,Pattern:\"bo\"},{Color:15,Pattern:\"ms\"},{Color:12,Pattern:\"bo\"},{Color:12,Pattern:\"ms\"}],id:\"minecraft:banner\"},Enchantments:[],HideFlags:63,RepairCost:-2147483648,display:{Name:'{\"text\":\"§r§r§r§r§r窓枠\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

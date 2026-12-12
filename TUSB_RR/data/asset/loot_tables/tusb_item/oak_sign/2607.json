@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/particle fireworksSpark ~ ~ ~ 7 7 7 0.5 3000 normal\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/summon FireworksRocketEntity ~ ~ ~ {Life:2,LifeTime:3,FireworksItem:{id:minecraft:fireworks,Damage:0,tag:{Fireworks:{Flight:0,Explosions:[{Flicker:1,Trail:1,Type:2,Colors:[16777215],FadeColors:[65280]},{Flicker:1,Type:4,Colors:[16384],FadeColors:[32768]}]}}},Riding:{id:MinecartSpawner,CustomName:\\\\\"Garbage\\\\\",CustomDisplayTile:1,DisplayTile:minecraft:double_plant,DisplayData:5,DisplayOffset:12,SpawnCount:1,SpawnRange:0,MaxNearbyEntities:2,Delay:-1,MaxSpawnDelay:30,MinSpawnDelay:1,RequiredPlayerRange:16,SpawnPotentials:[{Type:ThrownPotion,Weight:35,Properties:{id:ThrownPotion,Potion:{id:minecraft:potion,Damage:16388,tag:{CustomPotionEffects:[{Id:6b,Amplifier:1b,Duration:60}]}}}},{Type:ThrownPotion,Weight:1,Properties:{id:ThrownPotion,Potion:{id:minecraft:potion,Damage:16388s,Count:1b,tag:{CustomPotionEffects:[{Id:11b,Amplifier:10b,Duration:80},{Id:20b,Amplifier:5b,Duration:100},{Id:11b,Amplifier:6b,Duration:10}]}},Riding:{id:FireworksRocketEntity,CustomName:\\\\\"Collector\\\\\",Life:2,LifeTime:8,FireworksItem:{id:minecraft:fireworks,Damage:0,tag:{Fireworks:{Flight:0,Explosions:[{Flicker:1,Type:0,Colors:[65280],FadeColors:[32768]},{Flicker:1,Trail:1,Type:2,Colors:[13303754],FadeColors:[32768]}]}}}}}}],Riding:{id:Slime,CustomName:\\\\\"Friendly\\\\\",Size:0,HealF:1.0f,Attributes:[{Name:generic.maxHealth,Base:1.0},{Name:generic.followRange,Base:32}],ActiveEffects:[{Id:11b,Amplifier:5b,Duration:9999,Ambient:false,ShowParticles:false}]}}}\"},\"translate\":\"\\\\u003d--%1$s--\\\\u003d\",\"with\":[{\"strikethrough\":true,\"color\":\"black\",\"text\":\"医療用\"}]}',Text3:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/playsound entity.endermen.stare master @p ~ ~ ~ 1 2 0\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ minecraft:air\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§e使用すると、§c回復ﾎﾟｰｼｮﾝ§eを\"}','{\"text\":\"§e周囲にばらまきながら追尾する\"}','{\"text\":\"§2無害なｽﾗｲﾑを召喚する。\"}','{\"text\":\"§d気まぐれな性格§eで§c回復ﾎﾟｰｼｮﾝ§eを\"}','{\"text\":\"§e落とす時間にはばらつきがある。\"}','{\"text\":\"§eレアリティ：§d★★★\"}'],Name:'{\"text\":\"§cﾋｰﾙ§aｽﾗｲﾑの印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

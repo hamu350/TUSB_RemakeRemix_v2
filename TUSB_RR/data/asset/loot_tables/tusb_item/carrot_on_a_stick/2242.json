@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:40.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:0.4d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"wax\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Damage:0,Enchantments:[],RepairCost:1000000000,display:{Lore:['{\"text\":\"§fかつての聖人が使ったとされる杖。\"}','{\"text\":\"§f攻撃力はないが、コレを持つことで\"}','{\"text\":\"§f忍耐力が上がる。\"}'],Name:'{\"text\":\"§7§l悟りの杖\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

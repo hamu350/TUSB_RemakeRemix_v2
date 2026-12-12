@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{SkullOwner:{Id:[I;1880420829,1558201049,-1197331067,1033441028],Properties:{textures:[{Value:\"eyJ0aW1lc3RhbXAiOjE0NjU3Mzk3Mzc2ODMsInByb2ZpbGVJZCI6IjRiMjJmMDliNTM4ZjQ3ZDdiN2VhYzc5YWIyMjI3NmZkIiwicHJvZmlsZU5hbWUiOiJhbm1pbm1ha3VyYSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jNWNkYWY4ZWE4NjJiNDZhYTBjOGY0ZGY5ZGM2ZjY1M2ViNTRiNDUwODZkNzkzMTM3YjkwYWY5YzgwNWUifX19\"}]}}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

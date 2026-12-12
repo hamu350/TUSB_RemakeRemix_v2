@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:5s},{id:\"minecraft:unbreaking\",lvl:2s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§2§lモノホシザオ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

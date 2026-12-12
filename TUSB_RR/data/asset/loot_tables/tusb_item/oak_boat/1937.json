@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_boat",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Enchantments:[{id:\"minecraft:sharpness\",lvl:2s},{id:\"minecraft:knockback\",lvl:1s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§c§lドニ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

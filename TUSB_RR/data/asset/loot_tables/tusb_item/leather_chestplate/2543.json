@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_chestplate",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,HideFlags:1,display:{Lore:['{\"text\":\"極寒の地方を生き抜くために必要な防寒具\"}','{\"text\":\"他には大して意味はない\"}'],Name:'{\"text\":\"防寒具\"}',color:11053224}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

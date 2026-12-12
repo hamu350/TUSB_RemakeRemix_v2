@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wooden_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.3d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:2s},{id:\"minecraft:unbreaking\",lvl:5s},{id:\"minecraft:sharpness\",lvl:8s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§6太古の剣\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

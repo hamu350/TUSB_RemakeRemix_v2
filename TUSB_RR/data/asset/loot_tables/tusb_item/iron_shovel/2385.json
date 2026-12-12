@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_shovel",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:efficiency\",lvl:6s},{id:\"minecraft:mending\",lvl:1s}],RepairCost:1000000000,display:{Lore:['{\"text\":\"§3修繕機能を持ったスコップ！\"}'],Name:'{\"text\":\"§d§l生きてるスコップ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

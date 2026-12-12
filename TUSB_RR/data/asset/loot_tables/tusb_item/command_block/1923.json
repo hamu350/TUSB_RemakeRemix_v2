@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:'/summon EntityHorse ~ ~1 ~ {Type:4b,Tame:1b,Saddle:1b,ArmorItem:{id:iron_horse_armor},Passengers:[{id:Zombie,ArmorItems:[{id:leather_boots},{id:leather_leggings},{id:leather_chestplate},{id:pumpkin}],HandItems:[{id:\"minecraft:shield\",Count:1b,tag:{BlockEntityTag:{Patterns:[0:{Pattern:\"mr\",Color:0},1:{Pattern:\"mc\",Color:14},2:{Pattern:\"sc\",Color:0},3:{Pattern:\"tts\",Color:0},4:{Pattern:\"bts\",Color:0},5:{Pattern:\"bo\",Color:0}],Base:14}},Damage:0s},{id:iron_sword}],ActiveEffects:[{Id:14b,Amplifier:0b,Duration:100000000,ShowParticles:0b}]}]}',CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:0b,conditionMet:1b,id:\"minecraft:command_block\",powered:0b},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"デュラハンコマンドブロック\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

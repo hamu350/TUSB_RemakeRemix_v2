@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:0b,Duration:1200,Id:10b,ShowParticles:1b},{Amplifier:1b,Duration:1200,Id:22b,ShowParticles:1b},{Amplifier:0b,Duration:200,Id:9b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b},{Amplifier:0b,Duration:0,Id:12b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§e§o黄金に輝く果実を、若葉から滴る\"}','{\"text\":\"§e§oエキスとブレンドしたポーション\"}','{\"text\":\"§e§o中毒性が強いとの報告があるので注意\"}'],Name:'{\"text\":\"§b黄金水\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

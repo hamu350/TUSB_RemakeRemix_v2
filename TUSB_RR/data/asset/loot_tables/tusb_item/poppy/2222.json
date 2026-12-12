@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poppy",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Enchantments:[{id:\"minecraft:fire_aspect\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§4§l彼岸花\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

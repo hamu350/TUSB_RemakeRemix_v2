@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_horse_armor",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.5d,AttributeName:\"minecraft:generic.armor\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:4.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:0.02d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:-0.01d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,4]},{Amount:-0.03d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,5]}],Enchantments:[{id:\"minecraft:sharpness\",lvl:1s},{id:\"minecraft:smite\",lvl:1s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§6§lポータルガン (黄)\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

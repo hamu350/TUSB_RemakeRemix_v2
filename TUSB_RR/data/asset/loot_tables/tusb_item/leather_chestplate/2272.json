@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_chestplate",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,1]},{Amount:0.08d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,2]},{Amount:0.01d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:2},{id:\"minecraft:aqua_affinity\",lvl:10}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§6§l救命胴衣\"}',color:16751360}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

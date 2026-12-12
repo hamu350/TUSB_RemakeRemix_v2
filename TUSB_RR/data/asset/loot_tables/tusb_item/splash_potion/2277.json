@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:10b,Duration:300,Id:18b,ShowParticles:1b},{Amplifier:-10b,Duration:300,Id:18b,ShowParticles:1b},{Amplifier:10b,Duration:300,Id:17b,ShowParticles:1b},{Amplifier:-10b,Duration:300,Id:17b,ShowParticles:1b},{Amplifier:10b,Duration:300,Id:2b,ShowParticles:1b},{Amplifier:-10b,Duration:300,Id:2b,ShowParticles:1b},{Amplifier:-100b,Duration:0,Id:16b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§4§o投げつける薬。これを浴びた者は、\"}','{\"text\":\"§4§oあらゆる能力が低下する。\"}'],Name:'{\"text\":\"§5暗黒水\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

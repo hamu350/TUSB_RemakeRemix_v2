@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:writable_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{pages:[\"こんなに高い歯車登って\n\nこんなに強い敵倒して\n\n期待したチェストの中身が\n\nこれなんだぜ\n\nったく笑っちまうぜ...\"]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

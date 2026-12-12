@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Command:'/blockdata ~ ~-1 ~ {Lock:\"§l封印\"}',CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:1b,conditionMet:1b,id:\"minecraft:command_block\",powered:0b},display:{Lore:['{\"text\":\"§7§lディスペンサーまたはチェストに使用\"}'],Name:'{\"text\":\"§f§l封印コマブロ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

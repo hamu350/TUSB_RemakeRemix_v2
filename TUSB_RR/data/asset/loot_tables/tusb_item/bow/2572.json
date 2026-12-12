@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.06d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.4d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:0.07d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:-0.04d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,2]}],Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:-1s},{id:\"minecraft:power\",lvl:8s},{id:\"minecraft:punch\",lvl:2s}],RepairCost:1000000000,display:{Lore:['{\"text\":\"§5§l巨人を滅ぼす事を目的として作られた弓\"}'],Name:'{\"text\":\"§5§l鬼弓ゲボルングン\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

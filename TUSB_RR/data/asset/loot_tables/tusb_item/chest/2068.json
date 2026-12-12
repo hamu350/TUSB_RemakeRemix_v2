@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chest",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Items:[{Count:1b,Slot:0b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank1\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank1\"}'}}},{Count:1b,Slot:1b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank2\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank2\"}'}}},{Count:1b,Slot:2b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank3\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank3\"}'}}},{Count:1b,Slot:3b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank4\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank4\"}'}}},{Count:1b,Slot:4b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank5\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank5\"}'}}},{Count:1b,Slot:5b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank6\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank6\"}'}}},{Count:1b,Slot:6b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank7\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank7\"}'}}},{Count:1b,Slot:7b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank8\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank8\"}'}}},{Count:1b,Slot:8b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank9\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank9\"}'}}},{Count:1b,Slot:9b,id:\"minecraft:trapped_chest\",tag:{BlockEntityTag:{LootTable:\"usb:chests/rank10\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank10\"}'}}}],Lock:\"\",id:\"minecraft:chest\"},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"ランクチェスト総合1~10Rank\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

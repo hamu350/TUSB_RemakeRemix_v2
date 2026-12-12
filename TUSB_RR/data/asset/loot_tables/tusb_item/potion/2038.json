@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:93b,Duration:0,Id:16b,ShowParticles:1b},{Amplifier:20b,Duration:1200,Id:18b,ShowParticles:0b},{Amplifier:4b,Duration:1200,Id:3b,ShowParticles:0b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§6鉱夫が§9§l精魂§6を込めて作ったドリンク。\"}','{\"text\":\"§e§n早い採掘§6が可能になるが、\"}','{\"text\":\"§d力が入らなく§6なってしまう。\"}'],Name:'{\"text\":\"§6§lマインソウル\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

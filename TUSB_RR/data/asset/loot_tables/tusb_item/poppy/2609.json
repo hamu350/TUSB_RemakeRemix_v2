@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poppy",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:20.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Enchantments:[{id:\"minecraft:knockback\",lvl:20s},{id:\"minecraft:fire_aspect\",lvl:100s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"§c§lﾌｧｲｱｰﾌﾗﾜｰ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

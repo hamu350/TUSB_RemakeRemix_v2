@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cod",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:4.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Enchantments:[{id:\"minecraft:fire_protection\",lvl:10s},{id:\"minecraft:respiration\",lvl:4s},{id:\"minecraft:fortune\",lvl:3s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§6§l焼かれる前に逃げた力強き魚\"}',color:16711808}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:3b,Duration:20,Id:7b,ShowParticles:0b},{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:101b,Duration:0,Id:23b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7生物に対し大ﾀﾞﾒｰｼﾞを与え、\"}','{\"text\":\"§7それ以外のものを癒す\"}'],Name:'{\"text\":\"§8§l冥界の矢\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

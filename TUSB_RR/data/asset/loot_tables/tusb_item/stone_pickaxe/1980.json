@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone_pickaxe",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,display:{Lore:['{\"text\":\"雪山などで使われる足がかり用のピッケル\"}'],Name:'{\"text\":\"ピッケル\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

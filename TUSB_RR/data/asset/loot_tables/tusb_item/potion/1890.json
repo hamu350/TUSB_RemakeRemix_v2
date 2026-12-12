@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:0b,Duration:800,Id:9b,ShowParticles:1b},{Amplifier:0b,Duration:800,Id:15b,ShowParticles:1b},{Amplifier:0b,Duration:800,Id:10b,ShowParticles:1b},{Amplifier:3b,Duration:800,Id:5b,ShowParticles:1b},{Amplifier:1b,Duration:800,Id:3b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§d§o酷い吐き気に襲われるお酒。\"}','{\"text\":\"§e§o酔拳をマスターしたい人用。\"}'],Name:'{\"text\":\"§bスピリタス\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

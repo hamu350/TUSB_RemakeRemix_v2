@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:1b,Duration:1200,Id:13b,ShowParticles:1b},{Amplifier:1b,Duration:1200,Id:1b,ShowParticles:1b},{Amplifier:1b,Duration:1200,Id:8b,ShowParticles:1b},{Amplifier:0b,Duration:1200,Id:17b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§3§o飲むと水中で呼吸する事が出来、\"}','{\"text\":\"§3§o速度及びジャンプ力が上昇するが、\"}','{\"text\":\"§3§o欠点として空腹になる。\"}'],Name:'{\"text\":\"§b魚のキモチ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

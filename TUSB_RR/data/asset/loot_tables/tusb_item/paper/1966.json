@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:paper",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:4s},{id:\"minecraft:knockback\",lvl:4s},{id:\"minecraft:bane_of_arthropods\",lvl:2s},{id:\"minecraft:smite\",lvl:1s}],HideFlags:63,display:{Lore:['{\"text\":\"§f濡れている為叩かれると痛い\"}'],Name:'{\"text\":\"§f§lバスタオル\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

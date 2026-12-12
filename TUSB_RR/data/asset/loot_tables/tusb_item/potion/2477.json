@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:1b,Duration:600,Id:24b,ShowParticles:0b},{Amplifier:10b,Duration:600,Id:3b,ShowParticles:0b},{Amplifier:-128b,Duration:0,Id:8b,ShowParticles:1b},{Amplifier:-128b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§b飲むと30秒の間、\"}','{\"text\":\"§b人智を超えた効率で\"}','{\"text\":\"§bブロックを破壊することが出来る。\"}'],Name:'{\"text\":\"§d§l聖地人の妙薬\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

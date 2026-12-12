@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chest",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Items:[{Count:1b,Slot:0b,id:\"minecraft:diamond_sword\",tag:{Damage:1530,Enchantments:[{id:\"minecraft:sharpness\",lvl:127s},{id:\"minecraft:knockback\",lvl:127s},{id:\"minecraft:fire_aspect\",lvl:127s}],RepairCost:1000000000,display:{Name:'{\"text\":\"エンド・オブ・エンド\"}'}}},{Count:1b,Slot:1b,id:\"minecraft:diamond\",tag:{Enchantments:[{id:\"minecraft:sharpness\",lvl:100s},{id:\"minecraft:knockback\",lvl:100s},{id:\"minecraft:fire_aspect\",lvl:100s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"メリケンサック\"}'}}},{Count:1b,Slot:2b,id:\"minecraft:gold_ingot\",tag:{Enchantments:[{id:\"minecraft:sharpness\",lvl:100s},{id:\"minecraft:knockback\",lvl:100s},{id:\"minecraft:fire_aspect\",lvl:100s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"黄金の夢\"}'}}},{Count:1b,Slot:3b,id:\"minecraft:sugar_cane\",tag:{Enchantments:[{id:\"minecraft:sharpness\",lvl:80s},{id:\"minecraft:smite\",lvl:10s},{id:\"minecraft:bane_of_arthropods\",lvl:10s},{id:\"minecraft:knockback\",lvl:20s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"かつての脅威\"}'}}},{Count:64b,Slot:4b,id:\"minecraft:lapis_lazuli\",tag:{Enchantments:[{id:\"minecraft:knockback\",lvl:200s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"伝説のラピスラズリ\"}'}}},{Count:1b,Slot:5b,id:\"minecraft:bone\",tag:{Enchantments:[{id:\"minecraft:sharpness\",lvl:20s},{id:\"minecraft:knockback\",lvl:20s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"リン酸カルシウム\"}'}}},{Count:1b,Slot:6b,id:\"minecraft:red_bed\",tag:{Enchantments:[{id:\"minecraft:knockback\",lvl:9s},{id:\"minecraft:sharpness\",lvl:9s},{id:\"minecraft:efficiency\",lvl:9s},{id:\"minecraft:fire_aspect\",lvl:9s},{id:\"minecraft:smite\",lvl:9s},{id:\"minecraft:bane_of_arthropods\",lvl:9s}],RepairCost:1000000000,display:{Name:'{\"text\":\"ファイナル弁当\"}'}}},{Count:1b,Slot:7b,id:\"minecraft:red_bed\",tag:{Enchantments:[{id:\"minecraft:knockback\",lvl:9999s},{id:\"minecraft:efficiency\",lvl:9999s},{id:\"minecraft:fire_aspect\",lvl:9999s},{id:\"minecraft:smite\",lvl:9999s},{id:\"minecraft:bane_of_arthropods\",lvl:9999s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"ファイナルベント\"}'}}}],Lock:\"\",id:\"minecraft:chest\"},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"レガシー\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

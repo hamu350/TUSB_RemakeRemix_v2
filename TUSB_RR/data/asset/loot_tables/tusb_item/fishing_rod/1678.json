@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:fishing_rod",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.95d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.3d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:0.3d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"anmin\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:-0.95d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,4]},{Amount:0.3d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"anmin\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,5]}],Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:10s},{id:\"minecraft:lure\",lvl:8s},{id:\"minecraft:luck_of_the_sea\",lvl:4s}],HideFlags:39,RepairCost:1000000000,Unbreakable:1b,display:{Lore:['{\"text\":\"§8とある邪神の彫刻が,§8刻み込まれた釣り竿。\"}'],Name:'{\"text\":\"§r§3§kcthulhu§2§lくとぅるあー§3§kcthulhu§r\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

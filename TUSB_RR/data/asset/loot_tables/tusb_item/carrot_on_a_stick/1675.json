@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.9d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"HaruEditor\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:15.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,3]},{Amount:0.1d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,4]}],Damage:0,Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§9§l古の杖§6の真の姿。\"}','{\"text\":\"§9古代の魔導士達§6の知識を結集して作られた\"}','{\"text\":\"§d§l左手用§6の杖。\"}'],Name:'{\"text\":\"§e§ka§6§l賢者の杖§e§ka\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

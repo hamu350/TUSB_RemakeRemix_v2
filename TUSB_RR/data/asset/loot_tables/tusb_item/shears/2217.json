@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shears",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"NoDamage\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:efficiency\",lvl:20s},{id:\"minecraft:unbreaking\",lvl:9s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§6繊維質に対しては抜群の切れ味を誇るが\"}','{\"text\":\"§6誤って肌を傷つけることは決してない\"}','{\"text\":\"§6特殊形状の刃を用いたハサミ。\"}'],Name:'{\"text\":\"§a庭師のハサミ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

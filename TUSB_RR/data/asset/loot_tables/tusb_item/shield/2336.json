@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:1.0d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:5.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]},{Amount:1.0d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"KB\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]},{Amount:5.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,4]}],BlockEntityTag:{Base:10,Patterns:[{Color:15,Pattern:\"ss\"},{Color:2,Pattern:\"cbo\"},{Color:15,Pattern:\"tts\"},{Color:15,Pattern:\"bts\"},{Color:15,Pattern:\"flo\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:5s}],HideFlags:32,RepairCost:-2147483648,display:{Lore:['{\"text\":\"§5§l深淵なる者を倒した証。\"}'],Name:'{\"text\":\"§5§l深淵の盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

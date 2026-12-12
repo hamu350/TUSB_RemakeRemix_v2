@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:0b,Duration:17760,Id:16b}],HideFlags:40,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"この世界でしか手に入らない特殊な暗視薬\"}','{\"text\":\"製法もとうの昔に忘れ去られてしまったもの\"}'],Name:'{\"text\":\"旧文明の遠目薬\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

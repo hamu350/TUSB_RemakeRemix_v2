@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_leggings",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.06d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:2,Slot:\"legs\",UUID:[I;0,5,0,1]},{Amount:0.06d,AttributeName:\"minecraft:generic.armor\",Name:\"anmin\",Operation:2,Slot:\"legs\",UUID:[I;0,5,0,2]},{Amount:0.1d,AttributeName:\"minecraft:generic.armor_toughness\",Name:\"anmin\",Operation:2,Slot:\"legs\",UUID:[I;0,5,0,3]},{Amount:0.08d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"anmin\",Operation:2,Slot:\"legs\",UUID:[I;0,5,0,4]},{Amount:0.1d,AttributeName:\"minecraft:generic.luck\",Name:\"anmin\",Operation:2,Slot:\"legs\",UUID:[I;0,5,0,5]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:2s},{id:\"minecraft:fire_protection\",lvl:4s},{id:\"minecraft:projectile_protection\",lvl:2s},{id:\"minecraft:depth_strider\",lvl:10s},{id:\"minecraft:thorns\",lvl:2s},{id:\"minecraft:unbreaking\",lvl:4s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§b§nプリズムソーサラー\"}',color:8126417}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:100b,Duration:100,Id:17b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§e§o空腹になることができる。\"}'],Name:'{\"text\":\"空腹ポーション\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

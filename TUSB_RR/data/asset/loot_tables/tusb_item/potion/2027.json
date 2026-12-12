@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:30b,Duration:3,Id:1b,ShowParticles:1b},{Amplifier:30b,Duration:1,Id:5b,ShowParticles:1b}],Enchantments:[{id:\"minecraft:sharpness\",lvl:4s},{id:\"minecraft:knockback\",lvl:4s},{id:\"minecraft:bane_of_arthropods\",lvl:2s},{id:\"minecraft:smite\",lvl:1s}],HideFlags:63,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"ボブが入っている\"}'],Name:'{\"text\":\"§fボブロマン\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

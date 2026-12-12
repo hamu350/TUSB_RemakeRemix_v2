@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/entitydata @e[type\\\\u003dItem,r\\\\u003d10,c\\\\u003d1] {Item:{Count:1b,tag:{display:{Lore:[\\\\\"§e§l富豪の魂§eが刻み込まれている\\\\\"]},ench:[{id:35s,lvl:10s},{id:21s,lvl:10s}]}}}\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/execute @e[type\\\\u003dItem,r\\\\u003d10,c\\\\u003d1] ~ ~ ~ /particle iconcrack_266_0 ~ ~0.2 ~ 0 0 0 0.2 100\"},\"translate\":\"\\\\u003d%1$s\\\\u003d\",\"with\":[{\"strikethrough\":true,\"color\":\"yellow\",\"text\":\"-富豪の魂-\"}]}',Text3:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/execute @e[type\\\\u003dItem,r\\\\u003d10,c\\\\u003d1] ~ ~ ~ /playsound entity.player.levelup master @p ~ ~ ~ 1 1.4 0\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ air\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§e自身の§6豪運のみで§e富を築き上げた\"}','{\"text\":\"§e§l富豪の魂§eが込められた印板\"}','{\"text\":\"§e落ちている一番近くの§dｱｲﾃﾑ§eに魂が刻まれるが\"}','{\"text\":\"§eその§dｱｲﾃﾑ§eの個数や§9ｴﾝﾁｬﾝﾄ§eは上書きされてしまう\"}','{\"text\":\"§eレアリティ：§d★★★\"}'],Name:'{\"text\":\"§e§l富豪の魂\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

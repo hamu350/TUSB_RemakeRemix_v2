@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/summon FallingSand ~ ~ ~ {CustomName:BarrierBreaker,Block:minecraft:piston_extension}\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/execute @e[type\\\\u003dFallingSand,name\\\\u003dBarrierBreaker,x\\\\u003d-106,y\\\\u003d1,z\\\\u003d41,dx\\\\u003d23,dy\\\\u003d21,dz\\\\u003d28] ~ ~ ~ /fill ~-1 ~-1 ~-1 ~1 ~1 ~1 minecraft:air 0 replace minecraft:barrier\"},\"translate\":\"\\\\u003d----%1$s----\\\\u003d\",\"with\":[{\"bold\":true,\"color\":\"dark_green\",\"text\":\"詠唱\"}]}',Text3:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/summon Creeper ~ ~ ~ {ActiveEffects:[{Id:14b,Amplifier:0b,Duration:100,ShowParticles:false}],ExplosionRadius:0b,Fuse:0s,ignited:true}\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ minecraft:air\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§9§lソテイハ キ§r§9ンドウ マーキャ。\"}','{\"text\":\"§9§lローキリ ド§r§9サント ベシテ。\"}','{\"text\":\"§9§lソブタツ ウ§r§9ニウニ ソブタツ。\"}','{\"text\":\"§9§lロルイケ§r§9 チャモロ シラナイ……。\"}','{\"text\":\"§eレアリティ：§b★★☆\"}'],Name:'{\"text\":\"§a伝承の印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

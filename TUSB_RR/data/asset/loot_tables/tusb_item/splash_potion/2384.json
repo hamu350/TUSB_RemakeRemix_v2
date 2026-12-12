@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:9b,Duration:1200,Id:15b,ShowParticles:1b},{Amplifier:-9b,Duration:1200,Id:15b,ShowParticles:1b},{Amplifier:9b,Duration:1200,Id:19b,ShowParticles:1b},{Amplifier:-9b,Duration:1200,Id:19b,ShowParticles:1b},{Amplifier:-100b,Duration:0,Id:12b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§4§o投げつける薬。\"}','{\"text\":\"§4§oこれを浴びた者は、\"}','{\"text\":\"§4§o強力な酸で視力と体力を奪われる。\"}'],Name:'{\"text\":\"§6王水\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

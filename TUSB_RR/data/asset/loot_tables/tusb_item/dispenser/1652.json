@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:dispenser",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{CustomName:'{\"text\":\"§4§lDamageTrap\"}',Items:[{Count:127b,Slot:0b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}},{Count:127b,Slot:1b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}},{Count:127b,Slot:2b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}},{Count:127b,Slot:3b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}},{Count:127b,Slot:4b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}},{Count:127b,Slot:5b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}},{Count:127b,Slot:6b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}},{Count:127b,Slot:7b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}},{Count:127b,Slot:8b,id:\"minecraft:lingering_potion\",tag:{Potion:\"minecraft:strong_harming\"}}],Lock:\"§r§4§lDamageTrap\",id:\"minecraft:dispenser\"},display:{Lore:['{\"text\":\"§7アドベンチャー用のトラップに使うもの。\"}'],Name:'{\"text\":\"§4§lDamageTrap\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

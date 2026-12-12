@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:127b,Duration:600,Id:1b,ShowParticles:0b},{Amplifier:-1b,Duration:600,Id:14b,ShowParticles:0b},{Amplifier:10b,Duration:600,Id:5b,ShowParticles:0b},{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§f服用した者は§d幸福感§fに満たされ\"}','{\"text\":\"§c力§fと§eやる気§fに満ち溢れ\"}','{\"text\":\"§f余りの速さに§b見えなくなる速度§fで駆け回る。\"}'],Name:'{\"text\":\"§d§l幸福の薬\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

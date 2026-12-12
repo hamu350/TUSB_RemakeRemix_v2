@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:0.1d,AttributeName:\"minecraft:generic.max_health\",Name:\"HP\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],BlockEntityTag:{Base:0,Patterns:[{Color:15,Pattern:\"bts\"},{Color:15,Pattern:\"tts\"},{Color:15,Pattern:\"mr\"},{Color:9,Pattern:\"mc\"},{Color:11,Pattern:\"flo\"},{Color:15,Pattern:\"flo\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:2s},{id:\"minecraft:thorns\",lvl:5s},{id:\"minecraft:knockback\",lvl:2s},{id:\"minecraft:smite\",lvl:10s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§f§l聖なる盾\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

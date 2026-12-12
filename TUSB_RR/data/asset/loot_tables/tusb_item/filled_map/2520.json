@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:filled_map",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Decorations:[{id:\"enterD1\",rot:180.0d,type:5b,x:1317.0d,z:1561.0d},{id:\"Villager01\",rot:45.0d,type:4b,x:1272.0d,z:1646.0d},{id:\"Villager02\",rot:45.0d,type:4b,x:1901.0d,z:2437.0d},{id:\"Villager03\",rot:45.0d,type:4b,x:966.0d,z:2335.0d},{id:\"Villager04\",rot:45.0d,type:4b,x:2009.0d,z:2495.0d},{id:\"Villager05\",rot:45.0d,type:4b,x:2065.0d,z:2529.0d}],display:{Lore:['{\"text\":\"§8ヒヒヒ...そういえばこんな地図があるんじゃが？\"}','{\"text\":\"§8どーしてもわからんかったら、譲ってもいいぞ？\"}'],Name:'{\"text\":\"§r§e§l§n酒売の地図\"}'},map:6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

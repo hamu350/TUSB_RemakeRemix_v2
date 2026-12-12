@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[{id:\"minecraft:fire_protection\",lvl:15s},{id:\"minecraft:feather_falling\",lvl:15s},{id:\"minecraft:blast_protection\",lvl:15s},{id:\"minecraft:projectile_protection\",lvl:10s},{id:\"minecraft:thorns\",lvl:15}],SkullOwner:{Id:[I;90071947,-1001569764,-1765078711,-1069757938],Name:\"anminmakura\",Properties:{textures:[{Value:\"eyJ0aW1lc3RhbXAiOjE0Njg5NDQzODI1NzYsInByb2ZpbGVJZCI6IjRiMjJmMDliNTM4ZjQ3ZDdiN2VhYzc5YWIyMjI3NmZkIiwicHJvZmlsZU5hbWUiOiJhbm1pbm1ha3VyYSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85MjgzNzgxZTNiYTllYTc5YjA3YWQ1Mjg2ZDFhNDg1YmYwYWVjNDYxN2MwN2FiZGRkNDBlMDJkZjhmNzI5OCJ9fX0=\"}]}}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

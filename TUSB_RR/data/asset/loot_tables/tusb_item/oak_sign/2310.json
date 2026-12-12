@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:oak_sign",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"Anmin\",Operation:0,UUID:[I;0,74755285,0,74755285]}],BlockEntityTag:{Text1:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/particle iconcrack_174_0 ~ ~ ~ 7 7 7 0.09 1200 normal\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text2:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-7 ~-7 ~-7 ~7 ~7 ~7 minecraft:air 0 replace minecraft:packed_ice 0\"},\"translate\":\"\\\\u003d----%1$s----\\\\u003d\",\"with\":[{\"strikethrough\":true,\"color\":\"black\",\"text\":\"砕\"}]}',Text3:'{\"bold\":true,\"color\":\"white\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/playsound block.glass.break master @a[r\\\\u003d7] ~ ~ ~ 0.5 0.6 0\"},\"text\":\"\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\\\\u003d\"}',Text4:'{\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/setblock ~ ~ ~ minecraft:air\"},\"text\":\"\"}',id:\"minecraft:sign\"},Enchantments:[{id:\"minecraft:fortune\",lvl:-10s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"デバック用。使用すると、\"}','{\"text\":\"「半径」7ブロック付近\"}','{\"text\":\"に設置されている\"}','{\"text\":\"氷塊ブロックを消す。\"}','{\"text\":\"氷ブロックは消えない。\"}'],Name:'{\"text\":\"氷塊砕きの印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

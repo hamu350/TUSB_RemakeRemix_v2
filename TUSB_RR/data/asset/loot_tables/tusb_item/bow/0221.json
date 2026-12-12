@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:265,Enchantments:[{id:\"minecraft:infinity\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:5s},{id:\"minecraft:power\",lvl:4s},{id:\"minecraft:flame\",lvl:2s}],RepairCost:1000000000}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

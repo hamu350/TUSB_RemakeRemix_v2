@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:0b,Duration:600,Id:19b,ShowParticles:0b},{Amplifier:5b,Duration:600,Id:17b,ShowParticles:0b},{Amplifier:-2b,Duration:600,Id:11b,ShowParticles:0b},{Amplifier:6b,Duration:600,Id:5b,ShowParticles:0b},{Amplifier:4b,Duration:1200,Id:27b,ShowParticles:0b},{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:111b,Duration:0,Id:23b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§4不運§fを呼ぶと共に、\"}','{\"text\":\"§c§n逆境に立ち向かう力§fを与える。\"}'],Name:'{\"text\":\"§4§l不運の薬\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

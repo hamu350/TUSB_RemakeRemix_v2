@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wither_spawn_egg",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],display:{Name:'{\"text\":\"§r§8§l古びた§r鍵卵\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

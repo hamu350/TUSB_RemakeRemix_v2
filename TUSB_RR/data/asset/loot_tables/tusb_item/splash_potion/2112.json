@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1000.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,2079578862,0,2079578862]},{Amount:-1000.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:0,Slot:\"offhand\",UUID:[I;0,2079578862,0,2079578862]}],CustomPotionEffects:[{Amplifier:29b,Duration:0,Id:6b,ShowParticles:1b},{Amplifier:29b,Duration:0,Id:7b,ShowParticles:1b}],Potion:\"minecraft:water\",display:{Name:'{\"text\":\"何でも殺し（デバッグ用）\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

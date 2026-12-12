@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:barrier",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§7何じゃその嫌そうな顔は！？\"}','{\"text\":\"§7嫌ならやめても良いんじゃよ？\"}','{\"text\":\"§7ちなみに...その板はまな板にする以外使い道はないぞ？\"}'],Name:'{\"text\":\"§3§l優しい？酒好きの村人\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

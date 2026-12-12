@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snowball",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:1.0E-8d,AttributeName:\"minecraft:generic.max_health\",Name:\"plus\",Operation:1,UUID:[I;0,7,0,1]}],HideFlags:2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

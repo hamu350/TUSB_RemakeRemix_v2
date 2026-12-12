@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:beetroot_soup",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.5d,AttributeName:\"minecraft:generic.armor\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Enchantments:[{id:\"minecraft:fire_aspect\",lvl:1s}],HideFlags:32,Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"§c§lビーフストロガノフ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:brewing_stand",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"NoDamage\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Enchantments:[{id:\"minecraft:knockback\",lvl:10s},{id:\"minecraft:smite\",lvl:6s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§dとある幽霊退治部隊が使用した\"}','{\"text\":\"§d対霊専用武器…のレプリカ。\"}','{\"text\":\"§dレプリカなので射程は短い。\"}'],Name:'{\"text\":\"§eポジトロン･コライダー レプリカ\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

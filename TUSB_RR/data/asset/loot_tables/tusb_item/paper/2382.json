@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:paper",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§cきゅっきゅっきゅっニャー\"}','{\"text\":\"§r§nUSB職業安定所発行\"}'],Name:'{\"text\":\"§r§l狩人変更許可証\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

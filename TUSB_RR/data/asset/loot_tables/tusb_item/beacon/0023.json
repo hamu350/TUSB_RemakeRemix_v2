@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:beacon",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1,AttributeName:\"minecraft:generic.max_health\",Name:\"minus\",Operation:0,UUID:[I;0,6,0,2]}]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

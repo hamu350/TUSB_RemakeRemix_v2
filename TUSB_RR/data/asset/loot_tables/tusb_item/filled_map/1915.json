@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:filled_map",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Decorations:[{id:\"frameT1\",rot:45.0d,type:4b,x:0.0d,z:-2220.0d},{id:\"enterT1\",rot:180.0d,type:5b,x:24.0d,z:-1829.0d},{id:\"exitT1\",rot:0.0d,type:3b,x:-10.0d,z:-2230.0d}],display:{Name:'{\"text\":\"§r§2§nテーブルマウンテン\"}'},map:4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

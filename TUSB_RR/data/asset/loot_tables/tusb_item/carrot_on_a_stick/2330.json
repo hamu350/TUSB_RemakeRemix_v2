@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"NoDamage\",Operation:2,UUID:[I;0,725795605,0,725795605]}],Damage:0,Enchantments:[{id:\"minecraft:smite\",lvl:12s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§7アンデッドに高いダメージを与える。\"}','{\"text\":\"§r§7アンデッド以外にはダメージを与えられない。\"}','{\"text\":\"\"}','{\"text\":\"§r§8§l※攻撃力変動効果無効\"}'],Name:'{\"text\":\"§f§l浄化の杖\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
