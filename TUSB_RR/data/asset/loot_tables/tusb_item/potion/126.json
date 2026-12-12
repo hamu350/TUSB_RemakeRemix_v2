@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomPotionEffects:[{Amplifier:10b,Duration:100,Id:23b,ShowParticles:1b},{Amplifier:10b,Duration:100,Id:9b,ShowParticles:1b},{Amplifier:100b,Duration:700,Id:18b,ShowParticles:1b},{Amplifier:\"-100bb\",Duration:700,Id:18b,ShowParticles:1b},{Amplifier:\"-100bb\",Duration:0,Id:12b,ShowParticles:1b}],HideFlags:32,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§e§o飲むと満腹になるが\"}','{\"text\":\"§e§oしばらくの間弱体化する\"}'],Name:'{\"text\":\"ガソリン\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

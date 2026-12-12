@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cookie",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§rクリックしても増えません\"}'],Name:'{\"text\":\"§bGrandmaの手作りクッキー\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:baked_potato",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:['{\"text\":\"§rお芋\"}'],Name:'{\"text\":\"§bおままごとセット\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

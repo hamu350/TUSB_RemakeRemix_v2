@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:mossy_stone_bricks",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

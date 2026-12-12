@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:-0.5d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:1,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:-2b,Duration:1200,Id:11b,ShowParticles:0b},{Amplifier:4b,Duration:1200,Id:1b,ShowParticles:0b},{Amplifier:4b,Duration:1200,Id:5b,ShowParticles:0b},{Amplifier:126b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:2b,Duration:600,Id:15b,ShowParticles:0b}],HideFlags:63,Potion:\"minecraft:water\",display:{Lore:['{\"text\":\"§7黒く輝くこの液体は触れるものを弱らせ\"}','{\"text\":\"\"}','{\"text\":\"力を与える。\"}'],Name:'{\"text\":\"§8§lブラック§7メタル\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

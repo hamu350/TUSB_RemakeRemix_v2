@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chainmail_helmet",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:0,Enchantments:[],RepairCost:1000000000,display:{Name:'{\"text\":\"§b解凍帽子\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gray_banner",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{Amount:0.04d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],BlockEntityTag:{Patterns:[{Color:15,Pattern:\"cbo\"},{Color:15,Pattern:\"bts\"},{Color:15,Pattern:\"tts\"},{Color:15,Pattern:\"mr\"},{Color:11,Pattern:\"mc\"},{Color:0,Pattern:\"flo\"},{Color:15,Pattern:\"mc\"}],id:\"minecraft:banner\"},Enchantments:[{id:\"minecraft:knockback\",lvl:5s},{id:\"minecraft:looting\",lvl:2s},{id:\"minecraft:sharpness\",lvl:5s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§5§l環§l\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
