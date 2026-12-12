@@ -7,7 +7,7 @@ scoreboard players reset Count MakeupTick.C
 
 # title
 title @a[distance=..64] times 10 60 20
-title @a[distance=..64] title {"text":"§0§k|||§r §4GAME MASTER §0§k|||§r"}
+title @a[distance=..64] title {"text":"§0§k|||§r §4game master §0§k|||§r"}
 title @a[distance=..64] subtitle {"text":"§4§k|||§r §o§0終わりなき遊戯§4§k|||§r §4","bold":true}
 
 # vfx

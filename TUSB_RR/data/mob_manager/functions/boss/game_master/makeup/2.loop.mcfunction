@@ -11,8 +11,6 @@ execute as @a[distance=..64] at @s if score Count MakeupTick.C matches 2 run fun
 # 82
 execute as @a[distance=..64] if score Count MakeupTick.C matches 82 run tellraw @s [{"translate":"%1$sはきたるべき戦いに備えた。","color":"#ff0000","bold":true,"obfuscated":false,"with":[{"selector":"@s"}]}]
 
-data modify storage remake_remix: boss.game_master.CountDown set value 5
-
 # 102
 execute as @a[distance=..64] at @s if score Count MakeupTick.C matches 102 run function mob_manager:boss/game_master/makeup/3.countdown
 

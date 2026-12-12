@@ -5,7 +5,7 @@
 # title
     title @s times 0 20 0
     title @s title [{"storage":"remake_remix:","nbt":"boss.game_master.CountDown","color":"#ff0000","bold":true}]
-    execute store result storage remake_remix: boss.game_master.CountDown int 0.99999 run data get storage remake_remix: boss.game_master.CountDown
+    execute store result storage remake_remix: boss.game_master.CountDown int 0.9999 run data get storage remake_remix: boss.game_master.CountDown
 
 # vfx
     playsound minecraft:block.conduit.deactivate hostile @s ~ ~ ~ 0.5 0.15

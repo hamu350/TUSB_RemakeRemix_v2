@@ -241,6 +241,8 @@
     # gamemaster
         scoreboard objectives add GM.CountDown dummy
         scoreboard objectives add GMA dummy
+        scoreboard objectives add GM.2_HP dummy
+        scoreboard objectives add GM.2_MP dummy
         scoreboard objectives add game_master.reward dummy
         scoreboard objectives add MakeupTick.C dummy
         scoreboard objectives add UNO dummy

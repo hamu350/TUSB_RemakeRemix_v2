@@ -5,7 +5,7 @@
 # @within function mob_manager:gimmic/skill/game_master/
 
 # tellraw
-    execute at @e[limit=1,tag=GM] run me 「...なんだこの引数は!?」
+    execute at @e[limit=1,tag=GM] run me ...なんだこの引数は!?
     execute at @e[limit=1,tag=GM] run tellraw @a[distance=..60,tag=GameMasterBattle] {"text": "GameMaster は混乱した！","color": "green"}
     execute at @e[limit=1,tag=GM] run tellraw @a[distance=..60,tag=GameMasterBattle] {"text":"[GM\uff1a\u30b2\u30fc\u30e0\u30e2\u30fc\u30c9\u3092\u30b5\u30d0\u30a4\u30d0\u30eb\u306b\u5909\u66f4\u3057\u307e\u3057\u305f\u3002]","italic":true,"color":"gray"}
 

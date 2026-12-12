@@ -4,31 +4,31 @@
 # reset
     function mob_manager:gimmic/skill/game_master/reset
 
-# スロット
+# スロット\
     # 表示
-        function mob_manager:gimmic/skill/game_master/slotgame
+        function mob_manager:gimmic/skill/game_master/slot_game
     # 0-8の乱数を生成し、値に応じてスキル実行
-        function api:random/update
-        scoreboard players set _ TUSB 9
-        scoreboard players operation @s Random %= _ TUSB
-    # 0:UNO
-        execute if score @s Random matches 0 run schedule function mob_manager:gimmic/skill/game_master/1/ 3s
-    # 1:CoinToss
-        execute if score @s Random matches 1 run schedule function mob_manager:gimmic/skill/game_master/2/ 3s
-    # 2:ハート＜３
-        execute if score @s Random matches 2 run schedule function mob_manager:gimmic/skill/game_master/3/ 3s
-    # 3:Four Of a Kind
-        execute if score @s Random matches 3 run schedule function mob_manager:gimmic/skill/game_master/4/ 3s
-    # 4:Five Bomber
-        execute if score @s Random matches 4 run schedule function mob_manager:gimmic/skill/game_master/5/ 3s
-    # 5:Dead or die
-        execute if score @s Random matches 5 run schedule function mob_manager:gimmic/skill/game_master/6/ 3s
-    # 6:Jackpot
-        execute if score @s Random matches 6 run schedule function mob_manager:gimmic/skill/game_master/7/ 3s
-    # 7:⑧
-        execute if score @s Random matches 7 run schedule function mob_manager:gimmic/skill/game_master/8/ 3s
-    # 8:断么九
-        execute if score @s Random matches 8 run schedule function mob_manager:gimmic/skill/game_master/9/ 3s
+        function mob_manager:gimmic/skill/game_master/roll
+    # 確定したロールを保存
+        scoreboard players operation GM.OldSlot Random = @s Random
+    # 1:UNO
+        execute if score @s Random matches 1 run schedule function mob_manager:gimmic/skill/game_master/1/ 3s
+    # 2:CoinToss
+        execute if score @s Random matches 2 run schedule function mob_manager:gimmic/skill/game_master/2/ 3s
+    # 3:ハート＜３
+        execute if score @s Random matches 3 run schedule function mob_manager:gimmic/skill/game_master/3/ 3s
+    # 4:Four Of a Kind
+        execute if score @s Random matches 4 run schedule function mob_manager:gimmic/skill/game_master/4/ 3s
+    # 5:Five Bomber
+        execute if score @s Random matches 5 run schedule function mob_manager:gimmic/skill/game_master/5/ 3s
+    # 6:邪神
+        execute if score @s Random matches 6 run schedule function mob_manager:gimmic/skill/game_master/6/ 3s
+    # 7:Jackpot
+        execute if score @s Random matches 7 run schedule function mob_manager:gimmic/skill/game_master/7/ 3s
+    # 8:⑧
+        execute if score @s Random matches 8 run schedule function mob_manager:gimmic/skill/game_master/8/ 3s
+    # 9:九 面 幻 戯
+        execute if score @s Random matches 9 run schedule function mob_manager:gimmic/skill/game_master/9/ 3s
 
 # 強化ペイルライダースキル
     # 0-1の乱数を生成

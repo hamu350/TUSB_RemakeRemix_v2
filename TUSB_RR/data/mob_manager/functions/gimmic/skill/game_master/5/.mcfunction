@@ -13,9 +13,8 @@
 # title
     execute at @e[tag=GM,limit=1] run title @a[distance=..60,tag=GameMasterBattle] times 10 30 10
     execute at @e[tag=GM,limit=1] run title @a[distance=..60,tag=GameMasterBattle] title {"translate": "§l§4５５５"}
-# 5つの爆弾を設置
-    scoreboard players set _ blast 5
+# 爆弾
     function mob_manager:gimmic/skill/game_master/5/blast
 
-# 1段目のみ敵を爆破
+# 敵を爆破
     execute at @e[tag=GM,limit=1] as @e[tag=Enemy,distance=..64,limit=5,team=!Boss,tag=!GM,sort=random] run function mob_manager:gimmic/skill/game_master/5/mob_blast
