@@ -6,7 +6,7 @@
 data modify storage tusb_remake: game_master.battle set value 1b
 
 # タグ付け
-execute as @e[type=armor_stand,tag=Boss_Marker.C] at @s run tag @a[distance=..60,gamemode=!spectator] add GameMasterBattle
+execute as @e[type=armor_stand,tag=Boss_Marker.C] at @s run tag @a[distance=..60,tag=!Spectator] add GameMasterBattle
 
 # ボスボタン除去
 setblock -2990 71 -41 air

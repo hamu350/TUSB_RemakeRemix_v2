@@ -9,13 +9,13 @@ function api:random/update
 scoreboard players set _ TUSB 4
 scoreboard players operation @s Random %= _ TUSB
 
-# 黒
+# 白
 execute if score @s Random matches 0 run function asset:mob/3001/summon/2.summon
 
-# 白
+# 赤
 execute if score @s Random matches 1 run function asset:mob/3002/summon/2.summon
 
-# 赤
+# 黒
 execute if score @s Random matches 2 run function asset:mob/3003/summon/2.summon
 
 # 青

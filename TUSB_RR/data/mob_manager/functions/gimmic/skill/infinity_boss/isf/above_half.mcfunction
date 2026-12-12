@@ -8,6 +8,6 @@
 me は§1§k?§r§1氷結世界ノ氷嵐§k?§rを唱えた！
 
 # 鈍化とウィザー
-    effect give @a[distance=..16,gamemode=!spectator] slowness 8 8
-    effect give @a[distance=..16,gamemode=!spectator] wither 8 2
-    effect give @a[distance=..16,gamemode=!spectator] darkness 4 0
+    effect give @a[distance=..16,tag=!Spectator] slowness 8 8
+    effect give @a[distance=..16,tag=!Spectator] wither 8 2
+    effect give @a[distance=..16,tag=!Spectator] darkness 4 0

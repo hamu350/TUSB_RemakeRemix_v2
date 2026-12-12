@@ -3,7 +3,7 @@
 
 
 ### アイテムは直接渡す
-loot give @p[gamemode=!spectator] kill @s
+loot give @p[tag=!Spectator] kill @s
 ### 本来のドロップはなしにして🐏バイバイ
 data modify entity @s DeathLootTable set value "minecraft:empty"
 kill @s

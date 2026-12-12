@@ -2,5 +2,5 @@
 # ワープだけのスキル
 
 
-execute at @p[gamemode=!spectator,distance=..32] run title @a[distance=..32] actionbar [{"selector":"@s"}," はワープした！"]
-execute at @p[gamemode=!spectator,distance=..32] run tp @s ~ ~1 ~
+execute at @p[tag=!Spectator,distance=..32] run title @a[distance=..32] actionbar [{"selector":"@s"}," はワープした！",{"hoverEvent": {"action": "show_text","contents": "最寄りの"}}]
+execute at @p[tag=!Spectator,distance=..32] run tp @s ~ ~1 ~

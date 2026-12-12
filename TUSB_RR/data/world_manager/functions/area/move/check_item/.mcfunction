@@ -9,11 +9,11 @@ tag @s[tag=IgnoreEnderChest] remove IgnoreEnderChest
 ### テーブルマウンテンに移動した時
 # 島攻略検知
 execute store result score _ TUSB run data get storage tusb_remake: conquer.count.total
-execute unless score _ TUSB matches 15.. run tag @s[scores={AreaChangeFlag=11},gamemode=!creative,gamemode=!spectator] add NotCaptureIsland
-execute unless score _ TUSB matches 15.. run tellraw @s[scores={AreaChangeFlag=11},tag=NotCaptureIsland,gamemode=!creative,gamemode=!spectator] {"text": "１５島の攻略が必要です！"}
+execute unless score _ TUSB matches 15.. run tag @s[scores={AreaChangeFlag=11},gamemode=!creative] add NotCaptureIsland
+execute unless score _ TUSB matches 15.. run tellraw @s[scores={AreaChangeFlag=11},tag=NotCaptureIsland] {"text": "１５島の攻略が必要です！"}
 
 # アイテム検知
-tag @s[scores={AreaChangeFlag=11},nbt={Inventory:[{}]},gamemode=!creative,gamemode=!spectator] add BringItemError
+tag @s[scores={AreaChangeFlag=11},nbt={Inventory:[{}]},gamemode=!creative] add BringItemError
 tag @s[scores={AreaChangeFlag=11,EnderChestOpened=1..},nbt={EnderItems:[{}]},gamemode=!creative] add BringItemError
 
 tellraw @s[scores={AreaChangeFlag=11},tag=BringItemError] [{"text":"エンダーチェスト内を含む","color":"red","bold":true},"\n",{"text":"アイテム持ち込み禁止エリアです！","color":"red","bold":true}]

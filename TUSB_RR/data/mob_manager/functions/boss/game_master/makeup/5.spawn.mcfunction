@@ -3,8 +3,8 @@
 # ボスデータセット
 function asset:mob/3006/data/2.data_set
 # 人数によって緩衝体力とボスバー
-execute store result storage asset: mob.AbsorptionAmount int 12000 if entity @a[tag=GameMasterBattle,gamemode=!spectator]
-execute store result score _ game_master.reward if entity @a[tag=GameMasterBattle,gamemode=!spectator]
+execute store result storage asset: mob.AbsorptionAmount int 12000 if entity @a[tag=GameMasterBattle,tag=!Spectator]
+execute store result score _ game_master.reward if entity @a[tag=GameMasterBattle,tag=!Spectator]
 execute store result bossbar minecraft:game_master max run data get storage asset: mob.AbsorptionAmount
 bossbar set minecraft:game_master visible true
 data modify storage util: in set from storage asset: mob

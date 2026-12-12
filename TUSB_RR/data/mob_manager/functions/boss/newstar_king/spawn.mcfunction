@@ -34,7 +34,7 @@ scoreboard players set $30720 Boss_x 30720
 scoreboard players set Flag FightingBoss 1
 
 # 計算部
-execute store result score People Boss_x run execute if entity @a[gamemode=!spectator]
+execute store result score People Boss_x run execute if entity @a[tag=!Spectator]
 scoreboard players remove People Boss_x 1
 scoreboard players operation People Boss_x *= $20 Boss_x
 scoreboard players add People Boss_x 100

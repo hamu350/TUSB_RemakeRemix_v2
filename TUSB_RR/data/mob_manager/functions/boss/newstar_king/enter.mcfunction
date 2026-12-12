@@ -5,7 +5,7 @@
 tp @s 500 101 500
 # tag付与
 # 観戦は対象外でいいかなーと
-tag @s[gamemode=!spectator] add Boss_Fighting
+tag @s[tag=!Spectator] add Boss_Fighting
 # ダイヤ以上の防具耐久値を無限にします
 # ダイヤhelm
 data modify storage player_item_tuner: condition.if set value {id:"minecraft:diamond_helmet"}
