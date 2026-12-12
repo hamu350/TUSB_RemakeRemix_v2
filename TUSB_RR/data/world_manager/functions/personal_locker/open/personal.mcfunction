@@ -1,6 +1,4 @@
 #> world_manager:personal_locker/open/personal
-# 
-
 
 ### 個人ストレージを呼び出し
 function #oh_my_dat:please

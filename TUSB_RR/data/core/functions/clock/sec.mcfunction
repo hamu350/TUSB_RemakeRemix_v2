@@ -1,7 +1,6 @@
 #> core:clock/sec
 # １秒毎に実行したいもの
 
-
 # マナリフレッシュ
     execute as @a[scores={ManaRefresh=0..}] run function skill:job/black_mage/mana_refresh/check
 
