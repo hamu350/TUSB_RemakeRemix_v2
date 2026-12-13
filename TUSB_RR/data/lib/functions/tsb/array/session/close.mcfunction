@@ -1,4 +1,4 @@
-#> lib:array/session/close
+#> lib:tsb/array/session/close
 #
 #
 #

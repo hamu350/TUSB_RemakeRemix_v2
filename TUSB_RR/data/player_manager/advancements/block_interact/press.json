@@ -12,9 +12,6 @@
 		"unlock_tocult": {
 			"trigger": "minecraft:impossible"
 		},
-		"hugu": {
-			"trigger": "minecraft:impossible"
-		},
 		"game_master": {
 			"trigger": "minecraft:impossible"
 		}
@@ -25,7 +22,6 @@
 			"trading_show_status",
 			"trading_show_conquer",
 			"unlock_tocult",
-			"hugu",
 			"game_master"
 		]
 	]
