@@ -10,7 +10,7 @@
     # 0-8の乱数を生成し、値に応じてスキル実行
         function mob_manager:gimmic/skill/game_master/roll
     # 確定したロールを保存
-        scoreboard players operation GM.OldSlot Random = @s Random
+        scoreboard players operation OldRoll Random = @s Random
     # 1:UNO
         execute if score @s Random matches 1 run schedule function mob_manager:gimmic/skill/game_master/1/ 3s
     # 2:CoinToss

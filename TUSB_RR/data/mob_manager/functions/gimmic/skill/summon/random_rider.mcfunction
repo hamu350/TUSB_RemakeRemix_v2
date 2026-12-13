@@ -4,7 +4,6 @@
 #
 # @within function mob_manager:gimmic/skill/infinity_boss/devil/under_half
 
-
 # 乱数を生成
 function api:random/update
 scoreboard players set _ TUSB 4

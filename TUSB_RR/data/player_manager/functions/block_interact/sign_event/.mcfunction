@@ -61,9 +61,6 @@ execute if entity @s[advancements={player_manager:block_interact/sign_event={ext
 ## ライクスネークの戻るときの回復
 execute if entity @s[advancements={player_manager:block_interact/sign_event={like_snake_return=true}}] run function player_manager:block_interact/sign_event/like_snake_return/
 
-# infinity_boss部屋へ
-execute if entity @s[advancements={player_manager:block_interact/sign_event={infinity_boss_admission=true}}] run function player_manager:block_interact/sign_event/infinity_boss/admission
-
 # EXDからinfinity_boss準備部屋へ
 execute if entity @s[advancements={player_manager:block_interact/sign_event={infinity_boss_prep_room_1=true}}] run function player_manager:block_interact/sign_event/infinity_boss/prep_room_1
 

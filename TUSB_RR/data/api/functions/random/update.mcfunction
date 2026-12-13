@@ -1,7 +1,6 @@
 #> api:random/update
 # 乱数更新
 
-
 execute unless score @s RndMWC matches -2147483648..2147483647 run function api:random/reset
 
 scoreboard players set _ RndMWC 31743

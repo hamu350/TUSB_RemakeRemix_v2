@@ -4,10 +4,7 @@
 #
 # @within function mob_manager:gimmic/skill/infinity_boss/isf/
 
+me は§1§k?§r§1銀ノ夜§k?§rを唱えた！
 
-me は§1§k?§r§1氷結世界ノ氷嵐§k?§rを唱えた！
-
-# 鈍化とウィザー
-    effect give @a[distance=..16,tag=!Spectator] slowness 8 8
-    effect give @a[distance=..16,tag=!Spectator] wither 8 2
-    effect give @a[distance=..16,tag=!Spectator] darkness 4 0
+# 凍てば。召喚
+    execute positioned ~ ~1 ~ run function asset:mob/4003/summon/2.summon
