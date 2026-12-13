@@ -54,7 +54,3 @@ execute positioned 203 147 -20 align xyz if entity @s[dx=0] run advancement gran
 ### GM
 execute positioned -3014 101 0 align xyz if entity @s[dx=0] if entity @s[advancements={player_manager:block_interact/press={game_master=false}}] run function mob_manager:boss/game_master/
 execute positioned -3014 101 0 align xyz if entity @s[dx=0] run advancement grant @s only player_manager:block_interact/press game_master
-
-### hugu
-execute positioned -1892 96 -134 align xyz if entity @s[dx=0] if entity @s[advancements={player_manager:block_interact/press={hugu=false}}] run function world_manager:area/move/hugu
-execute positioned -1892 96 -134 align xyz if entity @s[dx=0] run advancement grant @s only player_manager:block_interact/press hugu
