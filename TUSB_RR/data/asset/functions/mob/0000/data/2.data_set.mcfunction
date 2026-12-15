@@ -52,7 +52,7 @@
         data modify storage asset: mob.Attributes append value {Name:generic.attack_knockback, Base:1}
     # Attribute Modifierというものも使用可能。ただし、UUIDを指定する必要がある(めんどい)
         data modify storage asset: mob.Attributes[{Name:generic.max_health}] append value {Modifiers:[{Amount:1,Operation:0,UUID:[I;1525,58721857,885,8867183],Name:"example_modifier"}]}
-        # Operation:0はn+x+y+z、Operation:1はn×(1+x+y+z)、Operation:2はn×(1+x)×(1+y)×(1+z) Nameは必須ではなさそう
+        # Operation:0は n+x+y+z、Operation:1は n×(1+x+y+z)、Operation:2は n×(1+x)×(1+y)×(1+z) Nameは必須ではなさそう
 
 ### アイテム
     # 防具立てを召喚してアイテムを持たせ、そのデータを代入します(座標は常時読み込みチャンク)

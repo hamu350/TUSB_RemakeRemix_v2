@@ -39,4 +39,4 @@ scoreboard players reset @s ModeChangeB
 scoreboard players set @s AreaChangeFlag -999
 
 # 一部アイテム消去
-clear @s #all{NotTakeout:1b}
+clear @s #minecraft:all{NotTakeout:1b}
