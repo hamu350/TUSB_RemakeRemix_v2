@@ -37,7 +37,7 @@ data modify storage tusb_remake: _.9 set value {name:["§bツァウバークラ�
 # data modify storage tusb_remake: _.29 set value {name:["きらきらタライ"],level:[43],cost:1,description:[["てすと"]]}
 # data modify storage tusb_remake: _.30 set value {name:["サモン：ぷちブラック"],level:[50],cost:100,description:[["てすと"]]}
 
-data modify storage tusb_remake: _.20 set value {name:["フィールα","フィールβ","フィールγ"],level:[1,20,40],cost:30,description:[["自身の足元に5x5の羊毛の足場を召喚する。","アドベンチャーダンジョンでは使用できない。"],["自身の足元に7x7の羊毛の足場を召喚する。","アドベンチャーダンジョンでは使用できない。"],["自身の足元に9x9の羊毛の足場を召喚する。","アドベンチャーダンジョンでは使用できない。"]],condition:"ニンジン付きの棒を持って右クリック",sneak:{description:[["周囲のプレイヤーの足元に5x5の羊毛の足場を召喚する。"],["周囲のプレイヤーの足元に7x7の羊毛の足場を召喚する。"],["周囲のプレイヤーの足元に9x9の羊毛の足場を召喚する。"]],range:[15]}}
+data modify storage tusb_remake: _.20 set value {name:["フィールα","フィールβ","フィールγ"],level:[1,20,40],cost:30,description:[["自身の足元に5x5の羊毛の足場を召喚する。周囲に敵がいない場合、MPが返還される。","アドベンチャーダンジョンでは使用できない。"],["自身の足元に7x7の羊毛の足場を召喚する。周囲に敵がいない場合、MPが返還される。","アドベンチャーダンジョンでは使用できない。"],["自身の足元に9x9の羊毛の足場を召喚する。周囲に敵がいない場合、MPが返還される。","アドベンチャーダンジョンでは使用できない。"]],condition:"ニンジン付きの棒を持って右クリック",sneak:{description:[["周囲のプレイヤーの足元に5x5の羊毛の足場を召喚する。"],["周囲のプレイヤーの足元に7x7の羊毛の足場を召喚する。"],["周囲のプレイヤーの足元に9x9の羊毛の足場を召喚する。"]],range:[15]}}
 data modify storage tusb_remake: _.21 set value {name:["金タライ"],level:[3],cost:5,description:[["周囲の敵の頭上に金タライを召喚する。"]],condition:"ニンジン付きの棒を持って右クリック",range:[15]}
 data modify storage tusb_remake: _.22 set value {name:["ディールα","ディールβ","ディールγ"],level:[8,28,48],cost:20,description:[["羊毛に乗っている敵にダメージを与える。"]],condition:"ニンジン付きの棒を持って右クリック",range:[30]}
 data modify storage tusb_remake: _.23 set value {name:["ぽんぽんα","ぽんぽんβ"],level:[15,35],cost:10,description:[["周囲のペットを回復する。"]],condition:"ニンジン付きの棒を持って右クリック",range:[15]}
