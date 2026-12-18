@@ -1,13 +1,6 @@
 #> player_manager:custom_item/armor_stand/sign
 # 看板を設置する
 
-
-# 謎
-# tag @s[distance=0..,tag=OverOnly] remove OverOnly
-# data merge entity @s[tag=OverOnly] {Health:0f}
-
-# 変更点: bat spawnをgiveに
-
 execute if entity @s[tag=SignStand] run fill ~ ~ ~ ~ ~ ~ minecraft:white_wool replace #lib:accept_sign
 ## cond
 execute if entity @s[tag=PermanentStand] run fill ~ ~ ~ ~ ~ ~ minecraft:end_stone_bricks replace #lib:accept_sign
@@ -72,4 +65,7 @@ execute if entity @s[tag=CraftTrader] positioned ~ ~1 ~ run data merge block ~ ~
 execute if entity @s[tag=MasterSealBreaker] positioned ~ ~1 ~ run data merge block ~ ~ ~ {Text1:"{\"text\":\"✡ ✡ ✡\",\"color\":\"white\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-9 ~-2 ~-9 ~9 ~9 ~9 minecraft:air replace #lib:sealbreaker\"}}",Text2:"{\"text\":\"✡ 封 印 ✡\",\"color\":\"white\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/playsound block.glass.break master @a[distance=..20] ~ ~ ~ 2 2 1\"}}",Text3:"{\"text\":\"✡ 解 放 ✡\",\"color\":\"white\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/particle minecraft:block minecraft:white_stained_glass ~ ~ ~ 9 9 9 0.25 1000 force @a[distance=..32]\"}}",Text4:"{\"text\":\"✡ ✡ ✡\",\"color\":\"white\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/function player_manager:custom_item/armor_stand/air\"}}"}
 
 # ハリボテ
-execute if entity @s[tag=FakeFloor] positioned ~ ~1 ~ run data merge block ~ ~ ~ {Text1:"{\"text\":\"\",\"color\":\"white\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-9 ~-3 ~-9 ~9 ~-3 ~9 minecraft:string replace minecraft:air\"}}",Text2:"{\"text\":\"ハリボテ\",\"color\":\"blue\",\"strikethrough\":\"true\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-9 ~-2 ~-9 ~9 ~-2 ~9 minecraft:white_carpet replace minecraft:air\"}}",Text3:"{\"text\":\"\",\"color\":\"white\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/playsound entity.bat.takeoff master @a[distance=..32] ~ ~ ~ 2 0.6 0\"}}",Text4:"{\"text\":\"\",\"color\":\"white\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/function player_manager:custom_item/armor_stand/air\"}}"}
+execute if entity @s[tag=FakeFloor] positioned ~ ~1 ~ run data merge block ~ ~ ~ {Text1:"{\"text\":\"§8===========\",\"color\":\"gray\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-4 ~-3 ~-4 ~4 ~-3 ~4 minecraft:tripwire replace minecraft:air\"}}",Text2:"{\"text\":\"§8=----§m染§r§8----=\",\"color\":\"gray\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/fill ~-4 ~-2 ~-4 ~4 ~-2 ~4 minecraft:white_carpet replace minecraft:air\"}}",Text3:"{\"text\":\"§8===========\",\"color\":\"gray\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/playsound entity.bat.takeoff master @a[distance=..32] ~ ~ ~ 2 0.6 0\"}}",Text4:"{\"text\":\"\",\"color\":\"gray\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/function player_manager:custom_item/armor_stand/air\"}}"}
+
+# 伝承
+execute if entity @s[tag=FolkLore] positioned ~ ~1 ~ run data merge block ~ ~ ~ {Text1:"{\"text\":\"§8===========\",\"color\":\"gray\",\"bold\":true}",Text2:"{\"text\":\"§8=----§2詠唱§r§8----=\",\"color\":\"gray\"}",Text3:"{\"text\":\"§8===========\",\"color\":\"gray\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/summon\"}}",Text4:"{\"text\":\"\",\"color\":\"gray\",\"bold\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/function player_manager:custom_item/armor_stand/folklore/\"}}"}

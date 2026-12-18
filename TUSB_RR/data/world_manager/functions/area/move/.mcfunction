@@ -6,7 +6,7 @@
     scoreboard players operation @s USBDimension = @s AreaChangeFlag
 
 # エリア処理持ち込み判定 BringItemError
-    execute at @s run function world_manager:area/move/check_item/
+    execute unless data storage debug: {Debug:{Mode:-1s}} at @s run function world_manager:area/move/check_item/
 
 ### テーブルマウンテンに移動できたとき
 tag @s[scores={AreaChangeFlag=11}] add IgnoreEnderChest
