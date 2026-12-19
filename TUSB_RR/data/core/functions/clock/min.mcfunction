@@ -15,4 +15,4 @@
     scoreboard players set #SecCount Global 1
 
 # 嫌な予感のタイマー処理
-    function world_manager:event/rank/
+    function world_manager:event/

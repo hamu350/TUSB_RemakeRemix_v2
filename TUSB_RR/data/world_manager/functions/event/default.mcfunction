@@ -2,7 +2,6 @@
 #
 # イベント処理
 
-
 scoreboard players operation #EventTimer Global = @s Random
 function api:random/update
 scoreboard players set _ TUSB 30

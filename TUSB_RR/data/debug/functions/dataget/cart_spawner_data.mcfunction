@@ -1,3 +1,5 @@
 #> debug:datagetspawner
 
 execute as @s at @s run tellraw @s {"translate":"%1$s%2$s%3$s%4$s%5$s%6$s%7$s%8$s%9$s%10$s%11$s%12$s","with":[{"text":"\nDelay:"},{"nbt":"Delay","entity":"@e[type=spawner_minecart,limit=1,sort=nearest]"},{"text":"\nMin-Max:"},{"nbt":"MinSpawnDelay","entity":"@e[type=spawner_minecart,limit=1,sort=nearest]"},{"text":" - "},{"nbt":"MaxSpawnDelay","entity":"@e[type=spawner_minecart,limit=1,sort=nearest]"},{"text":"\nSpawnCount:"},{"nbt":"SpawnCount","entity":"@e[type=spawner_minecart,limit=1,sort=nearest]"},{"text":"\nSpawnRange:"},{"nbt":"SpawnRange","entity":"@e[type=spawner_minecart,limit=1,sort=nearest]"},{"text":"\nRequiredPlayerRenge:"},{"nbt":"RequiredPlayerRange","entity":"@e[type=spawner_minecart,limit=1,sort=nearest]"}]}
+execute if data entity @e[type=spawner_minecart,limit=1,sort=nearest] SpawnPotentials[{}] run tellraw @s "Once: true"
+execute unless data entity @e[type=spawner_minecart,limit=1,sort=nearest] SpawnPotentials[{}] run tellraw @s "Once: false"
