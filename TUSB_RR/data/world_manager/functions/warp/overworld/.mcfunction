@@ -32,9 +32,10 @@ execute if data storage tusb_remake: portal.cloudia.tutorial positioned -1885 11
 execute if data storage tusb_remake: portal.cloudia.castle positioned -2478 4 -128 align xyz if entity @s[dx=0,dy=1,dz=0] run tp @s -2374.5 80.5 -130.5
 
 ### ガリバーランドの印板取得
-execute positioned 24 72 803 align xyz if entity @s[dx=0] unless entity @e[dx=0,type=item,tag=SealBreakerItem] positioned ~0.5 ~ ~0.5 run function world_manager:warp/overworld/gullivers_land/yellow
-execute positioned 58 66 702 align xyz if entity @s[dx=0] unless entity @e[dx=0,type=item,tag=SealBreakerItem] positioned ~0.5 ~ ~0.5 run function world_manager:warp/overworld/gullivers_land/red
-execute positioned 131 63 774 align xyz if entity @s[dx=0] unless entity @e[dx=0,type=item,tag=SealBreakerItem] positioned ~0.5 ~ ~0.5 run function world_manager:warp/overworld/gullivers_land/blue
+# execute positioned 24 72 803 align xyz if entity @s[dx=0] unless entity @e[dx=0,type=item,tag=SealBreakerItem] positioned ~0.5 ~ ~0.5 run function world_manager:warp/overworld/gullivers_land/yellow
+# execute positioned 58 66 702 align xyz if entity @s[dx=0] unless entity @e[dx=0,type=item,tag=SealBreakerItem] positioned ~0.5 ~ ~0.5 run function world_manager:warp/overworld/gullivers_land/red
+# execute positioned 131 63 774 align xyz if entity @s[dx=0] unless entity @e[dx=0,type=item,tag=SealBreakerItem] positioned ~0.5 ~ ~0.5 run function world_manager:warp/overworld/gullivers_land/blue
+execute positioned 135 110 706 align xyz if entity @s[dx=1,dz=1] unless entity @e[dx=1,dz=1,type=item,tag=SealBreakerItem] positioned 136.0 110.0 708.0 run function world_manager:warp/overworld/gullivers_land/master
 
 ### スキル設定場の現在の設定表示
 execute positioned -2733 88 -383 align xyz if entity @s[dz=1] if entity @s[advancements={player_manager:block_interact/press={skill_settings_show_current=false}}] run function player_manager:show_text/skill
