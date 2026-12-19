@@ -10,7 +10,7 @@ scoreboard players set DeathCount Settings 0
 ### デバッグモード
 scoreboard players set Debug Settings 0
 ### 祈り有効モード
-scoreboard players set Prayable Settings 0
+# scoreboard players set Prayable Settings 0
 ### 地形破壊
 scoreboard players set MobGriefing Settings 0
 ### 難易度

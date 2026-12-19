@@ -2,7 +2,7 @@
 # お祈り(最終手段)
 
 
-tellraw @a [{"selector":"@s"},{"text":"は祈りをささげた…!?","color":"dark_red","bold":true}]
+tellraw @a [{"selector":"@s"},{"text":"は切腹した。","color":"dark_red","bold":true}]
 
 scoreboard players set @s MP 0
 execute positioned -64 15.0625 30 in minecraft:overworld run spawnpoint @s ~ ~ ~

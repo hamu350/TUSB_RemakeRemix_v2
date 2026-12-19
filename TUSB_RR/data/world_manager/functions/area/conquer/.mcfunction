@@ -37,8 +37,6 @@ scoreboard players reset @s UseEnderEye
 
 # 夜をつかさどる島だった場合、夜固定を解除
 execute in minecraft:overworld if block 3 77 87 minecraft:end_portal_frame[eye=true] run function world_manager:area/conquer/luna
-# 交易島だった場合、祈りを解禁
-execute in minecraft:overworld if block -70 15 32 minecraft:end_portal_frame[eye=true] run function world_manager:area/conquer/traders_island
 
 # ハードコアモードだった場合全員を復活
 execute if data storage tusb_remake: settings{hardcore:true} as @a[tag=death] run function core:hard_core_mode/respawn
