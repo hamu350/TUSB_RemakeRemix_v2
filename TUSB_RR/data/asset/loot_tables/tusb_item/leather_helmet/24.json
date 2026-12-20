@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:10s},{id:\"minecraft:feather_falling\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"採掘戦隊マインクラフター(桃)\"}',color:15905484}}"
+              "tag": "{Damage:0,HideFlags:1,display:{Lore:['{\"text\":\"極寒の地方を生き抜くために必要な防寒具\"}','{\"text\":\"他には大して意味はない\"}'],Name:'{\"text\":\"防寒具\"}',color:11053224}}"
             }
           ]
         }

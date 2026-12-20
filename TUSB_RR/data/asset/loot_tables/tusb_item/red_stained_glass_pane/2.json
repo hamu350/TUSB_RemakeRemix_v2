@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[{id:\"minecraft:mending\",lvl:1s}],RepairCost:1000000000}"
+              "tag": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:2b}],RepairCost:1000000000,display:{Name:'{\"text\":\"§r§4§r§4灼熱の赤板\"}'}}"
             }
           ]
         }

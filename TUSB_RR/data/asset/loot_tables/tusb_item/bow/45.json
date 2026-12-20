@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:power\",lvl:7s}],display:{Name:'{\"text\":\"2lﾗﾋﾟｯﾄﾞﾆｰﾄﾞﾙ\"}'}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s},{id:\"minecraft:punch\",lvl:2s},{id:\"minecraft:power\",lvl:4s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§b§lシェキナーの弓\"}'}}"
             }
           ]
         }

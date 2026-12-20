@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:fire_aspect\",lvl:6s}],RepairCost:1000000000}"
+              "tag": "{AttributeModifiers:[{Amount:20.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:10s}],RepairCost:1000000000}"
             }
           ]
         }

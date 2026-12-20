@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:projectile_protection\",lvl:20s}],RepairCost:1000000000}"
             }
           ]
         }

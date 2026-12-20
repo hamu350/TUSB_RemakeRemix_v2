@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:efficiency\",lvl:3s},{id:\"minecraft:unbreaking\",lvl:3s}],RepairCost:1000000000}"
+              "tag": "{CanDestroy:[\"minecraft:diamond_block\",\"minecraft:gold_block\"],Damage:0,Enchantments:[{id:\"minecraft:efficiency\",lvl:3s}],HideFlags:1,RepairCost:1000000000,display:{Name:'{\"text\":\"ジュエルマイニング\"}'}}"
             }
           ]
         }

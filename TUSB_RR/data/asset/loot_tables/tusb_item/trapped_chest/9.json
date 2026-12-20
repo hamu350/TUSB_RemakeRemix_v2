@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{BlockEntityTag:{LootTable:\"usb:chests/rank7\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank7\"}'}}"
+              "tag": "{BlockEntityTag:{LootTable:\"usb:chests/rank8\",id:\"minecraft:chest\"},display:{Name:'{\"text\":\"rank8\"}'}}"
             }
           ]
         }

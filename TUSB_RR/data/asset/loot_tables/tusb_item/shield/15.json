@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{BlockEntityTag:{Base:14,Patterns:[{Color:15,Pattern:\"ms\"},{Color:14,Pattern:\"cs\"},{Color:15,Pattern:\"bs\"},{Color:14,Pattern:\"bo\"},{Color:14,Pattern:\"cr\"}],id:\"minecraft:banner\"},Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:15s}]}"
+              "tag": "{BlockEntityTag:{Base:14,Patterns:[{Color:15,Pattern:\"bri\"},{Color:15,Pattern:\"cbo\"},{Color:15,Pattern:\"flo\"},{Color:15,Pattern:\"sc\"},{Color:14,Pattern:\"mc\"},{Color:15,Pattern:\"cs\"},{Color:9,Pattern:\"mr\"},{Color:15,Pattern:\"flo\"},{Color:14,Pattern:\"bts\"},{Color:14,Pattern:\"tts\"},{Color:7,Pattern:\"gru\"}],id:\"minecraft:banner\"},Damage:0}"
             }
           ]
         }

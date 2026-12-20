@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{BlockEntityTag:{Base:4,id:\"minecraft:banner\"},Damage:0}"
+              "tag": "{BlockEntityTag:{Base:0,Patterns:[{Color:4,Pattern:\"gru\"},{Color:4,Pattern:\"gra\"},{Color:4,Pattern:\"cbo\"},{Color:4,Pattern:\"cre\"}],id:\"minecraft:banner\"},Damage:0}"
             }
           ]
         }

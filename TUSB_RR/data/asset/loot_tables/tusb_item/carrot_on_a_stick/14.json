@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"NoDamage\",Operation:2,UUID:[I;0,725795605,0,725795605]}],Damage:0,Enchantments:[{id:\"minecraft:smite\",lvl:12s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§7アンデッドに高いダメージを与える。\"}','{\"text\":\"§r§7アンデッド以外にはダメージを与えられない。\"}','{\"text\":\"\"}','{\"text\":\"§r§8§l※攻撃力変動効果無効\"}'],Name:'{\"text\":\"§f§l浄化の杖\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"AttackPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"AtkSpeedPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:0,display:{Lore:['{\"text\":\"§rマナがなければ殴ればいいじゃない\"}','{\"text\":\"§rというコンセプトで作られた鈍器\"}'],Name:'{\"text\":\"§r§l黒魔導士のメイス\"}'}}"
             }
           ]
         }

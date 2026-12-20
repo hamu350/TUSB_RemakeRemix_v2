@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:power\",lvl:10s},{id:\"minecraft:punch\",lvl:15s}],RepairCost:1000000000,display:{Name:'{\"text\":\"チェイサーの弓\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"speedUp\",Operation:0,UUID:[I;0,725795605,0,725795605]}],Damage:0,Enchantments:[{id:\"minecraft:punch\",lvl:5s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§2近づく敵を強打することで距離を取れる。\"}'],Name:'{\"text\":\"§a§l回避の弓\"}'}}"
             }
           ]
         }

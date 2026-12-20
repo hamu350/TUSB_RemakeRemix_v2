@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:feather_falling\",lvl:10s},{id:\"minecraft:blast_protection\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"ムースのズボン\"}',color:16777215}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:fire_aspect\",lvl:10s},{id:\"minecraft:projectile_protection\",lvl:1s},{id:\"minecraft:fire_protection\",lvl:10s},{id:\"minecraft:thorns\",lvl:1s},{id:\"minecraft:blast_protection\",lvl:1s},{id:\"minecraft:protection\",lvl:1s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§c§l火鼠の皮衣\"}',color:16711808}}"
             }
           ]
         }

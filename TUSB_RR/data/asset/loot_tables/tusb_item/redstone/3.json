@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:100s},{id:\"minecraft:knockback\",lvl:100s},{id:\"minecraft:fire_aspect\",lvl:100s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"§4§lエイジャの赤石\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:0.5d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.01d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Enchantments:[{id:\"minecraft:fire_aspect\",lvl:1}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§4§l熱い赤粉\"}'}}"
             }
           ]
         }

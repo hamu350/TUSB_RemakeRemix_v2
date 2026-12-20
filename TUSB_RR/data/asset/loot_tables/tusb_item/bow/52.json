@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s},{id:\"minecraft:punch\",lvl:2s},{id:\"minecraft:power\",lvl:4s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§b§lシェキナーの弓\"}'}}"
+              "tag": "{Damage:2,Enchantments:[{id:\"minecraft:infinity\",lvl:1s}],HideFlags:63,RepairCost:1000000000,Unbreakable:1b,display:{Lore:['{\"text\":\"§r§7昔、狩人が使っていたとされる弓\"}','{\"text\":\"§r§7威力は普通だが、これを使えば\"}','{\"text\":\"§r§7矢を消費せずに弓を引くことができる\"}'],Name:'{\"text\":\"§r§2§lハンターボウ\"}'}}"
             }
           ]
         }

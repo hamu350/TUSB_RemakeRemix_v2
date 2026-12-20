@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:5s}],RepairCost:1000000000}"
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:4s},{id:\"minecraft:fire_protection\",lvl:5s},{id:\"minecraft:thorns\",lvl:8s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§7§lミラーアーマー\"}'}}"
             }
           ]
         }

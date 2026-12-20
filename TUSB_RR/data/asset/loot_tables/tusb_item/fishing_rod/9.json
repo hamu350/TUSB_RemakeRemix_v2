@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:lure\",lvl:8s}],HideFlags:31,RepairCost:1000000000,display:{Lore:['{\"text\":\"§7すぐに何かが食い付く釣り竿\"}','{\"text\":\"§7餌に特殊なハエが使われている\"}','{\"text\":\"§7これであなたも入れ食いフィーバー！\"}'],Name:'{\"text\":\"§d§lハンターの釣り竿\"}'}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:lure\",lvl:0s}],HideFlags:1,RepairCost:1000000000,display:{Lore:['{\"text\":\"§6ただの釣り竿\"}'],Name:'{\"text\":\"§f普通の釣り竿\"}'}}"
             }
           ]
         }

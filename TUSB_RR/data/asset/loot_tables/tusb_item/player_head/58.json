@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{SkullOwner:{Id:[I;-439232675,-90814648,-2125171809,-950723382],Name:\"anminmakura\",Properties:{textures:[{Value:\"eyJ0aW1lc3RhbXAiOjE0NzQ4MjAxMjUyNjksInByb2ZpbGVJZCI6IjRiMjJmMDliNTM4ZjQ3ZDdiN2VhYzc5YWIyMjI3NmZkIiwicHJvZmlsZU5hbWUiOiJhbm1pbm1ha3VyYSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85MDI4MTc4MmYyM2E3MTIzOWUyZjI4OTY0NzU3NTIxOTA2ZTNjYzRjZGVmZDAxZDI1OGEyYjc5Y2UxYjlhNyJ9fX0=\"}]}}}"
+              "tag": "{SkullOwner:{Id:[I;92697506,1788363666,-1481287100,-195805295],Properties:{textures:[{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTkwMjRkNmQ4MjYxOWYyN2YyNTk1NmRmMGJkNWI0NGE2ZDc2N2VlYjNmNmM2NGRkOTZjMWVhNzI1Y2RjZmIifX19\"}]}}}"
             }
           ]
         }

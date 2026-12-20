@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:lure\",lvl:0s}],HideFlags:1,RepairCost:1000000000,display:{Lore:['{\"text\":\"§6ただの釣り竿\"}'],Name:'{\"text\":\"§f普通の釣り竿\"}'}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:lure\",lvl:3s}],HideFlags:1,RepairCost:1000000000,display:{Lore:['{\"text\":\"§6おもちゃのような疑似餌の付いた釣り竿\"}'],Name:'{\"text\":\"§3§l疑似餌付き釣り竿\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[],Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:2s},{id:\"minecraft:unbreaking\",lvl:5s},{id:\"minecraft:power\",lvl:2s},{id:\"minecraft:infinity\",lvl:1s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§2§lトリスタンの弓\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.luck\",Name:\"LuckPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.2d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"LuckPlus\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:0,display:{Lore:['{\"text\":\"§r神木の落枝から削って作られた\"}','{\"text\":\"§r幸運をもたらすとされる弓\"}'],Name:'{\"text\":\"§r§l狩人の弓\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:knockback\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:20s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§f§lふっ飛ばしケーキ\"}'}}"
             }
           ]
         }

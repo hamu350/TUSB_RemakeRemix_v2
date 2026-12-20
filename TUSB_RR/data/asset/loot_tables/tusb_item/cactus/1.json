@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:thorns\",lvl:10s},{id:\"minecraft:fire_protection\",lvl:10s}],display:{Name:'{\"text\":\"2lﾆｰﾄﾞﾙｶｳﾝﾀｰ\"}'}}"
             }
           ]
         }

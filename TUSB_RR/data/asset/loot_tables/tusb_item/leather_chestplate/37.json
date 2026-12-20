@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,display:{color:4322180}}"
+              "tag": "{Damage:0,display:{color:0}}"
             }
           ]
         }

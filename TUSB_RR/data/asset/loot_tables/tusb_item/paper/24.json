@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"最近暇じゃなくて参加できん\"}'}}"
+              "tag": "{Enchantments:[],RepairCost:1000000000,display:{Name:'{\"text\":\"残念賞のポケットティッシュ\"}'}}"
             }
           ]
         }

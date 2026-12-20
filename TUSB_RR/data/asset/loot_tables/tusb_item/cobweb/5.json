@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{display:{Lore:['{\"text\":\"§6§oレアアイテム。\"}','{\"text\":\"§6§oエンダーパールと同時使用することで\"}','{\"text\":\"§6§o側面に張り付いて行動することが出来る。\"}','{\"text\":\"§4§o※ただし選ばれしものに限る。\"}','{\"text\":\"§6§o知られていないと思うが、ついでにインテリア\"}','{\"text\":\"§6§oとして使用できるという隠れた性能を持っている(驚愕)\"}'],Name:'{\"text\":\"§e§l素晴らしい蜘蛛の巣\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:1.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.02d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Enchantments:[{id:\"minecraft:sharpness\",lvl:4s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§f§l解けた毛糸\"}'}}"
             }
           ]
         }

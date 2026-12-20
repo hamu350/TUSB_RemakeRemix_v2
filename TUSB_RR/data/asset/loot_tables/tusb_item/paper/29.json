@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"製作者何考えてんだ\"}'}}"
+              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"観光モードとかいう甘え\"}'}}"
             }
           ]
         }

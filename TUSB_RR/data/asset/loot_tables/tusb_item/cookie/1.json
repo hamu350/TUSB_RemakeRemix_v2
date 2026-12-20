@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{display:{Lore:['{\"text\":\"§rクリックしても増えません\"}'],Name:'{\"text\":\"§bGrandmaの手作りクッキー\"}'}}"
             }
           ]
         }

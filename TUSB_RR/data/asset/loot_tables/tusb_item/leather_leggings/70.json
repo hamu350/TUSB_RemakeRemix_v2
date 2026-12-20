@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:0.03d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax100\",Operation:1,Slot:\"legs\",UUID:[I;0,5,0,1]}],CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:16b,ShowParticles:1b}],Damage:0,Enchantments:[{id:\"minecraft:fire_protection\",lvl:3s},{id:\"minecraft:fire_aspect\",lvl:10s},{id:\"minecraft:flame\",lvl:5s},{id:\"minecraft:protection\",lvl:2s}],HideFlags:60,RepairCost:1000000000,display:{Name:'{\"text\":\"§c§lリベラフレイム\"}',color:16711680}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:0s},{id:\"minecraft:fire_protection\",lvl:1s},{id:\"minecraft:feather_falling\",lvl:2s},{id:\"minecraft:blast_protection\",lvl:3s},{id:\"minecraft:projectile_protection\",lvl:4s},{id:\"minecraft:respiration\",lvl:5s},{id:\"minecraft:aqua_affinity\",lvl:6s},{id:\"minecraft:thorns\",lvl:7s},{id:\"minecraft:depth_strider\",lvl:8s}],display:{Name:'{\"text\":\"終焉ヲ告ゲル者\"}',color:3014747}}"
             }
           ]
         }

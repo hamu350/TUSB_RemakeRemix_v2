@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{BlockEntityTag:{Command:\"/clone -215 6 -16 -215 8 -16 ~ ~ ~\",CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:1b,conditionMet:0b,id:\"minecraft:command_block\",powered:0b},display:{Lore:['{\"text\":\"(+NBT)\"}']}}"
             }
           ]
         }

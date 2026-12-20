@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:looting\",lvl:5s}],RepairCost:1000000000,display:{Name:'{\"text\":\"最後の希望\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{display:{Name:'{\"text\":\"§r§l大きなパン\"}'}}"
+              "tag": "{display:{Lore:['{\"text\":\"§rパン\"}'],Name:'{\"text\":\"§bおままごとセット\"}'}}"
             }
           ]
         }

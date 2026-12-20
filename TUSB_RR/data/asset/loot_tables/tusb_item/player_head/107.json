@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:7.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"ATK+\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,1]},{Amount:0.7d,AttributeName:\"minecraft:generic.attack_speed\",Name:\"ATS+\",Operation:2,Slot:\"head\",UUID:[I;0,3,0,2]}],Enchantments:[{id:\"minecraft:protection\",lvl:7s}],RepairCost:-2147483648,SkullOwner:{Id:[I;0,202,0,2],Properties:{textures:[{Value:\"eyJ0aW1lc3RhbXAiOjE0NTk0MzQyNTgxNjAsInByb2ZpbGVJZCI6IjRiMjJmMDliNTM4ZjQ3ZDdiN2VhYzc5YWIyMjI3NmZkIiwicHJvZmlsZU5hbWUiOiJhbm1pbm1ha3VyYSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kNjQ1NDJlOWZmYzFjMDg0N2I2MDExM2UxNjFmODNhZWZlMmQ4NzJiNTFiMmU0NzQ1MWUxODZlZTlhYWVkNjkifX19\"}]}},display:{Name:'{\"text\":\"§4§l忍者の魂\"}'}}"
+              "tag": "{SkullOwner:{Id:[I;738285062,1686651116,-1495242015,655632264],Properties:{textures:[{Value:\"eyJ0aW1lc3RhbXAiOjE0NjUzODQzNzI1NzgsInByb2ZpbGVJZCI6IjRiMjJmMDliNTM4ZjQ3ZDdiN2VhYzc5YWIyMjI3NmZkIiwicHJvZmlsZU5hbWUiOiJhbm1pbm1ha3VyYSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMjllOTU5OWU4MzA0ZDM2MWQxN2UyODMxYjBmZDQzYjA3NDFjYjVkN2ZiNmRiNTcwNTM1ODdjZDI5ZTI5In19fQ==\"}]}},display:{Name:'{\"text\":\"§f§l目玉\"}'}}"
             }
           ]
         }

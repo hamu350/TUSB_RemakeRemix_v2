@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.5d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]},{Amount:0.5d,AttributeName:\"minecraft:generic.armor_toughness\",Name:\"wax100\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:3s},{id:\"minecraft:smite\",lvl:2s},{id:\"minecraft:knockback\",lvl:3s}],HideFlags:60,display:{Name:'{\"text\":\"§e§lエステレラ\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:-50.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Damage:125,Enchantments:[{id:\"minecraft:smite\",lvl:12s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§d聖なる力が宿った聖剣\"}','{\"text\":\"§d生き物には§n一切害を与えない§dが\"}','{\"text\":\"§d§nアンデッド§dには多大なダメージを与える\"}'],Name:'{\"text\":\"§f§l白銀の聖剣\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:3s}]}"
+              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:20s},{id:\"minecraft:knockback\",lvl:8s}],Legacy:1b,display:{Name:'{\"text\":\"§f§lリン酸カルシウム\"}'}}"
             }
           ]
         }

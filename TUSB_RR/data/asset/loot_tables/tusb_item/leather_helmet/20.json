@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:0,Slot:\"head\",UUID:[I;0,3,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:3s}],RepairCost:1000000000,display:{Name:'{\"text\":\"採掘戦隊マインクラフター\"}',color:8453888}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:10s},{id:\"minecraft:feather_falling\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"採掘戦隊マインクラフター(緑)\"}',color:8375321}}"
             }
           ]
         }

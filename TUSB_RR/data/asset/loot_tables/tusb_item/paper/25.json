@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[],RepairCost:1000000000,display:{Name:'{\"text\":\"残念賞のポケットティッシュ\"}'}}"
+              "tag": "{Enchantments:[],RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§cきゅっきゅっきゅっニャー\"}','{\"text\":\"§r§nUSB職業安定所発行\"}'],Name:'{\"text\":\"§r§l狩人変更許可証\"}'}}"
             }
           ]
         }

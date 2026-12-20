@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:5.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]}],Enchantments:[{id:\"minecraft:sharpness\",lvl:2s}],display:{Name:'{\"text\":\"§f§l§nポルトゼーヒゥル\"}'}}"
+              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"マイみかの部屋\"}'}}"
             }
           ]
         }

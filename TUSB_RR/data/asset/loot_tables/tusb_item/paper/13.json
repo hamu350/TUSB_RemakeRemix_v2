@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"ダミー\"}'}}"
+              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"トカルトが無駄に広すぎてツライ\"}'}}"
             }
           ]
         }

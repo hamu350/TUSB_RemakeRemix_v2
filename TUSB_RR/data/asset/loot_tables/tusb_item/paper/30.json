@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"観光モードとかいう甘え\"}'}}"
+              "tag": "{display:{Lore:['{\"text\":\"§6３分間変わったアイテムが釣れるようになります\"}','{\"text\":\"§r§n釣り堀-海幸彦-\"}'],Name:'{\"text\":\"§r§l釣りチケ3分\"}'}}"
             }
           ]
         }

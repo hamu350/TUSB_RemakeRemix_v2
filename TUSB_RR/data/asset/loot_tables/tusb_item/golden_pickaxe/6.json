@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{CanDestroy:[\"minecraft:spawner\"],Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:5s}],HideFlags:9,RepairCost:1000000000,display:{Name:'{\"text\":\"§l§cスポナーブレイカー\"}'}}"
+              "tag": "{Damage:22,Enchantments:[{id:\"minecraft:silk_touch\",lvl:1s}],RepairCost:1000000000,display:{Name:'{\"text\":\"バケツ\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:10s},{id:\"minecraft:knockback\",lvl:15s}],RepairCost:1000000000}"
+              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:50s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"§4§l国民の血税\"}'}}"
             }
           ]
         }

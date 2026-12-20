@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:efficiency\",lvl:20s},{id:\"minecraft:sharpness\",lvl:2s}],RepairCost:1000000000,display:{Lore:['{\"text\":\"ゾンビを倒すために使うものではない\"}'],Name:'{\"text\":\"鋭利なシャベル\"}'}}"
             }
           ]
         }

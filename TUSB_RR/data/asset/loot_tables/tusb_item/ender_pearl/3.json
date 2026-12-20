@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{display:{Name:'{\"text\":\"蝙蝠の目\"}'}}"
+              "tag": "{display:{Name:'{\"text\":\"§bラムネ玉\"}'}}"
             }
           ]
         }

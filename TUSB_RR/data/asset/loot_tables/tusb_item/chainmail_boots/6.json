@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.armor\",Name:\"HaruEditor\",Operation:0,Slot:\"feet\",UUID:[I;0,6,0,1]},{Amount:0.05d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:1,Slot:\"feet\",UUID:[I;0,6,0,2]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:1s},{id:\"minecraft:feather_falling\",lvl:2s},{id:\"minecraft:depth_strider\",lvl:2s},{id:\"minecraft:unbreaking\",lvl:3s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§7§l§n§o  シマトラ\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:0.05d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"speedUp\",Operation:0,UUID:[I;0,1337525460,0,1337525460]}],Damage:0,Enchantments:[{id:\"minecraft:depth_strider\",lvl:4s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§b一、水中で速い\"}','{\"text\":\"§r§b一、陸上でもちょっと速い\"}','{\"text\":\"§r§b一、金曜日はカレーのひ\"}'],Name:'{\"text\":\"§r§lたぁびん\"}'}}"
             }
           ]
         }

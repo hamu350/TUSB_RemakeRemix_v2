@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{CanPlaceOn:[\"minecraft:command_block\"],Enchantments:[],RepairCost:1000000000,display:{Lore:['{\"text\":\"§r必要ないはずのボタン。\"}'],Name:'{\"text\":\"§4§lAdv.§f§lボタン\"}'}}"
             }
           ]
         }

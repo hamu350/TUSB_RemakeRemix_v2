@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:10s}],display:{Name:'{\"text\":\"§c§l極獄マグマ\"}'}}"
+              "tag": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:100s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§4§l煉獄マグマ\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:fortune\",lvl:5s}],RepairCost:1000000000}"
+              "tag": "{CanDestroy:[\"minecraft:gold_block\",\"minecraft:iron_block\",\"minecraft:diamond_block\",\"minecraft:snow_block\",\"minecraft:quartz_block\",\"minecraft:glass\"],Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:0s}],HideFlags:1,RepairCost:1000000000,display:{Lore:['{\"text\":\"§b§oクラウディア§e§oに存在する\"}','{\"text\":\"§e§o一部のブロックを破壊できる\"}'],Name:'{\"text\":\"§r§b§lクラウディア探索用ピッケル§f§l\"}'}}"
             }
           ]
         }

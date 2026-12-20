@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:3s},{id:\"minecraft:knockback\",lvl:1s}]}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:fire_aspect\",lvl:3s}],RepairCost:1000000000}"
             }
           ]
         }

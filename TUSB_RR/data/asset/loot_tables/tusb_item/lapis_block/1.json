@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:knockback\",lvl:50s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"§9§l青石 アマゾナイト§l\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:-1.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]}],Damage:384,Enchantments:[{id:\"minecraft:power\",lvl:100s},{id:\"minecraft:flame\",lvl:100s},{id:\"minecraft:punch\",lvl:100s},{id:\"minecraft:infinity\",lvl:1s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§4§kIndra §6§lハラダヌ§4§k Indra\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:0.02d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,2]}],Damage:0,Enchantments:[{id:\"minecraft:infinity\",lvl:1s},{id:\"minecraft:punch\",lvl:5s},{id:\"minecraft:power\",lvl:3s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§b§lスイハ\"}'}}"
             }
           ]
         }

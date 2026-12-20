@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[],EntityTag:{Tags:[\"SignStand\",\"PermanentStand\",\"SnowBreaker\",\"OverOnly\",\"TypeChecked\"],id:\"minecraft:armor_stand\"},Invisible:1b,Invulnerable:1b,NoGravity:1b,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§e設置して使用すると、看板から\"}','{\"text\":\"§aちょっとの§e範囲にある§f§l雪§eを\"}','{\"text\":\"§3粉砕/回収§eできる。看板が壊れない限り\"}','{\"text\":\"§d§n半永久的§eに使用できる。\"}','{\"text\":\"§e§o※§c§oネザー§e§oや§5§oエンド§e§oでは使用出来ない。\"}'],Name:'{\"text\":\"§r§3§l粉砕の印板：§f§l雪\"}'}}"
+              "tag": "{Enchantments:[],EntityTag:{Tags:[\"SignStand\",\"PermanentStand\",\"VerticalTeleporter\",\"TypeChecked\"],id:\"minecraft:armor_stand\"},Invisible:1b,Invulnerable:1b,NoGravity:1b,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§e使用者の真上にあるﾌﾞﾛｯｸまで\"}','{\"text\":\"§r§5一瞬で移動§eすることができる。\"}','{\"text\":\"§r§e看板が壊れない限り\"}','{\"text\":\"§d§n半永久的§eに使用できる。\"}'],Name:'{\"text\":\"§r§5§l転移の印板\"}'}}"
             }
           ]
         }

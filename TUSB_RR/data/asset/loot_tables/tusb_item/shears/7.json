@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:20s}],RepairCost:1000000000,display:{Name:'{\"text\":\"クワガタ\"}'}}"
+              "tag": "{AttributeModifiers:[],Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:2s},{id:\"minecraft:efficiency\",lvl:5s}],HideFlags:32,RepairCost:1000000000,display:{Name:'{\"text\":\"§7§lネッシー\"}'}}"
             }
           ]
         }

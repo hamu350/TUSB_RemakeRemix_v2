@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:power\",lvl:3s}]}"
+              "tag": "{Damage:265,Enchantments:[{id:\"minecraft:infinity\",lvl:1s},{id:\"minecraft:unbreaking\",lvl:5s},{id:\"minecraft:power\",lvl:4s},{id:\"minecraft:flame\",lvl:2s}],RepairCost:1000000000}"
             }
           ]
         }

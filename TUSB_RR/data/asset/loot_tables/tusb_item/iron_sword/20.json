@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:knockback\",lvl:1s}]}"
+              "tag": "{Damage:200,Enchantments:[{id:\"minecraft:sharpness\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§4§lアカヴィリの剣\"}'}}"
             }
           ]
         }

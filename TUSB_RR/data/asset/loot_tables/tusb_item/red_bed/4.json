@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[{id:\"minecraft:knockback\",lvl:9s},{id:\"minecraft:sharpness\",lvl:9s},{id:\"minecraft:efficiency\",lvl:9s},{id:\"minecraft:fire_aspect\",lvl:9s},{id:\"minecraft:smite\",lvl:9s},{id:\"minecraft:bane_of_arthropods\",lvl:9s}],RepairCost:1000000000,display:{Name:'{\"text\":\"ファイナル弁当\"}'}}"
+              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:3s},{id:\"minecraft:knockback\",lvl:3s},{id:\"minecraft:looting\",lvl:3s},{id:\"minecraft:flame\",lvl:3s},{id:\"minecraft:fire_protection\",lvl:3s}],display:{Name:'{\"text\":\"弁当\"}'}}"
             }
           ]
         }

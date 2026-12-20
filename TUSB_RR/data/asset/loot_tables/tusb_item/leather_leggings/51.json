@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[],RepairCost:1000000000,display:{color:8405056}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:projectile_protection\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:2s}],HideFlags:62,RepairCost:1000000000,display:{Lore:['{\"text\":\"§7ハンター用に作られた腰用装備\"}'],Name:'{\"text\":\"§f§lハンターコート\"}',color:6515083}}"
             }
           ]
         }

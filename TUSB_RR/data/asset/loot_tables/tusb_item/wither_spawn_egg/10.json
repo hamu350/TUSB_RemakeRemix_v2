@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[],RepairCost:1000000000,display:{Name:'{\"text\":\"§r§1§l地下世界§rの鍵卵\"}'}}"
+              "tag": "{Enchantments:[],RepairCost:1000000000,display:{Name:'{\"text\":\"§r§2§lﾃｰﾌﾞﾙﾏｳﾝﾃﾝ§rの鍵卵\"}'}}"
             }
           ]
         }

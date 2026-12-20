@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{display:{Lore:['{\"text\":\"§r火が消えてしまった松明。\"}','{\"text\":\"§r篝火で火を付け直せる。\"}'],Name:'{\"text\":\"§7消えた松明\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{display:{Lore:['{\"text\":\"§7ドラゴンブレスの代わりとしても使える...はず\"}'],Name:'{\"text\":\"§d§lハルの息吹\"}'}}"
             }
           ]
         }

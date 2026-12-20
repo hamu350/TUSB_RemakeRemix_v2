@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{BlockEntityTag:{Command:\"/setblock ~ ~ ~ end_gateway 0 replace {ExactTeleport:1b,ExitPortal:{}}\",CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:0b,conditionMet:0b,id:\"minecraft:command_block\",powered:0b},display:{Lore:['{\"text\":\"(+NBT)\"}']}}"
+              "tag": "{BlockEntityTag:{Command:'/summon ArmorStand ~ ~1 ~ {Rotation:[0f,-10f],CustomName:\"§r§a§l§n＝現在地：＝\", Invulnerable:true, Small:true, Invisible:true, DisabledSlots:31, Marker:true, NoGravity:true, NoBasePlate:true, Tags:[ViewPoint,SystemEntity]}',CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:0b,conditionMet:1b,id:\"minecraft:command_block\",powered:0b},display:{Lore:['{\"text\":\"(+NBT)\"}']}}"
             }
           ]
         }

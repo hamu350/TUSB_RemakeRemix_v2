@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:feather_falling\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:2s}],HideFlags:62,RepairCost:1000000000,display:{Lore:['{\"text\":\"§7ハンター用に作られた脚用装備\"}'],Name:'{\"text\":\"§f§lハンターレギンス\"}',color:12037536}}"
+              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:0,Slot:\"feet\",UUID:[I;0,6,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:3s}],RepairCost:1000000000,display:{Name:'{\"text\":\"採掘戦隊マインクラフター\"}',color:8453888}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:4s},{id:\"minecraft:knockback\",lvl:4s},{id:\"minecraft:bane_of_arthropods\",lvl:2s},{id:\"minecraft:smite\",lvl:1s}],HideFlags:63,display:{Lore:['{\"text\":\"§f濡れている為叩かれると痛い\"}'],Name:'{\"text\":\"§f§lバスタオル\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:5.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,1]},{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"offhand\",UUID:[I;0,2,0,2]}],Enchantments:[{id:\"minecraft:sharpness\",lvl:2s}],display:{Name:'{\"text\":\"§f§l§nポルトゼーヒゥル\"}'}}"
             }
           ]
         }

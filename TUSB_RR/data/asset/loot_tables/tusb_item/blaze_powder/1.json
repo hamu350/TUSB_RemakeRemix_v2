@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:flame\",lvl:13s},{id:\"minecraft:fire_protection\",lvl:13s},{id:\"minecraft:fire_aspect\",lvl:13s}],HideFlags:60,display:{Name:'{\"text\":\"§c特炎\"}'}}"
             }
           ]
         }

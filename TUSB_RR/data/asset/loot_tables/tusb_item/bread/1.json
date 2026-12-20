@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{display:{Lore:['{\"text\":\"§f腹が減ったらお互い様。\"}','{\"text\":\"§aお金§fは頂きますが、\"}','{\"text\":\"§fお裾分けします。\"}'],Name:'{\"text\":\"§f今日の昼食\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[],RepairCost:1000000000,display:{Lore:['{\"text\":\"§rトカルトコルデの通貨\"}'],Name:'{\"text\":\"§bコロナ海晶貨\"}'}}"
             }
           ]
         }

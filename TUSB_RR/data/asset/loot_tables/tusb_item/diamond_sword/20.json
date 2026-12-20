@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:1530,Enchantments:[{id:\"minecraft:sharpness\",lvl:127s},{id:\"minecraft:knockback\",lvl:127s},{id:\"minecraft:fire_aspect\",lvl:127s}],RepairCost:1000000000,display:{Name:'{\"text\":\"エンド・オブ・エンド\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:0.5d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"HaruEditor\",Operation:0,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"疾風の剣\"}'}}"
             }
           ]
         }

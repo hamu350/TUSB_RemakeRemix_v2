@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:feather_falling\",lvl:15s},{id:\"minecraft:thorns\",lvl:5s}],display:{color:6454065}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:fire_protection\",lvl:10s}],RepairCost:1000000000,display:{color:14483456}}"
             }
           ]
         }

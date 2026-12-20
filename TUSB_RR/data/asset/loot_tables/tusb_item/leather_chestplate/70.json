@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{AttributeModifiers:[{Amount:-0.01d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"wax100\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,1]},{Amount:0.8d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"wax100\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,2]},{Amount:2.0d,AttributeName:\"minecraft:generic.max_health\",Name:\"wax100\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:15s},{id:\"minecraft:fire_protection\",lvl:15s},{id:\"minecraft:blast_protection\",lvl:15s},{id:\"minecraft:projectile_protection\",lvl:15s},{id:\"minecraft:thorns\",lvl:15s}],HideFlags:60,RepairCost:1000000000,display:{Lore:['{\"text\":\"§f§l神秘的な力を秘めている。\"}'],Name:'{\"text\":\"§f§l§n§kaオールドイブリース§ka\"}',color:0}}"
+              "tag": "{AttributeModifiers:[{Amount:-0.25d,AttributeName:\"minecraft:generic.max_health\",Name:\"anmin\",Operation:2,Slot:\"chest\",UUID:[I;0,4,0,1]},{Amount:0.03d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,2]},{Amount:0.7d,AttributeName:\"minecraft:generic.knockback_resistance\",Name:\"anmin\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,3]}],Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:13s},{id:\"minecraft:fire_protection\",lvl:13s},{id:\"minecraft:feather_falling\",lvl:13s},{id:\"minecraft:blast_protection\",lvl:13s},{id:\"minecraft:projectile_protection\",lvl:13s},{id:\"minecraft:unbreaking\",lvl:13s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§4§lブラッド・メナス\"}',color:16711680}}"
             }
           ]
         }

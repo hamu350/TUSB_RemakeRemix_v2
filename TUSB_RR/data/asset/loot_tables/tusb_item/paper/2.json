@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"mobがあっさり殺されるので\"}'}}"
+              "tag": "{display:{Name:'{\"text\":\"§c§l§n§o§mあかしけ やなげ 緋色の鳥よ くさはみ ねはみ けをのばせ \"}'}}"
             }
           ]
         }

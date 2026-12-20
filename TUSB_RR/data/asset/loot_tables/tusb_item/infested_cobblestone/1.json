@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{display:{Name:'{\"text\":\"§r丸石\"}'}}"
             }
           ]
         }

@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0}"
+              "tag": "{AttributeModifiers:[{Amount:-0.375d,AttributeName:\"minecraft:generic.max_health\",Name:\"HaruEditor\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]}],Damage:25,Enchantments:[{id:\"minecraft:looting\",lvl:20s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§c§l血塗られた金装飾の剣\"}'}}"
             }
           ]
         }

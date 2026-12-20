@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Enchantments:[{id:\"minecraft:projectile_protection\",lvl:20s}],RepairCost:1000000000}"
+              "tag": "{AttributeModifiers:[{Amount:1.0E-8d,AttributeName:\"minecraft:generic.max_health\",Name:\"plus\",Operation:1,UUID:[I;0,7,0,1]}],HideFlags:2}"
             }
           ]
         }

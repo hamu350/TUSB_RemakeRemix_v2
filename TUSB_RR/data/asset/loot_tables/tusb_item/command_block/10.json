@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{BlockEntityTag:{Command:\"/clone -215 6 -13 -215 8 -13 ~ ~ ~\",CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:1b,conditionMet:0b,id:\"minecraft:command_block\",powered:0b},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"チェストを無理やり置くコマブロ2\"}'}}"
+              "tag": "{BlockEntityTag:{Command:\"/clone -211 6 -13 -211 8 -13 ~ ~ ~\",CustomName:'{\"text\":\"@\"}',SuccessCount:0,TrackOutput:0b,auto:1b,conditionMet:0b,id:\"minecraft:command_block\",powered:0b},RepairCost:1000000000,display:{Lore:['{\"text\":\"(+NBT)\"}'],Name:'{\"text\":\"チェストを無理やり置くコマブロ3\"}'}}"
             }
           ]
         }

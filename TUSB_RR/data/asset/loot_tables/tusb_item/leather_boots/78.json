@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:10s},{id:\"minecraft:unbreaking\",lvl:10s},{id:\"minecraft:feather_falling\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"採掘戦隊マインクラフター(デス)\"}',color:3368652}}"
+              "tag": "{Damage:0,Enchantments:[],RepairCost:1000000000,display:{Name:'{\"text\":\"§b解凍ブーツ\"}',color:10454093}}"
             }
           ]
         }

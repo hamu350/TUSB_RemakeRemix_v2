@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:knockback\",lvl:2s}],HideFlags:1,display:{Lore:['{\"text\":\"§8交換材料としての価値以外はない。\"}'],Name:'{\"text\":\"§e§l謎の金板\"}'}}"
             }
           ]
         }

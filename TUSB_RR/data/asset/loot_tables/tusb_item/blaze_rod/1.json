@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:10s},{id:\"minecraft:knockback\",lvl:2s}],RepairCost:1000000000,display:{Name:'{\"text\":\"さらなる深みへ\"}'}}"
             }
           ]
         }

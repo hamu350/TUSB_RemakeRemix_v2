@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:2,Enchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:1s}],RepairCost:1000000000}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:looting\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"宝殺の剣\"}'}}"
             }
           ]
         }

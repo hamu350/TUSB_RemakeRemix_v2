@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:4s},{id:\"minecraft:lure\",lvl:8s}],HideFlags:31,RepairCost:1000000000,display:{Lore:['{\"text\":\"§rすごい。\"}'],Name:'{\"text\":\"§c§lすごいつりざお\"}'}}"
+              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:unbreaking\",lvl:2s},{id:\"minecraft:lure\",lvl:2s}],HideFlags:31,RepairCost:1000000000,display:{Lore:['{\"text\":\"§rぼろい。\"}'],Name:'{\"text\":\"§7ぼろのつりざお\"}'}}"
             }
           ]
         }

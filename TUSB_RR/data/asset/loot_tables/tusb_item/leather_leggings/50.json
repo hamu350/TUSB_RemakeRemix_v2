@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,display:{color:32768}}"
+              "tag": "{Damage:0,display:{Name:'{\"text\":\"デイドラのグリーヴ\"}',color:16711935}}"
             }
           ]
         }

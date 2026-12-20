@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"世話になった人たちへの恩返し\"}'}}"
+              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"苦痛な仕事\"}'}}"
             }
           ]
         }

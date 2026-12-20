@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{BlockEntityTag:{Items:[{Count:30b,Slot:0b,id:\"minecraft:nether_star\"},{Count:30b,Slot:1b,id:\"minecraft:nether_star\"},{Count:30b,Slot:2b,id:\"minecraft:nether_star\"},{Count:30b,Slot:3b,id:\"minecraft:nether_star\"},{Count:30b,Slot:4b,id:\"minecraft:nether_star\"}],Lock:\"\",TransferCooldown:0,id:\"minecraft:hopper\"},display:{Lore:['{\"text\":\"150個のネザースターが入っている\"}'],Name:'{\"text\":\"報酬ドロッパー\"}'}}"
             }
           ]
         }

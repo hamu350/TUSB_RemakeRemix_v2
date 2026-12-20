@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:flame\",lvl:20s},{id:\"minecraft:punch\",lvl:3s}],RepairCost:1000000000,display:{Name:'{\"text\":\"フレイムアロー\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:10.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:2,Slot:\"mainhand\",UUID:[I;0,1,0,1]},{Amount:10.0d,AttributeName:\"minecraft:generic.movement_speed\",Name:\"anmin\",Operation:2,Slot:\"offhand\",UUID:[I;0,2,0,1]}],Damage:0,Enchantments:[{id:\"minecraft:punch\",lvl:10s},{id:\"minecraft:knockback\",lvl:10s}],RepairCost:1000000000,display:{Name:'{\"text\":\"§e§l雷上動\"}'}}"
             }
           ]
         }

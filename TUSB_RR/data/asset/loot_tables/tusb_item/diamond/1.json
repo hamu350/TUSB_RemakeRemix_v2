@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{}"
+              "tag": "{Enchantments:[{id:\"minecraft:sharpness\",lvl:100s},{id:\"minecraft:knockback\",lvl:100s},{id:\"minecraft:fire_aspect\",lvl:100s}],Legacy:1b,RepairCost:1000000000,display:{Name:'{\"text\":\"メリケンサック\"}'}}"
             }
           ]
         }

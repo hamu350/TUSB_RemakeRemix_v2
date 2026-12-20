@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"アイデアが採用されない\"}'}}"
+              "tag": "{RepairCost:1000000000,display:{Name:'{\"text\":\"エリートでも出そうかなって\"}'}}"
             }
           ]
         }

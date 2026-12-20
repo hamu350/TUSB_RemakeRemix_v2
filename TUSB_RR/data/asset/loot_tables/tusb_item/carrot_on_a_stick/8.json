@@ -9,7 +9,7 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:7s},{id:\"minecraft:smite\",lvl:7s},{id:\"minecraft:bane_of_arthropods\",lvl:7s},{id:\"minecraft:knockback\",lvl:1s},{id:\"minecraft:fire_aspect\",lvl:7s}],RepairCost:-2147483648,display:{Name:'{\"text\":\"§4§lレッドキャロット\"}'}}"
+              "tag": "{AttributeModifiers:[{Amount:-1.0d,AttributeName:\"minecraft:generic.attack_damage\",Name:\"NoDamage\",Operation:2,UUID:[I;0,374423714,0,374423714]}],Damage:0,Enchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:12s},{id:\"minecraft:fire_aspect\",lvl:3s}],HideFlags:3,RepairCost:1000000000,display:{Lore:['{\"text\":\"§r§c虫に高いダメージを与え、燃え上がらせる。\"}','{\"text\":\"§r§c虫以外にはダメージを与えられない。\"}','{\"text\":\"\"}','{\"text\":\"§r§8§l※攻撃力変動効果無効\"}'],Name:'{\"text\":\"§4§l夏虫の杖\"}'}}"
             }
           ]
         }
