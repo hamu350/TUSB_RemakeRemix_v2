@@ -5,10 +5,6 @@
 ### スニーク
 execute if predicate player_manager:is_sneaking run function skill:check_mp/sneak
 
-### 空腹ペナルティ
-scoreboard players set _ TUSB 5
-execute if entity @s[nbt={ActiveEffects:[{Id:17}]}] run scoreboard players operation @s MPConsumption *= _ TUSB
-
 ### エナジーセーブ
 execute if entity @s[tag=EnergySave] run function skill:check_mp/energy_save
 
