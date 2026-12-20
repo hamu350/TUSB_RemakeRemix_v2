@@ -1,2 +1,2 @@
-#> asset:mob/4805/summon/1.trigger
-execute if data storage asset:context {id:4805} run function asset:mob/4805/summon/2.summon
+#> asset:mob/4807/summon/1.trigger
+execute if data storage asset:context {id:4807} run function asset:mob/4807/summon/2.summon
