@@ -1,7 +1,7 @@
 #> skill:job/knight/musou/slash/target
 
 ### ダメージを与える
-data modify storage score_damage: Argument set value {Damage:800.00,DamageType:"Projectile"}
+data modify storage score_damage: Argument set value {Damage:900.00,DamageType:"Projectile"}
 function score_damage:api/attack
 
 execute as @e[distance=..30,type=#lib:mob,tag=Enemy,limit=10] at @s run particle witch ~ ~1 ~ 0.2 4 0.2 3 20 force
