@@ -1,4 +1,6 @@
 #> asset:mob/0080/data/2.data_set
 #
-# mob_db8d68afe9c6520e7b06947b
-data modify storage asset: mob set value {Attributes:[{Base:5.0d,Name:"minecraft:generic.max_health"},{Base:0.35d,Name:"minecraft:generic.movement_speed"},{Base:0.0d,Name:"minecraft:generic.attack_damage"},{Base:0.0d,Name:"minecraft:generic.armor"}],DeathLootTable:"minecraft:empty",HandItems:[{Count:1b,id:"minecraft:diamond_sword",tag:{AttributeModifiers:[{Amount:-1.0d,AttributeName:"minecraft:generic.attack_damage",Name:"D0",Operation:2,UUID:[I;0,1250257384,0,1250257384]}],Damage:0,Enchantments:[{id:"minecraft:sharpness",lvl:0s}],RepairCost:1000000000}}],Health:5.0f,VillagerProfession:5,ZombieType:6,id:"minecraft:husk",HandDropChances:[0.0f,0.085f]}
+#
+
+# コンバットハスク
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",Age:-32768s,DeathTime:19s,Health:0.0f,Passengers:[{Attributes:[{Base:70.0d,Name:"minecraft:generic.max_health"},{Base:0.25d,Name:"minecraft:generic.movement_speed"},{Base:5.0d,Name:"minecraft:generic.attack_damage"},{Base:0.3d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],CustomName:'{"text":"コンバットハスク"}',DeathLootTable:"minecraft:empty",Health:70.0f,id:"minecraft:husk"}],Silent:1b,VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

@@ -26,7 +26,7 @@
     # 名前を表示するか
         data modify storage asset: mob.CustomNameVisible set value true
     # 死亡時のルートテーブル
-        data modify storage asset: mob.DeathLootTable set value "empty"
+        data modify storage asset: mob.DeathLootTable set value "minecraft:empty"
     # Tags
         data modify storage asset: mob.Tags set value ["example"]
     # ポータルに入るまでのクールダウン。"CooldownRequired"というtagを付けているとこのnbtが0の時自動で消滅する
@@ -122,8 +122,8 @@
     # mobデータを避難
         data modify storage _: _ set from storage asset: mob
     # 乗せたいmobがasset mobの場合dataを呼び出します
-    # 0010.deadra
-        data modify storage asset:context id set value 10
+    # 0007.deadra
+        data modify storage asset:context id set value 7
         function #asset:mob/get_data
     # storage _: _.Passengersに追加します
         data modify storage _: _.Passengers append from storage asset: mob
@@ -133,7 +133,7 @@
     # 次のmobがasset mobなら先程の手順を繰り返します。そうでなければ、直接nbtを指定します
     # 今回はAECを騎乗させることにします
         data modify storage asset: mob.id set value "area_effect_cloud"
-        data modify storage asset: mob set value {Duration:32767,WatiTime:0,Particle:"end_rod"}
+        data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",Duration:32767,WatiTime:0,Particle:"end_rod"}
         data modify storage asset: mob.Effects set value [{Id:1,Amplifier:1,Duration:1}]
         data modify storage _: _.Passengers append from storage asset: mob
     # mobデータを戻して避難用storageを削除します

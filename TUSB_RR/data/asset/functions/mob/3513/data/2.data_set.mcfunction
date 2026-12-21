@@ -33,7 +33,7 @@
     # 名前を表示するか
         # data modify storage asset: mob.CustomNameVisible set value true
     # 死亡時のルートテーブル
-        data modify storage asset: mob.DeathLootTable set value "empty"
+        data modify storage asset: mob.DeathLootTable set value "minecraft:empty"
     # Tags
         # data modify storage asset: mob.Tags set value [example]
     # Team

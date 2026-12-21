@@ -1,4 +1,4 @@
 #> asset:mob/0718/data/2.data_set
-#
-# mob_27a3a51129e983dffe8a34f5
-data modify storage asset: mob set value {CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:15b,Duration:300,Id:4b,ShowParticles:0b},{Amplifier:3b,Duration:20,Id:7b,ShowParticles:0b},{Amplifier:15b,Duration:600,Id:17b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:12b,ShowParticles:0b}],Motion:[0.6d,0.5d,-0.6d],id:"minecraft:arrow",life:1200,pickup:1}
+# 透明化の効果雲
+
+data modify storage asset: mob set value {id:"area_effect_cloud",Radius:2f,RadiusOnUse:0f,DurationOnUse:0,Duration:400,RadiusPerTick:0f,WaitTime:0,Age:0,Particle:"entity_effect",Effects:[{Id:14,Duration:3,Amplifier:1b,ShowParticles:true}]}

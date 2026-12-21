@@ -1,4 +1,4 @@
 #> asset:mob/0852/data/2.data_set
 #
-# mob_64da2d39c08269bf357a2380
-data modify storage asset: mob set value {Age:6000s,Value:0s,id:"minecraft:experience_orb"}
+#
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:15b,Duration:300,Id:4b,ShowParticles:0b},{Amplifier:3b,Duration:20,Id:7b,ShowParticles:0b},{Amplifier:15b,Duration:600,Id:17b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:12b,ShowParticles:0b}],Motion:[-0.6d,0.5d,-0.6d],id:"minecraft:arrow",life:1200,pickup:1}

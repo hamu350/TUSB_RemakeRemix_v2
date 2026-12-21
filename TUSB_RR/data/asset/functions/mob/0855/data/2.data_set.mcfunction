@@ -1,4 +1,4 @@
 #> asset:mob/0855/data/2.data_set
 #
-# mob_b6108ab0346d376f71ed0de4
-data modify storage asset: mob set value {Value:2000s,id:"minecraft:experience_orb"}
+#
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",Fire:99s,Motion:[-3.4d,1.0d,0.0d],damage:5.0d,id:"minecraft:arrow",life:1200s,pickup:1b}

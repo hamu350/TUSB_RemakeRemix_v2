@@ -1,6 +1,4 @@
 #> asset:mob/0232/data/2.data_set
 #
-# mob_a05fe27b311b6df93e1eb507
-
-# コンバットウィッチ
-data modify storage asset: mob set value {Age:-32768s,DeathTime:19s,Health:0.0f,Passengers:[{Attributes:[{Base:80.0d,Name:"minecraft:generic.max_health"},{Base:0.25d,Name:"minecraft:generic.movement_speed"},{Base:1.0d,Name:"minecraft:generic.attack_damage"},{Base:0.7d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],CustomName:'{"text":"コンバットウィッチ"}',DeathLootTable:"minecraft:empty",Health:80.0f,id:"minecraft:witch"}],Silent:1b,VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}
+#
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",ExplosionRadius:2b,Fuse:77s,Motion:[0.0d,3.0d,0.0d],id:"minecraft:creeper",ignited:1b,powered:1b}

@@ -1,4 +1,4 @@
 #> asset:mob/0865/data/2.data_set
 #
-# mob_50f65a3aa6de986841c84c67
-data modify storage asset: mob set value {Block:"minecraft:fire",BlockState:{Name:"minecraft:fire",Properties:{age:"0",east:"false",north:"false",south:"false",up:"false",west:"false"}},Data:0b,DropItem:0b,FallDistance:1.0f,FallHurtAmount:10.0f,FallHurtMax:10,HurtEntities:1b,Motion:[0.0d,3.0d,0.0d],Passengers:[{Block:"minecraft:flowing_lava",BlockState:{Name:"minecraft:lava",Properties:{level:"0"}},DropItem:0b,FallDistance:1.0f,FallHurtAmount:10.0f,FallHurtMax:10,HurtEntities:1b,Motion:[0.0d,3.0d,0.0d],Time:1,id:"minecraft:falling_block"}],Time:1,id:"minecraft:falling_block"}
+#
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:23b,ShowParticles:1b},{Amplifier:10b,Duration:200,Id:4b,ShowParticles:0b},{Amplifier:2b,Duration:20,Id:7b,ShowParticles:0b},{Amplifier:10b,Duration:400,Id:17b,ShowParticles:0b},{Amplifier:1b,Duration:160,Id:19b,ShowParticles:0b}],Motion:[-0.1d,1.0d,0.1d],id:"minecraft:arrow",life:1200,pickup:1}

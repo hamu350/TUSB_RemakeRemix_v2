@@ -1,4 +1,4 @@
 #> asset:mob/0891/data/2.data_set
 #
-# mob_40991567170a0465abd2c6e8
-data modify storage asset: mob set value {Age:5980s,Item:{Count:1b,id:"minecraft:white_wool"},Tags:["SystemEntity","TypeChecked"],id:"minecraft:item"}
+#
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",BeamTarget:{X:100,Y:0,Z:0},Rotation:[0.0f,0.0f],ShowBottom:0b,id:"minecraft:end_crystal"}

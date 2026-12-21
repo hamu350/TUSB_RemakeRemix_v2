@@ -33,7 +33,7 @@
     # 名前を表示するか
         # data modify storage asset: mob.CustomNameVisible set value true
     # 死亡時のルートテーブル
-        data modify storage asset: mob.DeathLootTable set value "empty"
+        data modify storage asset: mob.DeathLootTable set value "minecraft:empty"
     # Tags
         # data modify storage asset: mob.Tags set value [example]
     # Team
@@ -128,4 +128,4 @@
     # data modify storage asset: mob.ActiveEffects append value {Id: 1b, Amplifier: 1b, Duration: -1, ShowIcon: 1b,ShowParticles: 1b}
 
 # 死亡時ポーション
-    data modify storage asset: mob.Passengers append value {id: "potion", Item: {id: "minecraft:splash_potion", Count: 1b, tag: {CustomPotionColor: 0, CustomPotionEffects: [{Id: 9b, Amplifier: 0b, Duration: 300},{Id: 17b, Amplifier: 126b, Duration:6000}]}}}
+    data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "potion", Item: {id: "minecraft:splash_potion", Count: 1b, tag: {CustomPotionColor: 0, CustomPotionEffects: [{Id: 9b, Amplifier: 0b, Duration: 300},{Id: 17b, Amplifier: 126b, Duration:6000}]}}}

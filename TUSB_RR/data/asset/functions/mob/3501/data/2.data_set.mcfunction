@@ -129,4 +129,4 @@
     data modify storage asset: mob.ActiveEffects append value {Id: 28b, Amplifier: 0b, Duration: -1, ShowParticles: 0b}
 
 # 演出用AEC、
-    data modify storage asset: mob.Passengers set value [{id:"area_effect_cloud",Duration:100,Particle:"end_rod",Radius:0.1},{id:"potion",Item:{id:"minecraft:splash_potion",Count:1b,tag:{CustomPotionEffects:[{Id:7b,Amplifier:1b,Duration:1},{Id:17b,Amplifier:0b,Duration:100}]}}}]
+    data modify storage asset: mob.Passengers set value [{DeathLootTable:"minecraft:empty",id:"area_effect_cloud",Duration:100,Particle:"end_rod",Radius:0.1},{DeathLootTable:"minecraft:empty",id:"potion",Item:{id:"minecraft:splash_potion",Count:1b,tag:{CustomPotionEffects:[{Id:7b,Amplifier:1b,Duration:1},{Id:17b,Amplifier:0b,Duration:100}]}}}]

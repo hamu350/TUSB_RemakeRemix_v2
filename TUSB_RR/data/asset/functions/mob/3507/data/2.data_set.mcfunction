@@ -10,6 +10,7 @@
 
 ### idを設定
     data modify storage asset: mob.id set value "vex"
+    data modify storage asset: mob.DeathLootTable set value "minecraft:empty"
 
 ### 体力等nbtを設定
     # 体力
@@ -130,10 +131,10 @@
 
 # AEC
     # Star Aura1
-        data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 1 1 0 1"}
+        data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 1 1 0 1"}
     # Star Aura2
-        data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 0 1 1 1"}
+        data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 0 1 1 1"}
     # Star Aura3
-        data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 1 0 1 1"}
+        data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 1 0 1 1"}
     # スターフラグメント
-        data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",Radius: 2.0f,ReapplicationDelay:1,Duration: 32767,Particle: "ash",Effects: [{Id: 16b,Amplifier: 0b,Duration: 10},{Id: 15b,Amplifier: 0b,Duration: 20},{Id: 9b,Amplifier: 0b,Duration: 200}]}
+        data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 2.0f,ReapplicationDelay:1,Duration: 32767,Particle: "ash",Effects: [{Id: 16b,Amplifier: 0b,Duration: 10},{Id: 15b,Amplifier: 0b,Duration: 20},{Id: 9b,Amplifier: 0b,Duration: 200}]}

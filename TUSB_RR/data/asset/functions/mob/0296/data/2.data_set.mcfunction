@@ -1,6 +1,6 @@
 #> asset:mob/0296/data/2.data_set
 #
-# mob_1d30e8fc4d87289d31dbffe1
+#
 
-# チビスライム
-data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Motion:[0.0d,0.5d,0.0d],Passengers:[{AbsorptionAmount:50.0f,Attributes:[{Base:15.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"チビスライム"}',CustomNameVisible:1b,Size:3,id:"minecraft:slime"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}
+# 綿蜘蛛
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",DeathTime:19s,Health:0.0f,Passengers:[{DeathLootTable:"minecraft:empty",Attributes:[{Base:200.0d,Name:"minecraft:generic.max_health"},{Base:0.25d,Name:"minecraft:generic.movement_speed"},{Base:10.0d,Name:"minecraft:generic.attack_damage"},{Base:0.5d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],CustomName:'{"text":"綿蜘蛛"}',Health:60.0f,Passengers:[{DeathLootTable:"minecraft:empty",Block:"minecraft:web",BlockState:{Name:"minecraft:cobweb"},DropItem:0b,FallHurtAmount:30.0f,FallHurtMax:30,HurtEntities:1b,Time:1,id:"minecraft:falling_block"},{DeathLootTable:"minecraft:empty",Item:{Count:1b,id:"minecraft:splash_potion",tag:{CustomPotionEffects:[{Amplifier:4b,Duration:180,Id:2b,ShowParticles:0b},{Amplifier:4b,Duration:180,Id:4b,ShowParticles:0b},{Amplifier:-10b,Duration:180,Id:25b,ShowParticles:1b}]}},id:"minecraft:potion"},{DeathLootTable:"minecraft:empty",CustomName:'{"text":"綿毛"}',Duration:999,Effects:[],Particle:"minecraft:end_rod",Radius:0.05f,RadiusOnUse:0.0f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"}],id:"minecraft:cave_spider"}],Silent:1b,VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

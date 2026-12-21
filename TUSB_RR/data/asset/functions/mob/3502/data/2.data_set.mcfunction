@@ -10,6 +10,7 @@
 
 ### idを設定
     data modify storage asset: mob.id set value "zombie"
+    data modify storage asset: mob.DeathLootTable set value "minecraft:empty"
 
 ### 体力等nbtを設定
     # 体力
@@ -134,6 +135,7 @@
 # コウモリに乗せる
     ### idを設定
         data modify storage asset: mob.id set value "bat"
+        data modify storage asset: mob.DeathLootTable set value "minecraft:empty"
 
     ### 体力等nbtを設定
         # 体力
@@ -232,8 +234,8 @@
     data remove storage asset: angel_eye
 
 # AECを乗せる
-    data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",Radius: 0.2f,ReapplicationDelay:20,Duration: 32767,Tags: ["TypeChecked","RidingRequired"],Particle:"end_rod",Effects: [{Id: 18b,Amplifier: 9b,Duration: 22}]}
-    data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",CustomName:'{"text":"エンジェルオーラ"}',Radius: 3f,Duration: 32767,Tags: ["TypeChecked","RidingRequired"],Particle:"dust 1 1 1 1",Effects: [{Id: 25b,Amplifier: 3b,Duration: 20}, {Id: 10b,Amplifier: 2b,Duration: 40}, {Id: 9b,Amplifier: 2b,Duration: 100}]}
+    data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 0.2f,ReapplicationDelay:20,Duration: 32767,Tags: ["TypeChecked","RidingRequired"],Particle:"end_rod",Effects: [{Id: 18b,Amplifier: 9b,Duration: 22}]}
+    data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",CustomName:'{"text":"エンジェルオーラ"}',Radius: 3f,Duration: 32767,Tags: ["TypeChecked","RidingRequired"],Particle:"dust 1 1 1 1",Effects: [{Id: 25b,Amplifier: 3b,Duration: 20}, {Id: 10b,Amplifier: 2b,Duration: 40}, {Id: 9b,Amplifier: 2b,Duration: 100}]}
 
 # ポーションを乗せる
-    data modify storage asset: mob.Passengers append value {id: "minecraft:potion",Item: {id: "minecraft:splash_potion",Count: 1b,tag: {CustomPotionColor: 16777215,CustomPotionEffects: [{Id: 14b,Amplifier: 0b,Duration: 200}]}}}
+    data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:potion",Item: {id: "minecraft:splash_potion",Count: 1b,tag: {CustomPotionColor: 16777215,CustomPotionEffects: [{Id: 14b,Amplifier: 0b,Duration: 200}]}}}
