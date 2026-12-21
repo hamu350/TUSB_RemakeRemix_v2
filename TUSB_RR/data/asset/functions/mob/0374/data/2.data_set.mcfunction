@@ -1,4 +1,6 @@
 #> asset:mob/0374/data/2.data_set
 #
-# mob_10af90e37bd1b92be02a2cc1
-data modify storage asset: mob set value {Anger:32767s,ArmorItems:[{},{},{},{Count:1b,id:"minecraft:player_head"}],Attributes:[{Base:20.0d,Name:"minecraft:generic.max_health"},{Base:0.0d,Name:"minecraft:generic.knockback_resistance"},{Base:0.7d,Name:"minecraft:generic.movement_speed"}],HandItems:[{Count:1b,id:"minecraft:diamond_sword",tag:{Damage:0,Enchantments:[{id:"minecraft:sharpness",lvl:4s}],RepairCost:1000000000}}],Health:20.0f,id:"minecraft:zombified_piglin",ArmorDropChances:[0.085f,0.085f,0.085f,0.0f],HandDropChances:[0.0f,0.085f]}
+#
+
+# 本を静かに読みたい者
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",ActiveEffects:[{Amplifier:4b,Duration:2000000000,ShowParticles:0b,Id:8b},{Amplifier:4b,Duration:2000000000,ShowParticles:0b,Id:5b}],Anger:32767s,ArmorItems:[{Count:1b,id:"minecraft:leather_boots",tag:{Damage:0,display:{color:65535}}},{Count:1b,id:"minecraft:leather_leggings",tag:{Damage:0,display:{color:65535}}},{Count:1b,id:"minecraft:leather_chestplate",tag:{Damage:0,display:{color:65535}}},{Count:1b,id:"minecraft:crafting_table",tag:{Enchantments:[{id:"minecraft:fire_protection",lvl:5s}]}}],Attributes:[{Base:100.0d,Name:"minecraft:generic.max_health"},{Base:20.0d,Name:"minecraft:generic.attack_damage"}],CustomName:'{"text":"本を静かに読みたい者"}',CustomNameVisible:1b,HandItems:[{Count:1b,id:"minecraft:enchanted_book",tag:{Enchantments:[{id:"minecraft:knockback",lvl:15s}]}}],Health:100.0f,id:"minecraft:zombified_piglin",ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],HandDropChances:[0.0f,0.085f]}

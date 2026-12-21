@@ -1,6 +1,6 @@
 #> asset:mob/0621/data/2.data_set
 #
-# mob_3f9e8771d202caf5cefd0510
+#
 
-# オーロラレイ
-data modify storage asset: mob set value {Age:5930s,Motion:[0.0d,-2.0d,0.0d],Passengers:[{Color:65280,CustomName:'{"text":"オーロラレイ"}',Duration:60,Effects:[],Particle:"minecraft:entity_effect",Radius:0.001f,RadiusOnUse:0.0f,ReapplicationDelay:0,WaitTime:10,id:"minecraft:area_effect_cloud"},{CustomName:'{"text":"オーロラレイ"}',Duration:60,Effects:[],Particle:"minecraft:dust 1 0 0 1",Radius:0.001f,RadiusOnUse:0.0f,ReapplicationDelay:0,WaitTime:2,id:"minecraft:area_effect_cloud"},{CustomName:'{"text":"オーロラレイ"}',Duration:60,Effects:[{Amplifier:20b,Duration:100,Id:7b},{Amplifier:127b,Duration:40,Id:16b},{Amplifier:10b,Duration:20,Id:17b},{Amplifier:10b,Duration:200,Id:18b}],Particle:"minecraft:block minecraft:air",Radius:1.0f,RadiusOnUse:0.0f,ReapplicationDelay:2,WaitTime:10,id:"minecraft:area_effect_cloud"}],Value:0s,id:"minecraft:experience_orb"}
+# 銀羊裘
+data modify storage asset: mob set value {ActiveEffects:[{Ambient:0b,Amplifier:3b,Duration:2147483647,Id:10b,ShowParticles:0b},{Ambient:0b,Amplifier:9b,Duration:2147483647,Id:8b,ShowParticles:0b}],ArmorItems:[{},{},{},{Count:1b,id:"minecraft:stone_button",tag:{Enchantments:[{id:"minecraft:thorns",lvl:10s}]}}],Attributes:[{Base:10.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.movement_speed"}],Color:8b,CustomName:'{"text":"銀羊裘"}',CustomNameVisible:1b,DeathLootTable:"minecraft:empty",id:"minecraft:sheep",ArmorDropChances:[0.085f,0.085f,0.085f,0.0f]}

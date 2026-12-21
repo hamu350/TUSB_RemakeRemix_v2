@@ -127,4 +127,4 @@
         # 効果時間を-1に設定すると無限になる
 
 # AECを乗せる
-    data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",CustomName:'{"text":"横長ステップオーラ"}',Radius: 0.3f,Duration: 32767,ReapplicationDelay: 40,Tags: ["TypeChecked","RidingRequired"],Particle:"instant_effect",Effects: [{Id: 25b,Amplifier: 50b,Duration: 2}, {Id: 1b,Amplifier: 39b,Duration: 10}, {Id: 5b,Amplifier: 7b,Duration: 30}]}
+    data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",CustomName:'{"text":"横長ステップオーラ"}',Radius: 0.3f,Duration: 32767,ReapplicationDelay: 40,Tags: ["TypeChecked","RidingRequired"],Particle:"instant_effect",Effects: [{Id: 25b,Amplifier: 50b,Duration: 2}, {Id: 1b,Amplifier: 39b,Duration: 10}, {Id: 5b,Amplifier: 7b,Duration: 30}]}

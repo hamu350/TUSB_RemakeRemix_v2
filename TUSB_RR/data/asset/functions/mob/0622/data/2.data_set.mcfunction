@@ -1,6 +1,6 @@
 #> asset:mob/0622/data/2.data_set
 #
-# mob_6868bdc69b50ab86299cf651
+#
 
-# オーロラレイ
-data modify storage asset: mob set value {Age:5930s,Motion:[0.0d,-2.0d,0.0d],Passengers:[{Color:16777215,CustomName:'{"text":"オーロラレイ"}',Duration:60,Effects:[],Particle:"minecraft:entity_effect",Radius:0.001f,RadiusOnUse:0.0f,ReapplicationDelay:0,WaitTime:10,id:"minecraft:area_effect_cloud"},{CustomName:'{"text":"オーロラレイ"}',Duration:60,Effects:[],Particle:"minecraft:dust 1 0 0 1",Radius:0.001f,RadiusOnUse:0.0f,ReapplicationDelay:0,WaitTime:2,id:"minecraft:area_effect_cloud"},{CustomName:'{"text":"オーロラレイ"}',Duration:60,Effects:[{Amplifier:20b,Duration:100,Id:7b},{Amplifier:127b,Duration:40,Id:16b},{Amplifier:10b,Duration:20,Id:17b},{Amplifier:10b,Duration:200,Id:18b}],Particle:"minecraft:block minecraft:air",Radius:1.0f,RadiusOnUse:0.0f,ReapplicationDelay:2,WaitTime:10,id:"minecraft:area_effect_cloud"}],Value:0s,id:"minecraft:experience_orb"}
+# バフォメット
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",Age:6000s,Passengers:[{DeathLootTable:"minecraft:empty",ActiveEffects:[{Amplifier:3b,Duration:2147483647,Id:1b,ShowParticles:0b}],Attributes:[{Base:20.0d,Name:"minecraft:generic.max_health"},{Base:0.0d,Name:"minecraft:generic.knockback_resistance"},{Base:0.7d,Name:"minecraft:generic.movement_speed"}],CustomName:'{"text":"バフォメット"}',HandItems:[{Count:1b,id:"minecraft:skeleton_skull",tag:{Enchantments:[{id:"minecraft:thorns",lvl:127s},{id:"minecraft:unbreaking",lvl:9999s}],display:{Lore:['{"text":"5oその骨は憎悪でできている。"}'],Name:'{"text":"4バフォメットの骨"}'}}}],Health:20.0f,Passengers:[{DeathLootTable:"minecraft:empty",Item:{Count:1b,id:"minecraft:splash_potion",tag:{CustomPotionEffects:[{Amplifier:2b,Duration:10,Id:7b,ShowParticles:0b}]}},id:"minecraft:potion"}],id:"minecraft:sheep",HandDropChances:[0.0f,0.085f]}],id:"minecraft:experience_orb"}

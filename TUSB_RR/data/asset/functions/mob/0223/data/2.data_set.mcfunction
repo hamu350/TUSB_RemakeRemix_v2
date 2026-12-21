@@ -1,4 +1,6 @@
 #> asset:mob/0223/data/2.data_set
 #
-# mob_fd6fa043cc97eb1eaa075f8e
-data modify storage asset: mob set value {ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:10b,Duration:100,Id:11b,ShowParticles:0b},{Amplifier:1b,Duration:100,Id:14b,ShowParticles:0b},{Amplifier:0b,Duration:100,Id:20b,ShowParticles:0b}],ExplosionRadius:1b,Fuse:50s,Motion:[1.0d,-1.0d,0.0d],Passengers:[{Block:"minecraft:fire",BlockState:{Name:"minecraft:fire",Properties:{age:"0",east:"false",north:"false",south:"false",up:"false",west:"false"}},DropItem:0b,FallDistance:1.0f,FallHurtMax:10,HurtEntities:1b,Passengers:[{FireworksItem:{id:"minecraft:firework_rocket",tag:{Fireworks:{Explosions:[{Colors:[I;16776960],FadeColors:[I;16711680],Type:0b}],Flight:0b}},Count:1b},Life:3,LifeTime:2,id:"minecraft:firework_rocket"}],Time:1,id:"minecraft:falling_block"}],id:"minecraft:creeper",ignited:1b}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}
+#
+
+# 小匠
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",DeathTime:19s,Health:0.0f,Passengers:[{DeathLootTable:"minecraft:empty",Attributes:[{Base:20.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:0.4d,Name:"minecraft:generic.movement_speed"}],CustomName:'{"text":"小匠"}',CustomNameVisible:1b,ExplosionRadius:1b,Fuse:1s,Health:20.0f,id:"minecraft:creeper",powered:1b}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

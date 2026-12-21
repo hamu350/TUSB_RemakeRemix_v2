@@ -131,27 +131,27 @@
 
 # 子Mobを順に組み立てる間、親のデータを退避する。
 data modify storage asset: angel_summoner set from storage asset: mob
-data modify storage asset: angel_summoner.Passengers set value [{id:"minecraft:spawner_minecart",SpawnCount:1,SpawnRange:16,RequiredPlayerRange:32,MaxNearbyEntities:99,Delay:-1,MinSpawnDelay:800,MaxSpawnDelay:1600,Invulnerable:1b},{id:"minecraft:spawner_minecart",SpawnCount:1,SpawnRange:4,RequiredPlayerRange:16,MaxNearbyEntities:99,Delay:-1,MinSpawnDelay:200,MaxSpawnDelay:800,Invulnerable:1b}]
+data modify storage asset: angel_summoner.Passengers set value [{DeathLootTable:"minecraft:empty",id:"minecraft:spawner_minecart",SpawnCount:1,SpawnRange:16,RequiredPlayerRange:32,MaxNearbyEntities:99,Delay:-1,MinSpawnDelay:800,MaxSpawnDelay:1600,Invulnerable:1b},{DeathLootTable:"minecraft:empty",id:"minecraft:spawner_minecart",SpawnCount:1,SpawnRange:4,RequiredPlayerRange:16,MaxNearbyEntities:99,Delay:-1,MinSpawnDelay:200,MaxSpawnDelay:800,Invulnerable:1b}]
 
 # 参照元の形式に合わせ、死亡直前の村人の乗客として子Mobを出現させる。
 function asset:mob/3502/data/2.data_set
-data modify storage asset: angel_summoner.Passengers[0].SpawnPotentials append value {weight:1,data:{entity:{id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
+data modify storage asset: angel_summoner.Passengers[0].SpawnPotentials append value {weight:1,data:{entity:{DeathLootTable:"minecraft:empty",id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
 data modify storage asset: angel_summoner.Passengers[0].SpawnPotentials[-1].data.entity.Passengers append from storage asset: mob
 
 function asset:mob/3504/data/2.data_set
-data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials append value {weight:4,data:{entity:{id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
+data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials append value {weight:4,data:{entity:{DeathLootTable:"minecraft:empty",id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
 data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials[-1].data.entity.Passengers append from storage asset: mob
 
 function asset:mob/3505/data/2.data_set
-data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials append value {weight:3,data:{entity:{id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
+data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials append value {weight:3,data:{entity:{DeathLootTable:"minecraft:empty",id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
 data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials[-1].data.entity.Passengers append from storage asset: mob
 
 function asset:mob/3506/data/2.data_set
-data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials append value {weight:2,data:{entity:{id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
+data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials append value {weight:2,data:{entity:{DeathLootTable:"minecraft:empty",id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
 data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials[-1].data.entity.Passengers append from storage asset: mob
 
 function asset:mob/3501/data/2.data_set
-data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials append value {weight:1,data:{entity:{id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
+data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials append value {weight:1,data:{entity:{DeathLootTable:"minecraft:empty",id:"minecraft:villager",Health:0.0f,DeathTime:19s}}}
 data modify storage asset: angel_summoner.Passengers[1].SpawnPotentials[-1].data.entity.Passengers append from storage asset: mob
 
 data modify storage asset: mob set from storage asset: angel_summoner

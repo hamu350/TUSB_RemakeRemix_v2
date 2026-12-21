@@ -1,6 +1,6 @@
 #> asset:mob/0620/data/2.data_set
 #
-# mob_e53255fc7c1662f2184363a8
+#
 
-# オーロラオーラ
-data modify storage asset: mob set value {Color:255,CustomName:'{"text":"オーロラオーラ"}',Duration:60,Effects:[],Particle:"minecraft:entity_effect",Passengers:[{CustomName:'{"text":"オーロラオーラ"}',Duration:60,Effects:[],Particle:"minecraft:dust 1 0 0 1",Radius:0.001f,RadiusOnUse:0.0f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"}],Radius:0.001f,RadiusOnUse:0.0f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"}
+# 金羊裘
+data modify storage asset: mob set value {ActiveEffects:[{Ambient:0b,Amplifier:3b,Duration:2147483647,Id:10b,ShowParticles:0b},{Ambient:0b,Amplifier:9b,Duration:2147483647,Id:8b,ShowParticles:0b}],ArmorItems:[{},{},{},{Count:1b,id:"minecraft:stone_button",tag:{Enchantments:[{id:"minecraft:thorns",lvl:10s}]}}],Attributes:[{Base:10.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.movement_speed"}],Color:4b,CustomName:'{"text":"金羊裘"}',CustomNameVisible:1b,DeathLootTable:"minecraft:empty",id:"minecraft:sheep",ArmorDropChances:[0.085f,0.085f,0.085f,0.0f]}

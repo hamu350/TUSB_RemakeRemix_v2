@@ -1,4 +1,4 @@
 #> asset:mob/0790/data/2.data_set
 #
-# mob_a9a9308e915861b8cfdddd2c
-data modify storage asset: mob set value {Fire:99s,Motion:[-4.0d,0.0d,1.0d],damage:5.0d,id:"minecraft:arrow",life:1200s,pickup:1b}
+#
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:29b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:20b,Duration:300,Id:4b,ShowParticles:0b},{Amplifier:4b,Duration:20,Id:7b,ShowParticles:0b},{Amplifier:20b,Duration:600,Id:17b,ShowParticles:0b},{Amplifier:1b,Duration:160,Id:15b,ShowParticles:0b}],Motion:[1.0d,0.3d,-1.0d],id:"minecraft:arrow",life:1200,pickup:1}

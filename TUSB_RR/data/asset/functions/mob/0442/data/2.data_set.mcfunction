@@ -1,4 +1,6 @@
 #> asset:mob/0442/data/2.data_set
 #
-# mob_b047619cd57c04866b0eebfb
-data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{Attributes:[{Base:120.0d,Name:"minecraft:generic.max_health"},{Base:20.0d,Name:"minecraft:generic.attack_damage"}],Health:120.0f,id:"minecraft:blaze"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}
+#
+
+# UFO
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",ActiveEffects:[{Amplifier:0b,Duration:20,Id:14b,ShowParticles:0b}],DeathTime:19s,Health:0.0f,Passengers:[{ActiveEffects:[{Amplifier:127b,Duration:2147483647,Id:24b,ShowParticles:0b},{Amplifier:127b,Duration:2147483647,Id:14b,ShowParticles:0b}],Attributes:[{Base:50.0d,Name:"minecraft:generic.max_health"},{Base:48.0d,Name:"minecraft:generic.follow_range"}],CustomName:'{"text":"UFO"}',DeathLootTable:"minecraft:empty",ExplosionPower:0,Health:50.0f,Silent:1b,id:"minecraft:ghast"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

@@ -1,6 +1,6 @@
 #> asset:mob/0664/data/2.data_set
 #
-# mob_637844af69e97f11921eece4
+#
 
-# メギド
-data modify storage asset: mob set value {Age:5930s,Motion:[-0.4d,0.0d,0.0d],NoGravity:1b,Passengers:[{CustomName:'{"text":"メギド"}',Duration:60,Effects:[],Particle:"minecraft:end_rod",Radius:0.1f,RadiusOnUse:0.0f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"},{CustomName:'{"text":"メギド"}',Duration:60,Effects:[],Particle:"minecraft:firework",Radius:0.001f,RadiusOnUse:0.0f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"},{CustomName:'{"text":"メギド"}',Duration:60,Effects:[],Particle:"minecraft:instant_effect",Radius:0.001f,RadiusOnUse:0.0f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"},{CustomName:'{"text":"メギド"}',Duration:60,Effects:[{Amplifier:3b,Duration:60,Id:7b},{Amplifier:127b,Duration:10,Id:16b},{Amplifier:0b,Duration:20,Id:24b}],Particle:"minecraft:block minecraft:air",Radius:1.5f,RadiusOnUse:0.0f,ReapplicationDelay:2,id:"minecraft:area_effect_cloud"}],Value:0s,id:"minecraft:experience_orb"}
+# ﾗﾝﾀﾞﾑﾑｰﾊﾞｰ
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",DeathTime:19s,Health:0.0f,Passengers:[{DeathLootTable:"minecraft:empty",ActiveEffects:[{Amplifier:127b,Duration:2147483647,Id:14b},{Amplifier:127b,Duration:2147483647,Id:20b}],Attributes:[{Base:5.0d,Name:"minecraft:generic.max_health"}],CustomName:'{"text":"ﾗﾝﾀﾞﾑﾑｰﾊﾞｰ"}',Health:5.0f,Passengers:[{DeathLootTable:"minecraft:empty",Attributes:[{Base:80.0d,Name:"minecraft:generic.max_health"},{Base:0.35d,Name:"minecraft:generic.movement_speed"},{Base:5.0d,Name:"minecraft:generic.attack_damage"},{Base:0.3d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"},{Base:1.0d,Name:"minecraft:zombie.spawn_reinforcements"}],Health:80.0f,IsBaby:1b,id:"minecraft:husk"}],Silent:1b,id:"minecraft:bat"}],Silent:1b,VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}

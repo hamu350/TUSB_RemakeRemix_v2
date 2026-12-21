@@ -1,6 +1,4 @@
 #> asset:mob/0305/data/2.data_set
-#
-# mob_6409994d8d40e2263ce95844
+# SAT+
 
-# ビッグスライム
-data modify storage asset: mob set value {DeathTime:19s,Health:0.0f,Passengers:[{AbsorptionAmount:50.0f,ActiveEffects:[{Amplifier:4b,Duration:2000000000,Id:2b,ShowParticles:0b},{Amplifier:3b,Duration:2147483647,Id:11b,ShowParticles:0b}],Attributes:[{Base:50.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.knockback_resistance"},{Base:32.0d,Name:"minecraft:generic.follow_range"}],CustomName:'{"text":"ビッグスライム"}',Motion:[0.0d,2.5d,0.0d],Size:20,id:"minecraft:slime"}],VillagerData:{level:1,profession:"minecraft:farmer",type:"minecraft:plains"},Xp:0,id:"minecraft:villager"}
+data modify storage asset: mob set value {id:"villager",Health:0f,DeathTime:19s,Passengers:[{id:"cave_spider",DeathLootTable:"usb:events/sat",Tags:[CanSpin],CustomName:'"SAT+"',CustomNameVisible:true,Health:300f,Attributes:[{Name:"minecraft:generic.max_health",Base:300d},{Name:"minecraft:generic.follow_range",Base:32d},{Name:"minecraft:generic.attack_damage",Base:15d},{Name:"minecraft:generic.movement_speed",Base:0.4d},{Name:"minecraft:generic.knockback_resistance",Base:0.5d},{Name:"minecraft:generic.armor",Base:12d}],Passengers:[{id:"guardian",Silent:true,CustomName:'"10式0.3m小銃+"',Health:100f,Attributes:[{Name:"minecraft:generic.max_health",Base:100d},{Name:"minecraft:generic.follow_range",Base:32d},{Name:"minecraft:generic.attack_damage",Base:30d}],ActiveEffects:[{Id:12,Amplifier:0b,Duration:2147483647,ShowParticles:false},{Id:14,Amplifier:0b,Duration:2147483647,ShowParticles:false}]}]}]}

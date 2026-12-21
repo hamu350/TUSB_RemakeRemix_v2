@@ -1,4 +1,4 @@
 #> asset:mob/0935/data/2.data_set
 #
-# mob_e539811e0c68dbb6a7017955
-data modify storage asset: mob set value {Item:{Count:1b,id:"minecraft:lingering_potion",tag:{CustomPotionEffects:[{Amplifier:1b,Duration:32,Id:7b,ShowParticles:1b},{Amplifier:80b,Duration:60,Id:9b,ShowParticles:1b},{Amplifier:1b,Duration:120,Id:15b,ShowParticles:1b},{Amplifier:5b,Duration:200,Id:17b,ShowParticles:1b},{Amplifier:2b,Duration:140,Id:20b,ShowParticles:1b}],Potion:"minecraft:harming"}},Motion:[0.0d,0.5d,-0.3d],Potion:{Count:1b,id:"minecraft:lingering_potion",tag:{CustomPotionEffects:[{Amplifier:1b,Duration:32,Id:7b,ShowParticles:1b},{Amplifier:80b,Duration:60,Id:9b,ShowParticles:1b},{Amplifier:1b,Duration:120,Id:15b,ShowParticles:1b},{Amplifier:5b,Duration:200,Id:17b,ShowParticles:1b},{Amplifier:2b,Duration:140,Id:20b,ShowParticles:1b}],Potion:"minecraft:harming"}},id:"minecraft:potion"}
+#
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",Block:"minecraft:fire",BlockState:{Name:"minecraft:fire",Properties:{age:"0",east:"false",north:"false",south:"false",up:"false",west:"false"}},Data:0b,DropItem:0b,FallHurtAmount:2.0f,FallHurtMax:20,Motion:[-1.7d,0.0d,0.0d],Time:1,id:"minecraft:falling_block"}

@@ -10,6 +10,7 @@
 
 ### idを設定
     data modify storage asset: mob.id set value "endermite"
+    data modify storage asset: mob.DeathLootTable set value "minecraft:empty"
 
 ### 体力等nbtを設定
     # 体力
@@ -129,6 +130,6 @@
 
 # Passengers
     # 騎乗位置をずらす
-        data modify storage asset: mob.Passengers append value {id:"minecraft:item",Age:-32768,PickupDelay:32767,Tags:["RidingRequired"],Item:{id:"minecraft:ender_pearl",Count:1b}}
+        data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id:"minecraft:item",Age:-32768,PickupDelay:32767,Tags:["RidingRequired"],Item:{id:"minecraft:ender_pearl",Count:1b}}
     # スターバグオーラ
-        data modify storage asset: mob.Passengers[0].Passengers append value {id: "minecraft:area_effect_cloud",Radius: 1.5f,ReapplicationDelay: 1,Duration: 32767,Particle: "dust 0.25 0 0.5 1",Tags: ["RidingRequired"],Effects: [{Id: 2b,Amplifier: 9b,Duration: 20},{Id: 18b,Amplifier: 9b,Duration: 20},{Id: 15b,Amplifier: 0b,Duration: 20},{Id: 17b,Amplifier: 126b,Duration: 20},{Id: 7b,Amplifier: 1b,Duration: 1}]}
+        data modify storage asset: mob.Passengers[0].Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 1.5f,ReapplicationDelay: 1,Duration: 32767,Particle: "dust 0.25 0 0.5 1",Tags: ["RidingRequired"],Effects: [{Id: 2b,Amplifier: 9b,Duration: 20},{Id: 18b,Amplifier: 9b,Duration: 20},{Id: 15b,Amplifier: 0b,Duration: 20},{Id: 17b,Amplifier: 126b,Duration: 20},{Id: 7b,Amplifier: 1b,Duration: 1}]}

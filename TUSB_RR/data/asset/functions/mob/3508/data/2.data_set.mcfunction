@@ -10,6 +10,7 @@
 
 ### idを設定
     data modify storage asset: mob.id set value "vex"
+    data modify storage asset: mob.DeathLootTable set value "minecraft:empty"
 
 ### 体力等nbtを設定
     # 体力
@@ -129,7 +130,7 @@
 
 # guardian
     # 追加
-        data modify storage asset: mob.Passengers append value {id: "guardian"}
+        data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "guardian"}
     # nbt
         # Health
             data modify storage asset: mob.Passengers[0].Health set value 200
@@ -140,7 +141,7 @@
         # Silent
             data modify storage asset: mob.Passengers[0].Silent set value true
         # loot_table
-            data modify storage asset: mob.Passengers[0].DeathLootTable set value "empty"
+            data modify storage asset: mob.Passengers[0].DeathLootTable set value "minecraft:empty"
         # invisibility
             data modify storage asset: mob.Passengers[0].ActiveEffects append value {Id: 14b, Amplifier: 127b, Duration: -1, ShowParticles: 0b}
     # Attributes
@@ -151,8 +152,8 @@
 
 # AEC
     # Star Aura1をガーディアンより前に乗せる
-        data modify storage asset: mob.Passengers prepend value {id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 0.5 0.5 0 1"}
+        data modify storage asset: mob.Passengers prepend value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 0.5 0.5 0 1"}
     # Star Aura2
-        data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 0 0.5 0.5 1"}
+        data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 0 0.5 0.5 1"}
     # Star Aura3
-        data modify storage asset: mob.Passengers append value {id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 0.5 0 0.5 1"}
+        data modify storage asset: mob.Passengers append value {DeathLootTable:"minecraft:empty",id: "minecraft:area_effect_cloud",Radius: 0.1f,Duration: 32767,Particle:"dust 0.5 0 0.5 1"}

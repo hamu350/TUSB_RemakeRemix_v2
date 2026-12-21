@@ -1,4 +1,6 @@
 #> asset:mob/0708/data/2.data_set
 #
-# mob_18581991a8b526b0534c857d
-data modify storage asset: mob set value {CustomPotionEffects:[{Amplifier:-128b,Duration:0,Id:25b,ShowParticles:1b},{Amplifier:127b,Duration:0,Id:13b,ShowParticles:1b},{Amplifier:15b,Duration:300,Id:4b,ShowParticles:0b},{Amplifier:3b,Duration:20,Id:7b,ShowParticles:0b},{Amplifier:15b,Duration:600,Id:17b,ShowParticles:0b},{Amplifier:127b,Duration:0,Id:12b,ShowParticles:0b}],Motion:[0.3d,0.5d,0.0d],id:"minecraft:arrow",life:1200,pickup:1}
+#
+
+# ムーブオーラ04
+data modify storage asset: mob set value {DeathLootTable:"minecraft:empty",CustomName:'{"text":"ムーブオーラ04"}',Duration:20,Effects:[{Amplifier:20b,Duration:10,Id:1b},{Amplifier:2b,Duration:10,Id:25b}],Particle:"minecraft:item minecraft:yellow_stained_glass_pane",Radius:1.5f,RadiusOnUse:0.0f,ReapplicationDelay:0,id:"minecraft:area_effect_cloud"}
