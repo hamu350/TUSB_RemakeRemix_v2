@@ -40,4 +40,4 @@ DebugId:
 4:mamorukun
 350:hamu
 
-/data modify storage debug:set_cart_spawner _ set value {DebugId:350,data:{SpawnMob:{AssetId:},Delay:{Delay:1,Min:100,Max:700},Count:1,Range:4,ReqRange:16,Display:""}}
+/data modify storage debug:set_cart_spawner _ set value {DebugId:350,data:{Delay:{Delay:1,Min:100,Max:700},Count:1,Range:4,ReqRange:16,Display:"",Aura:false,Once:false,SpawnMob:{AssetId:}}}
