@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:water_bucket",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Name:'[{\"text\":\"水遁：水流弾の術\",\"color\":\"blue\",\"italic\":false}]'},Enchantments:[{id:\"minecraft:aqua_affinity\",lvl:8s}]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

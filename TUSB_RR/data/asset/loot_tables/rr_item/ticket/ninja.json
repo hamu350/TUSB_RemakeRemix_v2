@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:paper",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{villager_summon: 101, display: {Lore: ['{\"text\":\"旧交易島に同一の村人が召喚されます。\",\"italic\":false}'], Name: '[{\"text\":\"トリヒキ・ニンジャ\",\"color\":\"dark_gray\",\"italic\":false},{\"text\":\" 招集券\",\"color\":\"yellow\",\"italic\":false}]'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
