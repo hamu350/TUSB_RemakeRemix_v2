@@ -1,7 +1,5 @@
 #> mob_manager:delete/slimey/
 # スライム系専用削除処理
-
-
 ### サイズ変更
 data modify entity @s[type=slime,name=!"_"] Size set value 0
 data modify entity @s[type=magma_cube,name=!"_"] Size set value 1

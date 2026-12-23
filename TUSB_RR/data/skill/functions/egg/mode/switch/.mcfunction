@@ -1,7 +1,5 @@
 #> skill:egg/mode/switch/
 # スキルエッグのモードを使った時
-
-
 ## 1 -> 1
 execute if score @s ModeState matches 1.. run function skill:egg/mode/switch/a
 ## ..0 -> 3

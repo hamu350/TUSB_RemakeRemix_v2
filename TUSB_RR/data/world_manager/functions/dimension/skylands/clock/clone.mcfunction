@@ -1,7 +1,5 @@
 #> world_manager:dimension/skylands/clock/clone
 # 時計島変身
-
-
 ### チャンク読み込み
 execute positioned 35 0 6 positioned ~00 ~ ~00 run function core:load_chunk
 execute positioned 35 0 6 positioned ~24 ~ ~00 run function core:load_chunk

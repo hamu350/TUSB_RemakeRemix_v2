@@ -1,7 +1,5 @@
 #> skill:job/summoner/magic_block/check
 # 魔法のブロックのチェック
-
-
 ### 先にタイマーを更新
 tp @s ~ ~ ~ ~ ~-0.1
 

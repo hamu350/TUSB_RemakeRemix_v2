@@ -1,7 +1,5 @@
 #> skill:job/archer/wild_cooking/
 # ワイルドクッキング発動(303X)
-
-
 ### 料理をしたフラグをリセット
 data modify storage tusb_remake: cooked_state set value "none"
 function skill:job/archer/wild_cooking/porkchop

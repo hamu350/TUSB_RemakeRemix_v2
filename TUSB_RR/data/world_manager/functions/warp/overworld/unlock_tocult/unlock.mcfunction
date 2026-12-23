@@ -1,7 +1,5 @@
 #> world_manager:warp/overworld/unlock_tocult/unlock
 # トカルトコルデ入り口のゲートを開放する
-
-
 ### 解除の音
 playsound minecraft:block.glass.break master @a 203 300 -20 1 1 1
 ### 氷とバリアを解かす

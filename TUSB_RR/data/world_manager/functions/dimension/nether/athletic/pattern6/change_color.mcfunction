@@ -1,7 +1,5 @@
 #> world_manager:dimension/nether/athletic/pattern6/change_color
 # パターン６
-
-
 execute unless data storage tusb_remake: pattern6.color run data modify storage tusb_remake: pattern6.color set value 6
 ### カウントアップ
 execute store result storage tusb_remake: pattern6.color int -1 store result storage tusb_remake: pattern6{color:7}.color int -0.15 run data get storage tusb_remake: pattern6.color -1.0000000001

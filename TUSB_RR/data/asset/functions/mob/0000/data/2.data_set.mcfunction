@@ -116,8 +116,6 @@
     data modify storage asset: mob.ActiveEffects append value {Id:5,Amplifier:4,Duration:600,ShowParticles:0b}
     # 又は
     # data modify storage asset: mob.ActiveEffects set value [{Id:0,Amplifier:1,Duration:600,ShowParticles:0b},{Id:5,Amplifier:4,Duration:600,ShowParticles:0b}]
-
-
 ### Passengers
     # mobデータを避難
         data modify storage _: _ set from storage asset: mob

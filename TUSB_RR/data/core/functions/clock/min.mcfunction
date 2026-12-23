@@ -1,7 +1,5 @@
 #> core:clock/min
 # １分毎に実行したいもの
-
-
 # 牧師さんからヒントを聞くフラグ
     scoreboard players set @a PastorFlag 0
 

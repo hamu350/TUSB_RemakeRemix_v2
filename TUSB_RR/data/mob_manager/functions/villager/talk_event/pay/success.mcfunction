@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/pay/success
 # エメラルドの支払いできたとき
-
-
 execute if score _ TUSB matches 2048.. run clear @s minecraft:emerald 2048
 execute if score _ TUSB matches 2048.. run scoreboard players remove _ TUSB 2048
 

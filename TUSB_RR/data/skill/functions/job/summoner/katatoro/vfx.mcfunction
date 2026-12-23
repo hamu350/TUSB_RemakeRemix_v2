@@ -1,4 +1,4 @@
-#> skill:job/summoner/katatoro/otomitame
+#> skill:job/summoner/katatoro/vfx
 
 execute at @e[type=#lib:mob,distance=..15,tag=!FinalPoint,limit=1,sort=nearest] run playsound entity.lightning_bolt.impact master @a[distance=..30] ~ ~ ~ 1 0 0
 execute at @e[type=#lib:mob,distance=..15,tag=!FinalPoint,limit=1,sort=nearest] run playsound item.totem.use master @a[distance=..30] ~ ~ ~ 0.05 2 0

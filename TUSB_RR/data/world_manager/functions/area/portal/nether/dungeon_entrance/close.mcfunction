@@ -1,7 +1,5 @@
 #> world_manager:area/portal/nether/dungeon_entrance/close
 # 煉獄 入り口のワープ閉じる
-
-
 # クリスタルのmin.min 12 15 -76
 # 看板 -101 116 -343 rot14
 

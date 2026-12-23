@@ -1,7 +1,5 @@
 #> player_manager:mp/reset_display
 # 右側のMP表示のリセット
-
-
 ### 今ワールドにいるプレイヤーのMPは保存
 execute as @a run scoreboard players operation @s TUSB = @s MP
 ### 全てのMPをリセット

@@ -1,7 +1,5 @@
 #> player_manager:block_interact/pressing
 # 感圧板を押しているとき
-
-
 ### もうスキル表示の感圧版を押してないなら
 execute if entity @s[advancements={player_manager:block_interact/press={skill_settings_show_current=true}}] if predicate world_manager:area/cloudia positioned -2733 88 -383 align xyz unless entity @s[dz=1] run advancement revoke @s only player_manager:block_interact/press skill_settings_show_current
 

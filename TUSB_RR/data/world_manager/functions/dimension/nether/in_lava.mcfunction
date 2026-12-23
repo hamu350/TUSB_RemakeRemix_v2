@@ -9,3 +9,4 @@ playsound minecraft:entity.warden.heartbeat player @a[distance=..4] ~ ~ ~ 0.8 2 
 # ダメージ
 data modify storage score_damage: Argument set value {Damage:20,EPF:0,BypassArmor:true,BypassResistance:true,Type:"None",DisableParticle:true}
 function score_damage:api/attack
+data remove storage score_damage: Argument

@@ -1,7 +1,5 @@
 #> skill:job/black_mage/enaspir/
 # エンアスピル付与(304X)
-
-
 playsound minecraft:entity.experience_orb.pickup master @a[distance=..24] ~ ~ ~ 1.5 0.5 0
 
 ### リメイク：味方にもかかるようにする、敵の種類によらず効果発動

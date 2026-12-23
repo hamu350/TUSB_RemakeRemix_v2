@@ -1,7 +1,5 @@
 #> player_manager:custom_item/armor_stand/sign_stand
 # 看板との会話処理
-
-
 # 謎
 # tag @s[distance=0..,tag=OverOnly] remove OverOnly
 # data merge entity @s[tag=OverOnly] {Health:0f}

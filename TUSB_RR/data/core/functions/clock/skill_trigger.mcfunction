@@ -1,7 +1,5 @@
 #> core:clock/skill_trigger
 #
-
-
 ### 雪玉
 execute as @a[scores={UseSnowball=1..}] at @s run function skill:trigger/snowball/
 

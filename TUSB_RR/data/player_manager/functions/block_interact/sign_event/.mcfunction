@@ -1,7 +1,5 @@
 #> player_manager:block_interact/sign_event/
 # 看板との会話処理
-
-
 ## ハローワーク
 execute if entity @s[advancements={player_manager:block_interact/sign_event={hello_work_how_to=true}}] run function player_manager:block_interact/sign_event/hello_work/how_to
 execute if entity @s[advancements={player_manager:block_interact/sign_event={hello_work_knight=true}}] run function player_manager:block_interact/sign_event/hello_work/knight
@@ -79,6 +77,4 @@ execute if entity @s[advancements={player_manager:block_interact/sign_event={gam
 
 # game_master帰還
 execute if entity @s[advancements={player_manager:block_interact/sign_event={game_master_extla=true}}] run function player_manager:block_interact/sign_event/game_master/extla
-
-
 advancement revoke @s only player_manager:block_interact/sign_event

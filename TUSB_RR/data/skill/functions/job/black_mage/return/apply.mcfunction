@@ -1,7 +1,5 @@
 #> skill:job/black_mage/return/apply
 # ルーラを範囲でかける
-
-
 ### メッセージ
 tellraw @a {"translate":"%1$sにルーラの効果がかかった。","color":"green","with":[{"selector":"@a[distance=..10,tag=!Spectator,scores={Job=1..}]"}]}
 

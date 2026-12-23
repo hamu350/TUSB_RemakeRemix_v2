@@ -1,7 +1,5 @@
 #> skill:set_display/learn/
 # スキル習得
-
-
 execute if entity @s[scores={Job=1}] run function skill:set_display/learn/knight
 execute if entity @s[scores={Job=2}] run function skill:set_display/learn/ninja
 execute if entity @s[scores={Job=3}] run function skill:set_display/learn/archer

@@ -11,3 +11,4 @@
 # damage
     data modify storage score_damage: Argument set value {Damage:200.00,DamageType:"Projectile"}
     execute as @a at @e[limit=1,tag=GM] if entity @s[distance=..10] run function score_damage:api/attack
+data remove storage score_damage: Argument

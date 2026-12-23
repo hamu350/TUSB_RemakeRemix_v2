@@ -1,7 +1,5 @@
 #> skill:check_mp/sneak
 #
-
-
 scoreboard players set _ TUSB 3
 execute if score @s ActivatedSkill matches 1000..1009 run scoreboard players operation @s MPConsumption *= _ TUSB
 execute if score @s ActivatedSkill matches 1020..1029 run scoreboard players operation @s MPConsumption *= _ TUSB

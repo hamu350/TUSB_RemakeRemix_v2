@@ -1,6 +1,4 @@
 #> player_manager:custom_item/armor_stand/tent/tint/autumn
-
-
 ### 秋
 data merge block ~ ~ ~ {Text4:'{"clickEvent":{"action":"run_command","value":"/function player_manager:custom_item/armor_stand/tent/tint/winter"},"text":"§l=-=-=-=-="}'}
 data merge block ~ ~ ~ {Text3:'{"clickEvent":{"action":"run_command","value":""},"text":"§l=-=§6§l秋§0§l=-="}'}

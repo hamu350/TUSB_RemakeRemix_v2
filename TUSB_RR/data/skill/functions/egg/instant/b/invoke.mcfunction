@@ -1,7 +1,5 @@
 #> skill:egg/instant/b/invoke
 # サファイアスキル発動
-
-
 scoreboard players operation @s ActivatedSkill = @s InstantSkillB
 scoreboard players operation @s MPConsumption = @s InstantCostB
 

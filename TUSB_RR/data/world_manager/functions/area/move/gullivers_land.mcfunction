@@ -1,7 +1,5 @@
 #> world_manager:area/move/gullivers_land
 # ガリバーランドに移動したときの演出
-
-
 execute at @s run playsound minecraft:entity.firework_rocket.twinkle_far master @s ~ ~ ~ 4 0.5 0
 title @s subtitle {"text":"= Gulliver's Land =","italic":true,"color":"gold"}
 title @s title {"text":"ガリバーランド","color":"yellow","bold":true,"underlined":true}

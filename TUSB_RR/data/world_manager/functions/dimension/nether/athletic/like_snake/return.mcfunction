@@ -1,7 +1,5 @@
 #> world_manager:dimension/nether/athletic/like_snake/return
 # ライクスネーク上に戻る
-
-
 ### 
 tp @s -376 89.0 1089 -45 10
 effect give @s minecraft:instant_health 1 10

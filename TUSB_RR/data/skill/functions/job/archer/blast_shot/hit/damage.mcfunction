@@ -25,3 +25,4 @@ data modify entity @s Motion set from storage tusb_remake: blast_point
 
 ### ダメージを入れる
 function score_damage:api/attack
+data remove storage score_damage: Argument

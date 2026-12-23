@@ -1,7 +1,5 @@
 #> skill:job/archer/ghast_cannon/apply/arrow
 ### 矢をガストキャノンにする
-
-
 ### ガストキャノンのレベルを追加
 scoreboard players operation @s ProjectileSkill = _ ActivatedSkill
 

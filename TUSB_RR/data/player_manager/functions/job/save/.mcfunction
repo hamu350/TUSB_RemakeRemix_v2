@@ -1,7 +1,5 @@
 #> player_manager:job/save/
 # 職業のデータをセーブする
-
-
 ### 現在の職業のレベルと必要経験値をセーブデータとする
 data modify storage tusb_remake: SaveData set value {Level:0,ExpToLevel:0}
 execute store result storage tusb_remake: SaveData.Level int 1 run scoreboard players get @s Level

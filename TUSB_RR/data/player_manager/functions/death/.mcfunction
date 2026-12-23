@@ -1,7 +1,5 @@
 #> player_manager:death/
 # プレイヤーが死んだときの処理
-
-
 ### 満腹度を記録する
 scoreboard players operation @s Hunger = @s Food
 

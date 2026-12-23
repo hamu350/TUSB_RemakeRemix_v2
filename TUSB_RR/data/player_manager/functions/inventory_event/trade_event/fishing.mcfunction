@@ -1,7 +1,5 @@
 #> player_manager:inventory_event/trade_event/fishing
 # 釣りチケットの時
-
-
 ### 釣りのためのエフェクトを３分かける
 effect give @s minecraft:unluck 180 20
 ### 何か釣れるよメッセージ

@@ -1,7 +1,5 @@
 #> world_manager:dimension/nether/athletic/speed_run/start
 # スピードラン開始
-
-
 ### スタート
 ## 前の段階の
 execute as 0-0-4-0-4 at @s if block ~ ~ ~ minecraft:glass run fill -535 ~ ~ -495 ~1 ~41 minecraft:air

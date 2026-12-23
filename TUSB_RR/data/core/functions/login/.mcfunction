@@ -1,7 +1,5 @@
 #> core:login/
 # ログイン時に毎回する処理
-
-
 ### サーバープロパティ間違ってる時のために、難易度ハードにする
 difficulty hard
 
@@ -15,8 +13,6 @@ scoreboard players reset @s LeaveGame
 
 ###難易度調整
 function core:set_difficulty/
-
-
 ## TODO
 # setblock -2722 90 -393 minecraft:oak_wall_sign[facing=south,waterlogged=false]{Color:"black",GlowingText:0b,Text1:'{"bold":true,"color":"gold","clickEvent":{"action":"run_command","value":"/function player_manager:mp/reset_display"},"text":"=注意="}',Text2:'{"bold":true,"color":"gold","text":"MP表示を整理します"}',Text3:'{"bold":true,"color":"gold","text":"非ﾛｸﾞｲﾝﾌﾟﾚｲﾔｰのMPは"}',Text4:'{"bold":true,"color":"gold","text":"はリセットされます"}'}
 

@@ -1,7 +1,5 @@
 #> skill:job/summoner/fill/cast
 # フィール発動
-
-
 playsound entity.bat.takeoff master @a[distance=..32] ~ ~ ~ 2 0.6 0
 particle minecraft:wax_off ~ ~ ~ 2 0 2 0 60 force
 

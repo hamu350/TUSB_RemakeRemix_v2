@@ -1,7 +1,5 @@
 #> skill:job/archer/wild_cooking/result/good
 # ワイルドクッキング発動(303X)
-
-
 playsound minecraft:entity.zombie.infect master @a[distance=..16] ~ ~ ~ 1 1.6 0
 particle minecraft:happy_villager ~ ~1 ~ 0.5 0.5 0.5 0 30 force
 

@@ -1,7 +1,5 @@
 #> skill:change/summoner
 # 召喚士のスキルのレベルチェック
-
-
 ### 忍者なので、忍者のものをコピーしてくる
 data modify storage tusb_remake: change_skill_table set value {}
 data modify storage tusb_remake: change_skill_table set from storage tusb_remake: skill_table.summoner

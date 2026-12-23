@@ -1,7 +1,5 @@
 #> player_manager:effect/invisible/
 # 透明化がかかっている場合、それに応じて特殊効果をかける
-
-
 ### エーテル
 execute if entity @s[nbt={ActiveEffects:[{Id:14,Amplifier:1b}]}] run function player_manager:effect/invisible/ether/1
 execute if entity @s[nbt={ActiveEffects:[{Id:14,Amplifier:2b}]}] run function player_manager:effect/invisible/ether/2

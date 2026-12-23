@@ -1,7 +1,5 @@
 #> world_manager:event/rank/cause
 # イベント発生
-
-
 ### 嫌な予感が発生するプレイヤーを設定する
 tag @a add CauseEvent
 ### お祈り表示させる

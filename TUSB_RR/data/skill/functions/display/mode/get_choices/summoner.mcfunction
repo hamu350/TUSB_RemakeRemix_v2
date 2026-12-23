@@ -1,7 +1,5 @@
 #> skill:display/mode/get_choices/summoner
 ## モードスキルのテーブルを取得
-
-
 data modify storage tusb_remake: skill_choices set value []
 data modify storage tusb_remake: skill_choices append from storage tusb_remake: skill_table.summoner.20
 data modify storage tusb_remake: skill_choices append from storage tusb_remake: skill_table.summoner.21

@@ -1,7 +1,5 @@
 #> skill:set_display/learn/black_mage
 # スキル習得
-
-
 scoreboard players set @s[scores={Level=1}] ShowSkill 5200
 scoreboard players set @s[scores={Level=3}] ShowSkill 5000
 scoreboard players set @s[scores={Level=5}] ShowSkill 5210

@@ -1,7 +1,5 @@
 #> mob_manager:gimmic/skill/red_rider/summon
 # レッドライダーのスキル
-
-
 me は死兵召喚を唱えた！
 
 # 乱数を生成 x4

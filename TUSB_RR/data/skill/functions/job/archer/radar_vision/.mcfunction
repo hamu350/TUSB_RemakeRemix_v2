@@ -1,7 +1,5 @@
 #> skill:job/archer/radar_vision/
 # レーダーヴィジョン発動(305X)
-
-
 ### レーダーヴィジョン状態であることを設定
 tag @s remove Spectator
 tag @s add RadarVision

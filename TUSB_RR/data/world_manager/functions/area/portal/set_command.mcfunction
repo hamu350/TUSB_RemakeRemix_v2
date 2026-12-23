@@ -1,7 +1,5 @@
 #> world_manager:area/portal/set_command
 # ワープクリスタルを開くコマブロを設置
-
-
 ### チャンクを読み込み
 function core:load_chunk
 ### コマブロ設置

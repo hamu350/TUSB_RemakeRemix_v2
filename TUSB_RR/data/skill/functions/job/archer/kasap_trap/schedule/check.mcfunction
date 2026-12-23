@@ -1,7 +1,5 @@
 #> skill:job/archer/kasap_trap/schedule/check
 ### ルカナントラップの効果判定
-
-
 # 変更点: 半径5mから3mへ、それに伴いパーティクルの位置を変更
 
 # デフォ1-1-1-1-3-3-3-3-5-5-5-5
@@ -21,8 +19,6 @@ execute rotated as 0-0-1-0-1 rotated ~ ~ positioned ^ ^ ^3 run particle minecraf
 execute rotated as 0-0-1-0-1 rotated ~90 ~ positioned ^ ^ ^3 run particle minecraft:smoke ~ ~ ~ 0 0 0 0 1 force
 execute rotated as 0-0-1-0-1 rotated ~180 ~ positioned ^ ^ ^3 run particle minecraft:smoke ~ ~ ~ 0 0 0 0 1 force
 execute rotated as 0-0-1-0-1 rotated ~270 ~ positioned ^ ^ ^3 run particle minecraft:smoke ~ ~ ~ 0 0 0 0 1 force
-
-
 scoreboard players operation _ KasapLevel = @s KasapLevel
 execute as @e[distance=..3,type=#lib:mob,tag=Enemy,tag=!InKasap,sort=random,limit=3] run function skill:job/archer/kasap_trap/schedule/apply
 

@@ -1,7 +1,5 @@
 #> mob_manager:entity/check_kasap
 # ルカナンのかかった敵の判定
-
-
 ## ルカナン中のエンティティのストレージ
 function #oh_my_dat:please
 
@@ -19,6 +17,7 @@ data modify storage score_damage: Argument set value {Damage:0.00d,EPF:0,DamageT
 execute store result storage score_damage: Argument.Damage double 0.01 run scoreboard players get _ TUSB
 ### 受けたダメージが０以上なら、追加でダメージを与える
 execute if score _ TUSB matches 1.. run function score_damage:api/attack
+data remove storage score_damage: Argument
 
 ### HPを記録
 data modify storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB.Health set from entity @s Health

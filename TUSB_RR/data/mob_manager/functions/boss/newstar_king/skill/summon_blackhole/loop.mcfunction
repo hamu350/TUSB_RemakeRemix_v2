@@ -1,6 +1,4 @@
 #> mob_manager:boss/newstar_king/skill/summon_blackhole/loop
-
-
 # 作動した後ループする場所
 
 # schedule joinしてるから色々おかしなってる?

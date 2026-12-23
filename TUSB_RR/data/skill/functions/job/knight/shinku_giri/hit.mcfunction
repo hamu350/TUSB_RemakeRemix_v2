@@ -9,3 +9,4 @@ execute if score @s PotentialSkill matches 1220 run data modify storage score_da
 execute if score @s PotentialSkill matches 1221 run data modify storage score_damage: Argument set value {Damage:100.00,DamageType:"Projectile"}
 execute if score @s PotentialSkill matches 1222..1229 run data modify storage score_damage: Argument set value {Damage:150.00,DamageType:"Projectile"}
 function score_damage:api/attack
+data remove storage score_damage: Argument

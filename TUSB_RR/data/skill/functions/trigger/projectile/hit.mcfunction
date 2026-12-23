@@ -1,7 +1,5 @@
 #> skill:trigger/projectile/hit
 # 飛んでるのが当たった敵
-
-
 #真空斬りHIT処理
 execute if score @s PotentialSkill matches 1220..1229 run function skill:job/knight/shinku_giri/hit
 #手裏剣HIT処理
@@ -11,7 +9,7 @@ execute unless entity @s[team=Boss] if score @s PotentialSkill matches 2230..223
 #チェインアローHIT処理
 execute if score @s PotentialSkill matches 10000..99999 run function skill:job/archer/chain_arrow/hit/
 execute if score @s PotentialSkill matches 100000.. run function skill:job/archer/madan/hit/
-execute if score @s PotentialSkill matches 3280..3289 run function skill:job/archer/e_su/hit/
+execute if score @s PotentialSkill matches 3280..3289 run function skill:job/archer/ace/hit/
 #ブラストショットHIT処理
 execute if score @s PotentialSkill matches 3230..3239 run function skill:job/archer/blast_shot/hit/
 #ガストキャノンHIT処理

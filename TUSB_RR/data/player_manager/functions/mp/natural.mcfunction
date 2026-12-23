@@ -1,7 +1,5 @@
 #> player_manager:mp/natural
 # MPの自然回復処理
-
-
 ### 最大MPじゃなかったら、次の回復のタイマーをセット
 execute if score @s MP < @s MPMax run scoreboard players operation @s CoolTickCounter = @s CoolTickSpan
 ### MP回復

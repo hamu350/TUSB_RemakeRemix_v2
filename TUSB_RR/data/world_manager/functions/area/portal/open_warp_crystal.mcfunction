@@ -1,7 +1,5 @@
 #> world_manager:area/portal/open_warp_crystal
 ## ワープクリスタルを開く
-
-
 ## 地下世界
 ### キノコの山へのワープクリスタルを開くコマブロ
 execute in minecraft:overworld positioned 1050 5 41 if block ~ ~ ~ minecraft:command_block{powered:true} run function world_manager:area/portal/underworld/hill/open

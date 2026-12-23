@@ -1,7 +1,5 @@
 #> skill:job/archer/wild_cooking/result/strange
 # ワイルドクッキング発動(303X)
-
-
 playsound minecraft:entity.zombie.destroy_egg master @a[distance=..16] ~ ~ ~ 1 1.6 0
 particle minecraft:crit ~ ~1 ~ 0.5 0.5 0.5 0 30 force
 

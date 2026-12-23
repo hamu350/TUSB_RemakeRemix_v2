@@ -1,7 +1,5 @@
 #> world_manager:dimension/purgatory/boss/attack_chance
 # ネザーボスもアタックチャーンス！！！
-
-
 ## ボスのカウントをリセットするよ！
 ## 1 -> ............................. ->  46
 execute store result storage tusb_remake: nether_boss_count int 1 if entity @e[tag=NetherBossSpawner,name="§c⬛"]

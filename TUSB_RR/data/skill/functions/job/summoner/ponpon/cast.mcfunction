@@ -1,6 +1,4 @@
 #> skill:job/summoner/ponpon/cast
 # ぽんぽんを詠唱(623X)
-
-
 playsound entity.experience_orb.pickup master @a[distance=..16] ~ ~ ~ 1 1.6 0
 execute as @e[distance=..15,type=!player,team=FriendlyTeam] at @s run function skill:job/summoner/ponpon/apply

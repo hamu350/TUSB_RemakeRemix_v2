@@ -1,7 +1,5 @@
 #> mob_manager:gimmic/skill/shinen/
 # 深淵様のスキル
-
-
 execute if score @s MobCastTime matches 0..4 run function mob_manager:gimmic/skill/shinen/teleport
 execute if score @s MobCastTime matches 5..7 run function mob_manager:gimmic/skill/shinen/pollute
 execute if score @s MobCastTime matches 8..10 run function mob_manager:gimmic/skill/shinen/abyss_seduce/

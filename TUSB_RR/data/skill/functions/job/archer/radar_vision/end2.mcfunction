@@ -1,7 +1,5 @@
 #> skill:job/archer/radar_vision/end2
 # レーダーヴィジョン発動(305X)
-
-
 ### ライブラリぱわーーーーーーーー！！！！！！
 function #oh_my_dat:please
 data modify storage anywhere: at set from storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB.RadarVision

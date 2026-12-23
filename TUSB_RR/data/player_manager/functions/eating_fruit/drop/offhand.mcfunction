@@ -1,7 +1,5 @@
 #> player_manager:eating_fruit/drop/offhand
 # 左手のアイテムを減らすよ
-
-
 data modify storage tusb_remake: item set from entity @s Inventory[{Slot:-106b}]
 item replace entity @s weapon.offhand with minecraft:air
 ### 数を１つ減らす

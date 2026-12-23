@@ -1,7 +1,5 @@
 #> player_manager:sleep/
 # 寝た時の効果
-
-
 effect give @s[gamemode=adventure] minecraft:instant_damage 1 0 true
 tellraw @s[gamemode=adventure] {"text":"痛っ！ここで寝るのは危ないようだ。","color":"yellow"}
 

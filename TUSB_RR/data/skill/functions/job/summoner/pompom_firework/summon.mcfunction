@@ -1,7 +1,5 @@
 #> skill:job/summoner/pompom_firework/summon
 # ぽむぽむ花火発動
-
-
 execute unless entity @s[y_rotation=-175.0..175.0] rotated ~ 0 positioned ^ ^ ^ run summon minecraft:firework_rocket ~ ~ ~ {Life:0,LifeTime:0,Silent:true,ShotAtAngle:true,Tags:[PomPom,SystemEntity,TypeChecked],FireworksItem:{id:"minecraft:firework_rocket",Count:1,tag:{Fireworks:{Explosions:[{Type:4b,Flicker:true,Trail:false,Colors:[I;3487029,14973650,3386173,3228837],FadeColors:[I;16752934]}]}}},Motion:[1.2246467991473532e-16d,0.3d,-1.0d]}
 execute if entity @s[y_rotation=-175.0..-165.0] rotated ~ 0 positioned ^ ^ ^ run summon minecraft:firework_rocket ~ ~ ~ {Life:0,LifeTime:0,Silent:true,ShotAtAngle:true,Tags:[PomPom,SystemEntity,TypeChecked],FireworksItem:{id:"minecraft:firework_rocket",Count:1,tag:{Fireworks:{Explosions:[{Type:4b,Flicker:true,Trail:false,Colors:[I;3487029,14973650,3386173,3228837],FadeColors:[I;16752934]}]}}},Motion:[0.17364817766693028d,0.3d,-0.984807753012208d]}
 execute if entity @s[y_rotation=-165.0..-155.0] rotated ~ 0 positioned ^ ^ ^ run summon minecraft:firework_rocket ~ ~ ~ {Life:0,LifeTime:0,Silent:true,ShotAtAngle:true,Tags:[PomPom,SystemEntity,TypeChecked],FireworksItem:{id:"minecraft:firework_rocket",Count:1,tag:{Fireworks:{Explosions:[{Type:4b,Flicker:true,Trail:false,Colors:[I;3487029,14973650,3386173,3228837],FadeColors:[I;16752934]}]}}},Motion:[0.3420201433256689d,0.3d,-0.9396926207859083d]}
@@ -45,10 +43,17 @@ execute as @e[distance=0,type=firework_rocket,tag=PomPom,nbt={Life:0},limit=1] r
 
 data modify storage score_damage: Argument set value {Damage:15.00,DamageType:"Blast"}
 execute rotated ~ 0 positioned ^ ^ ^2 positioned ~ ~1 ~ as @e[distance=..2,type=#lib:mob,tag=Enemy,sort=random,limit=4] run function score_damage:api/attack
+data remove storage score_damage: Argument
 execute rotated ~5 0 positioned ^ ^ ^2 positioned ~ ~1 ~ as @e[distance=..2,type=#lib:mob,tag=Enemy,sort=random,limit=3] run function score_damage:api/attack
+data remove storage score_damage: Argument
 execute rotated ~10 0 positioned ^ ^ ^2 positioned ~ ~1 ~ as @e[distance=..2,type=#lib:mob,tag=Enemy,sort=random,limit=2] run function score_damage:api/attack
+data remove storage score_damage: Argument
 execute rotated ~15 0 positioned ^ ^ ^2 positioned ~ ~1 ~ as @e[distance=..2,type=#lib:mob,tag=Enemy,sort=random,limit=1] run function score_damage:api/attack
+data remove storage score_damage: Argument
 
 execute rotated ~-5 0 positioned ^ ^ ^2 positioned ~ ~1 ~ as @e[distance=..2,type=#lib:mob,tag=Enemy,sort=random,limit=3] run function score_damage:api/attack
+data remove storage score_damage: Argument
 execute rotated ~-10 0 positioned ^ ^ ^2 positioned ~ ~1 ~ as @e[distance=..2,type=#lib:mob,tag=Enemy,sort=random,limit=2] run function score_damage:api/attack
+data remove storage score_damage: Argument
 execute rotated ~-15 0 positioned ^ ^ ^2 positioned ~ ~1 ~ as @e[distance=..2,type=#lib:mob,tag=Enemy,sort=random,limit=1] run function score_damage:api/attack
+data remove storage score_damage: Argument

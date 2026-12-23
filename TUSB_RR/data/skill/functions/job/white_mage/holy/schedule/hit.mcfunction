@@ -1,7 +1,5 @@
 #> skill:job/white_mage/holy/schedule/hit
 # ホーリーが当たった時
-
-
 ### マルチヒット防止のエフェクト
 effect give @s minecraft:saturation 10 127 true
 

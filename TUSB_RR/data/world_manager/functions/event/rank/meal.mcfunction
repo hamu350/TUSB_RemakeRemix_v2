@@ -1,7 +1,5 @@
 #> world_manager:event/rank/meal
 # イベントモブ召喚
-
-
 me 「…こんな動物いた？」
 summon villager ~ ~ ~ {Health:0f,DeathTime:19s,Passengers:[{id:"sheep",CustomName:'"村人のごはん"',CustomNameVisible:true,DeathLootTable:"usb:events/meal/sheep",Tags:[VillagerMeal]},{id:"cow",CustomName:'"村人のごはんじゃない"',CustomNameVisible:true},{id:"pig",CustomName:'"村人のごはんじゃない"',CustomNameVisible:true}]}
 

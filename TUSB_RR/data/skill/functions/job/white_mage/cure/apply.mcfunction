@@ -1,7 +1,5 @@
 #> skill:job/white_mage/cure/apply
 ### ケアルをかける
-
-
 # 変更点: 回復量のナーフ(lv5だけ)
 
 particle heart ~ ~1 ~ 0.5 0.5 0.5 0 30 force

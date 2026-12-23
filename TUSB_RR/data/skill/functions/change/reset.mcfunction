@@ -1,7 +1,5 @@
 #> skill:change/reset
 # スキルを外す
-
-
 ### 外したいスロットのスキルを外す
 execute if score @s InstantChangeA matches 99 run scoreboard players set @s InstantSkillA 0
 execute if score @s InstantChangeA matches 99 run scoreboard players set @s InstantCostA 0

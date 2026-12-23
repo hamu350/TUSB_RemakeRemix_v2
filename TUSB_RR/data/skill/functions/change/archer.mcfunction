@@ -1,7 +1,5 @@
 #> skill:change/archer
 # 狩人のスキルのレベルチェック
-
-
 ### 狩人なので、狩人のものをコピーしてくる
 data modify storage tusb_remake: change_skill_table set value {}
 data modify storage tusb_remake: change_skill_table set from storage tusb_remake: skill_table.archer
@@ -25,8 +23,6 @@ execute if score _ ChangeSkill matches 26 run data modify storage tusb_remake: c
 execute if score _ ChangeSkill matches 27 run data modify storage tusb_remake: change_skill set from storage tusb_remake: change_skill_table.27
 execute if score _ ChangeSkill matches 28 run data modify storage tusb_remake: change_skill set from storage tusb_remake: change_skill_table.28
 execute if score _ ChangeSkill matches 29 run data modify storage tusb_remake: change_skill set from storage tusb_remake: change_skill_table.29
-
-
 ### _ ChangeSkill に設定したいスキル番号が入るようにしたい
 execute store result storage tusb_remake: _ int 10 run scoreboard players add _ ChangeSkill 300
 execute store result score _ ChangeSkill run data get storage tusb_remake: _

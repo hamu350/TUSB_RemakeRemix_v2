@@ -1,7 +1,5 @@
 #> skill:trigger/bow/
 # 弓を使った時
-
-
 ### エンチェイス
 execute as @s[tag=EnChase] run function skill:job/archer/enchase/shoot/
 execute as @s[scores={CurrentMode=3200..3209}] run function skill:job/archer/stakes_fire/shoot
@@ -11,5 +9,5 @@ execute as @s[scores={CurrentMode=3240..3249}] run function skill:job/archer/bir
 execute as @s[scores={CurrentMode=3250..3259}] run function skill:job/archer/ghast_cannon/shoot
 execute as @s[scores={CurrentMode=3260..3269}] run function skill:job/archer/fatal_shot/shoot
 execute as @s[scores={CurrentMode=3270..3279}] run function skill:job/archer/madan/shoot
-execute as @s[scores={CurrentMode=3280..3289}] run function skill:job/archer/e_su/shoot
+execute as @s[scores={CurrentMode=3280..3289}] run function skill:job/archer/ace/shoot
 scoreboard players reset @s UseBow

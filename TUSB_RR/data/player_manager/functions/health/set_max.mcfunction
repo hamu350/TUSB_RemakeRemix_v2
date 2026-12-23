@@ -1,7 +1,5 @@
 #> player_manager:health/set_max
 # 最大HPを設定しなおします
-
-
 attribute @s minecraft:generic.max_health modifier remove 0-0-a1-0-1
 
 attribute @s[scores={Progress=1}] minecraft:generic.max_health modifier add 0-0-a1-0-1 "HPMaxModifer" 10.0 add

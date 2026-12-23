@@ -1,7 +1,5 @@
 #> world_manager:dimension/nether/athletic/hell_climb/start
 # ヘルクライム
-
-
 ### スタートの時
 execute in minecraft:the_nether run fill -354 57 1297 -351 158 1300 minecraft:air replace #minecraft:sand
 execute in minecraft:the_nether run kill @e[x=-354,y=57,z=1297,dx=3,dy=101,dz=3,type=falling_block]

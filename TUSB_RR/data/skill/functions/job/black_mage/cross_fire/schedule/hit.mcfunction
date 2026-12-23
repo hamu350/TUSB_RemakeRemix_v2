@@ -1,7 +1,5 @@
 #> skill:job/black_mage/cross_fire/schedule/hit
 # クロスファイアーが当たった時
-
-
 playsound minecraft:entity.zombie.infect master @a[distance=..32] ~ ~ ~ 2 1.4 0
 particle minecraft:large_smoke ~ ~1 ~ 0.3 0.5 0.3 0.1 20 force
 
@@ -16,4 +14,5 @@ data modify storage tusb_remake: cross_fire_damage set from storage score_damage
 execute if entity @s[type=#lib:burnable,nbt=!{ActiveEffects:[{Id:12}]}] store result storage score_damage: Argument.Damage double 0.03 run data get storage score_damage: Argument.Damage 100
 ### ダメージを与える
 function score_damage:api/attack
+data remove storage score_damage: Argument
 data modify storage score_damage: Argument.Damage set from storage tusb_remake: cross_fire_damage

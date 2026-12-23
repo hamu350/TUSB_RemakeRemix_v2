@@ -1,7 +1,5 @@
 #> skill:job/black_mage/ice_storm/schedule/hit
 # アイスストームが当たった時
-
-
 # 変更点: 対象の鈍足デバフのレベルを+1
 
 playsound minecraft:entity.item.break master @a[distance=..32] ~ ~ ~ 2 1.6 0.1
@@ -15,3 +13,4 @@ effect give @s minecraft:slowness 10 2 false
 
 ### ダメージを与える
 function score_damage:api/attack
+data remove storage score_damage: Argument

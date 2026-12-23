@@ -1,7 +1,5 @@
 #> only skill:trigger/black_mage/magic_shield/damaged
 # マジックシールドを解除
-
-
 ### リメイク：効果が切れてから１秒間も無敵
 tag @s remove MagicShield
 tellraw @s {"text":"マジックシールドの効果が切れた。","color":"gold"}

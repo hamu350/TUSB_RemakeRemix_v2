@@ -1,7 +1,5 @@
 #> skill:change/white_mage
 # 白魔導士のスキルのレベルチェック
-
-
 ### 白魔導士なので、白魔導士のものをコピーしてくる
 data modify storage tusb_remake: change_skill_table set value {}
 data modify storage tusb_remake: change_skill_table set from storage tusb_remake: skill_table.white_mage

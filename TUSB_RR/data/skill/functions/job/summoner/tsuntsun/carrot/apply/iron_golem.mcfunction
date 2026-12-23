@@ -1,7 +1,5 @@
 #> skill:job/summoner/tsuntsun/carrot/apply/iron_golem
 # アイアンゴーレムによる補助をかける
-
-
 playsound minecraft:entity.iron_golem.death master @a[distance=..16] ~ ~ ~ 2 1.8 0
 particle minecraft:crit ~ ~1 ~ 0.5 1 0.5 0.1 30 force
 ### レベル１

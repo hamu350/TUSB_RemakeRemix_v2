@@ -1,7 +1,5 @@
 #> world_manager:dimension/purgatory/boss/attack_check
 # ネザーボスの攻撃タイミングの確認
-
-
 ## スポナーの表示を更新するよ～
 ## スポナーがあったら§0 黒
 execute as @e[tag=NetherBossSpawner] run data merge entity @s {CustomName:'"§0⬛"'}

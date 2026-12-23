@@ -1,7 +1,5 @@
 #> core:settings/switch_sightseeing
 # 観光モードを切り替えます
-
-
 execute store result storage tusb_remake: settings.is_sightseeing byte 1 unless data storage tusb_remake: settings{is_sightseeing:true}
 
 execute if data storage tusb_remake: settings{is_sightseeing:true} run tellraw @a [{"selector":"@s"},{"color":"red","text":" によって観光モードに切り替わりました。"}]

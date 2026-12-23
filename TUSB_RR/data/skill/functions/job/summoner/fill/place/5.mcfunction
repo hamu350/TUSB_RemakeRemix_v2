@@ -1,7 +1,5 @@
 #> skill:job/summoner/fill/place/5
 # 5x5
-
-
 #### ＹＹ␣ＹＹ
 #### ＹＸＺＸＹ
 #### ␣Ｚ␣Ｚ␣

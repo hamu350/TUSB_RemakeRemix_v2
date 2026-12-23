@@ -1,7 +1,5 @@
 #> mob_manager:entity/type_check
 # 新しいエンティティのタイプをチェックして、いろいろ設定する
-
-
 ## Enemy := team=!FriendlyTeam & type=tusb_remake:mob & Invulnerable:false
 
 # 無敵じゃない生物で、味方として出現していないものは、敵のタグをつけておく

@@ -12,8 +12,6 @@ data modify storage tusb_remake: _.6 set value {name:["サモンP：ゴーレム
 data modify storage tusb_remake: _.7 set value {name:["サモンE:バルーン"],level:[46],cost:55,description:[["熱気球を召喚する。"]]}
 data modify storage tusb_remake: _.8 set value {name:["サモンE:グライダー"],level:[49],cost:60,description:[["グライダーを召喚する。"]]}
 data modify storage tusb_remake: _.9 set value {name:["§bツァウバークライス"],level:[51],cost:75,description:[["周辺の召喚したペットの数だけ魔力を回復する。"]]}
-
-
 data modify storage tusb_remake: _.20 set value {name:["フィールα","フィールβ","フィールγ"],level:[1,20,40],cost:30,description:[["自身の足元に5x5の羊毛の足場を召喚する。周囲に敵がいない場合、MPが返還される。","アドベンチャーダンジョンでは使用できない。"],["自身の足元に7x7の羊毛の足場を召喚する。周囲に敵がいない場合、MPが返還される。","アドベンチャーダンジョンでは使用できない。"],["自身の足元に9x9の羊毛の足場を召喚する。周囲に敵がいない場合、MPが返還される。","アドベンチャーダンジョンでは使用できない。"]],condition:"ニンジン付きの棒を持って右クリック",sneak:{description:[["周囲のプレイヤーの足元に5x5の羊毛の足場を召喚する。"],["周囲のプレイヤーの足元に7x7の羊毛の足場を召喚する。"],["周囲のプレイヤーの足元に9x9の羊毛の足場を召喚する。"]],range:[15]}}
 data modify storage tusb_remake: _.21 set value {name:["金タライ"],level:[3],cost:5,description:[["周囲の敵の頭上に金タライを召喚する。"]],condition:"ニンジン付きの棒を持って右クリック",range:[15]}
 data modify storage tusb_remake: _.22 set value {name:["ディールα","ディールβ","ディールγ"],level:[8,28,48],cost:20,description:[["羊毛に乗っている敵にダメージを与える。"]],condition:"ニンジン付きの棒を持って右クリック",range:[30]}
@@ -28,7 +26,5 @@ data modify storage tusb_remake: _.30 set value {name:["サモン:ぷちブラ�
 data modify storage tusb_remake: _.31 set value {name:["§bテスラフレア"],level:[51],cost:70,description:[["自身の位置に敵を引き寄せ硬直させたのちで電子爆発を起こす。ただし小ダメージを受ける。"]],condition:"ニンジン付きの棒を持って右クリック",range:[20]}
 data modify storage tusb_remake: _.32 set value {name:["§dインバイトアビス"],level:[100],cost:60,description:[["もっとも近い敵を中心に深淵の遺物を召喚する。召喚された遺物は最も近い敵に特大ダメージ、周囲の敵に大ダメージを与えヒットした敵のバフを解除する。攻撃成功時、攻撃された敵周囲の味方のデバフを解除しバフと体力回復を付与する"]],condition:"ニンジン付きの棒を持って右クリック",range:[20]}
 execute if data storage remake_remix: {skill_liberation:1b} run data modify storage tusb_remake: _.33 set value {name:["§6ファイナルカタストロフィ"],level:[100],cost:500,description:[["もっとも近い敵を中心に深淵の魔物を召喚する。召喚された魔物は周囲を一掃する。"]],condition:"ニンジン付きの棒を持って右クリック",range:[30]}
-
-
 data modify storage tusb_remake: skill_table.summoner set from storage tusb_remake: _
 data remove storage tusb_remake: _

@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/farmer/ok
 # 農家との会話
-
-
 ### アイテムは直接渡す
 loot give @p[tag=!Spectator] kill @s
 ### 本来のドロップはなしにして🐏バイバイ

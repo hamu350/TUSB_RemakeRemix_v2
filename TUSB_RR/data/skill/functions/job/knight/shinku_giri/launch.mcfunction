@@ -1,7 +1,5 @@
 #> skill:job/knight/shinku_giri/launch
 ### 真空斬りの弾を発射
-
-
 ### 発動
 data modify storage math: in set from entity @s Rotation
 function #math:motion

@@ -1,7 +1,5 @@
 #> skill:check_mp/energy_save
 #
-
-
 scoreboard players set _ TUSB 2
 scoreboard players operation @s MPConsumption /= _ TUSB
 

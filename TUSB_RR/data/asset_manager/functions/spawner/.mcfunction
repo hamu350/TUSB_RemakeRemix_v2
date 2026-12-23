@@ -5,7 +5,5 @@
 scoreboard players set _ SpawnerUpdate 1
 # 更新済みでなければfunctionを実行
 execute if score @s SpawnerUpdate < _ SpawnerUpdate run function asset_manager:spawner/update/
-
-
 # オーラスポナー
 execute if entity @s[tag=AuraSpawner] run function asset_manager:spawner/aura

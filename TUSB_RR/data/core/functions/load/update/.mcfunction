@@ -5,10 +5,10 @@
 # tellraw @a {"translate": "§f§l[Update-Program]アップデートを確認\n現在のバージョン:%1$s\nアップデートプログラムを起動します","with": [{"storage": "tusb_remake:","nbt": "settings.version"}]}
 
 ## アップデート成功フラグを折る
-# data modify storage tusb_remake: settings.update_success set value false
+# data modify storage tusb_remake: settings.updataceccess set value false
 
 ## 1.0.0なら1.0.1のアップデートプログラムを起動する
 # execute if data storage tusb_remake: {settings:{version:"1.0.0"}} run function core:load/update/1.0.1/
 
 # アップデートに失敗、或いは実行されていなかったらエラーを出す
-execute if data storage tusb_remake: {settings:{update_success:false}} run tellraw @a {"translate": "§4§lERROR >> アップデートプログラムの発見、或いは実行に失敗しました","with": [{"storage": "tusb_remake:","nbt": "settings.version"}]}
+execute if data storage tusb_remake: {settings:{updataceccess:false}} run tellraw @a {"translate": "§4§lERROR >> アップデートプログラムの発見、或いは実行に失敗しました","with": [{"storage": "tusb_remake:","nbt": "settings.version"}]}

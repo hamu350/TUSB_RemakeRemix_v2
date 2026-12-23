@@ -1,7 +1,5 @@
 #> skill:job/black_mage/candle/schedule/search
 ### キャンドルの効果判定
-
-
 ### 距離のカウントを減らす
 execute store result storage tusb_remake: candle_distance int 0.9999999999 run data get storage tusb_remake: candle_distance
 

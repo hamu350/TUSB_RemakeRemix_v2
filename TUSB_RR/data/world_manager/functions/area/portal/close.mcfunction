@@ -1,7 +1,5 @@
 #> world_manager:area/portal/close
 # ワープポータル閉じる
-
-
 forceload add ~-1 ~-1 ~3 ~3
 ### メッセージ
 execute if block ~ ~ ~ minecraft:air run tellraw @a [{"translate":"ワープクリスタル【%1$s】が閉じた。","color":"aqua","with":[{"nbt":"portal_name","storage":"tusb_remake:"}]}]

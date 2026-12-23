@@ -1,7 +1,5 @@
 #> player_manager:block_interact/sign_event/extra_hint_tutorial/
 # エクストラドメインのヒント看板
-
-
 tellraw @s {"text":"～鍵付き宝箱の開け方～","color":"dark_aqua","bold":true}
 playsound entity.experience_orb.pickup master @s ~ ~ ~ 1 0.5 0
 particle enchant ~ ~1 ~ 0.1 0.1 0.1 1 90

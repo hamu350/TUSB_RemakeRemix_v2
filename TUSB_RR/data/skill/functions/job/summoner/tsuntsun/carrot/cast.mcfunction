@@ -1,7 +1,5 @@
 #> skill:job/summoner/tsuntsun/carrot/cast
 # つんつんを詠唱(624X)
-
-
 execute as @e[distance=..15,type=snow_golem,team=FriendlyTeam] at @s run tag @a[distance=..10] add TsuntsunSnowGolem
 execute as @e[distance=..15,type=wolf,team=FriendlyTeam] at @s run tag @a[distance=..10] add TsuntsunWolf
 execute as @e[distance=..15,type=iron_golem,team=FriendlyTeam] at @s run tag @a[distance=..10] add TsuntsunIronGolem

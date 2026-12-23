@@ -1,7 +1,5 @@
 #> world_manager:dimension/nether/athletic/water_athletic/modify
 # 水のアスレチックのコマンドを修正する
-
-
 ### 途切れる水その１
 data modify block -514 54 921 Command set value "/clone ~-4 ~ ~ ~4 ~ ~ ~-4 ~1 ~ filtered minecraft:cyan_stained_glass move"
 data modify block -514 55 920 Command set value "/clone ~-4 ~ ~1 ~4 ~ ~1 ~-4 ~-1 ~1 filtered minecraft:cyan_stained_glass move"

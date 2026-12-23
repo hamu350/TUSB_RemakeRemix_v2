@@ -1,7 +1,5 @@
 #> player_manager:job/level_up
 # レベルアップ
-
-
 # レベルが100以下の場合だけレベルアップ
     scoreboard players add @s[scores={Level=..99}] Level 1
 # 最大MPはレベルに関わらずあがる

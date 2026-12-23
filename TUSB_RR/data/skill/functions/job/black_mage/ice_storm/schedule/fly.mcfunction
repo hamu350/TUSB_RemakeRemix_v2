@@ -1,7 +1,5 @@
 #> skill:job/black_mage/ice_storm/schedule/fly
 ### アイスストームが飛んでいる演出
-
-
 # 変更点: ダメージを微増
 
 playsound block.anvil.land master @a[distance=..32] ~ ~100 ~ 0.05 2 0.05

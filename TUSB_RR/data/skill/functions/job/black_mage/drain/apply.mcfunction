@@ -1,7 +1,5 @@
 #> skill:job/black_mage/drain/apply
 # ドレインで吸われる側
-
-
 playsound minecraft:entity.enderman.teleport master @a[distance=..16] ~ ~ ~ 1 0.5 0
 particle minecraft:witch ~ ~1 ~ 0.2 0.5 0.2 0.1 30 force
 

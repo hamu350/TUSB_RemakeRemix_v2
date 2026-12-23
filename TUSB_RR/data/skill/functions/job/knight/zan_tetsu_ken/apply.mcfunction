@@ -1,7 +1,5 @@
 #> skill:job/knight/zan_tetsu_ken/apply
 # 斬鉄剣の対象に効果をかける
-
-
 execute store result score _ TUSB run time query gametime
 summon minecraft:marker ~ ~ ~ {Tags:[ZantetsuPoint,SystemEntity,TypeChecked]}
 execute as @e[distance=..0.01,type=minecraft:marker,tag=ZantetsuPoint] store result score @s TUSB run scoreboard players add _ TUSB 10

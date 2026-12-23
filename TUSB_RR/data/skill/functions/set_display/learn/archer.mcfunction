@@ -1,7 +1,5 @@
 #> skill:set_display/learn/archer
 # スキル習得
-
-
 scoreboard players set @s[scores={Level=1}] ShowSkill 3200
 scoreboard players set @s[scores={Level=3}] ShowSkill 3000
 scoreboard players set @s[scores={Level=5}] ShowSkill 3010

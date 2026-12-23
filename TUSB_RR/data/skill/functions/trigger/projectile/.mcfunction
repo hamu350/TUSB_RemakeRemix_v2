@@ -1,7 +1,5 @@
 #> skill:trigger/projectile/
 # 飛んでるやーつ
-
-
 data modify storage tusb_remake: projectile_loop set value false
 
 ### ヒットした対象に対して処理

@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_ender_chest/place
 # エンダーチェストを召喚
-
-
 setblock ~ ~ ~ minecraft:ender_chest keep
 
 execute if block ~ ~ ~ ender_chest run summon minecraft:item_frame ~ ~ ~ {Fixed:true,Invulnerable:true,Invisible:true,Facing:1b,Tags:[MagicBlock,MagicEnderChest,PreMagicBlock,SystemEntity,TypeChecked,ParsonalLocker]}

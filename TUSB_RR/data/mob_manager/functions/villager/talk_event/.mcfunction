@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/
 # 村人との会話処理
-
-
 ### 村人と話したとき、近くのアイテムを渡してくれる
 tp @e[distance=..5,type=minecraft:item,tag=!SystemEntity] @s
 

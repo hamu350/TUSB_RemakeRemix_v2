@@ -1,8 +1,6 @@
 #> skill:job/ninja/suriken/schedule/
 ### 手裏剣が飛んでいるときの処理
-
-
 data modify storage tusb_remake: _ set value false
 execute as @e[type=snowball,tag=Suriken] at @s run function skill:job/ninja/suriken/schedule/fly
 
-execute if data storage tusb_remake: {_:true} in minecraft:overworld run schedule function skill:job/ninja/suriken/schedule/ 1t
+execute if data storage tusb_remake: {_:true} run schedule function skill:job/ninja/suriken/schedule/ 1t

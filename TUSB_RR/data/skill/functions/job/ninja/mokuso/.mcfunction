@@ -1,7 +1,5 @@
 #> skill:job/ninja/mokuso/
 # 黙想を発動させる(204X)
-
-
 playsound minecraft:entity.guardian.attack master @a[distance=..16] ~ ~-100 ~ 0 2 0.5
 particle minecraft:damage_indicator ~ ~1 ~ 0.5 0.5 0.5 0.1 30 force
 

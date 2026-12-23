@@ -1,7 +1,5 @@
 #> player_manager:custom_item/armor_stand/log_breaker/
 # 看板を設置する
-
-
 execute as @e[tag=LogBreakPoint] at @s run function player_manager:custom_item/armor_stand/log_breaker/1/1
 schedule function player_manager:custom_item/armor_stand/log_breaker/2/ 1t
 fill -1923 3 -87 -1905 11 -69 minecraft:air destroy

@@ -1,7 +1,5 @@
 #> world_manager:area/conquer/
 # 島攻略時の処理
-
-
 execute if predicate world_manager:area/nether run function world_manager:area/conquer/nether
 execute if predicate world_manager:area/end run function world_manager:area/conquer/end
 execute if predicate world_manager:area/skyland run function world_manager:area/conquer/skyland

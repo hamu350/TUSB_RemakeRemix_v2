@@ -1,7 +1,5 @@
 #> world_manager:dimension/nether/athletic/like_snake/start
 # スピードラン開始
-
-
 ### 即時リセット
 fill -376 87 1089 -353 78 1112 minecraft:air
 kill 0-0-4-0-6

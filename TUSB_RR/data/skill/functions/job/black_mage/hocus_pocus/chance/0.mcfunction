@@ -1,7 +1,5 @@
 #> skill:job/black_mage/hocus_pocus/chance/0
 # パルプンテ
-
-
 #### ０
 me 達に何かがぶつかってきた。
 effect give @a[distance=..15] instant_damage 1 2 true

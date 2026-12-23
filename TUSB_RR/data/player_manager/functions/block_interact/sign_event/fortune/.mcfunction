@@ -1,7 +1,5 @@
 #> player_manager:block_interact/sign_event/fortune/
 # 占い師のところの占い看板
-
-
 ### 籤を出す
 summon minecraft:falling_block ~ ~ ~ {BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"大吉"',Passengers:[{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"中吉"'},{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"小吉"'},{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"小吉"'},{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"吉"'},{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"吉"'},{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"末吉"'},{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"末吉"'},{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"凶"'},{id:"minecraft:falling_block",BlockState:{Name:"minecraft:barrier"},Tags:[ViewPoint,SystemEntity,Kuzi],CustomName:'"大凶"'}]}
 ### 結果を表示

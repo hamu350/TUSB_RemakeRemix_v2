@@ -1,7 +1,5 @@
 #> mob_manager:gimmic/skill/invoke
 # 敵のスキルやつ
-
-
 ### もしも大きいすぎてもいいように0-19にする
 scoreboard players set _ TUSB 20
 scoreboard players operation @s MobCastTime %= _ TUSB
@@ -20,8 +18,6 @@ execute if entity @s[tag=RedRider] run function mob_manager:gimmic/skill/red_rid
 execute if entity @s[tag=BlackRider] run function mob_manager:gimmic/skill/black_rider/
 ### ペイルライダー
 execute if entity @s[tag=PaleRider] run function mob_manager:gimmic/skill/pale_rider/
-
-
 # 追加スキル
 
 # newstar_king

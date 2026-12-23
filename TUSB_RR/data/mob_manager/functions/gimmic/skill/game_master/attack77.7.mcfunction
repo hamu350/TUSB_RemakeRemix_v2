@@ -10,3 +10,4 @@
         execute store result storage score_damage: Argument.Damage double 0.777 run attribute @s generic.max_health get
     # attack
         function score_damage:api/attack
+data remove storage score_damage: Argument

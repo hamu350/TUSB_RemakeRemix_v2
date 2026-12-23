@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_ender_chest/spell
 # エンダーチェストを召喚(628X)
-
-
 ###
     scoreboard players operation @s ActivatedSkill = @s CurrentMode
     scoreboard players operation @s MPConsumption = @s CurrentModeCost

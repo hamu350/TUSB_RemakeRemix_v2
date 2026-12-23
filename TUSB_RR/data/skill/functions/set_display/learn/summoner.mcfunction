@@ -1,7 +1,5 @@
 #> skill:set_display/learn/summoner
 # スキル習得
-
-
 scoreboard players set @s[scores={Level=1}] ShowSkill 6200
 scoreboard players set @s[scores={Level=3}] ShowSkill 6210
 scoreboard players set @s[scores={Level=5}] ShowSkill 6000

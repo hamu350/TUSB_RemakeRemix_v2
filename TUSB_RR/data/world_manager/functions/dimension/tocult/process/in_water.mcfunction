@@ -1,7 +1,5 @@
 #> world_manager:dimension/tocult_process/in_water
 # トカルトコルデのいろんな処理
-
-
 # 水の中での松明消費判定
 scoreboard players set @s ItemCount -1
 execute store result score @s ItemCount run clear @s minecraft:torch 50

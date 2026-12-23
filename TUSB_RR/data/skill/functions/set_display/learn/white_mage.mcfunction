@@ -1,7 +1,5 @@
 #> skill:set_display/learn/white_mage
 # スキル習得
-
-
 scoreboard players set @s[scores={Level=1}] ShowSkill 4200
 scoreboard players set @s[scores={Level=3}] ShowSkill 4210
 scoreboard players set @s[scores={Level=5}] ShowSkill 4000

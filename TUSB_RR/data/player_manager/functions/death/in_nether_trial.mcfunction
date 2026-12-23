@@ -1,7 +1,5 @@
 #> player_manager:death/in_nether_trial
 # プレイヤーがネザーアスレチックで死んだとき
-
-
 ### レイズの効果をかける
 tag @s add Raise
 ### ネザーでかかったことにする

@@ -1,7 +1,5 @@
 #> skill:job/summoner/tsuntsun/fungus/attack/wolf
 # ウルフによる攻撃をかける
-
-
 ### 突進モーション代入
 data modify storage math: in set from entity @s Rotation
 function #math:motion

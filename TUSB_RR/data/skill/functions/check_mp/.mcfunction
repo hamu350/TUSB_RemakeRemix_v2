@@ -1,7 +1,5 @@
 #> skill:check_mp/
 ## チュートリアルの残りの看板の設定
-
-
 ### スニーク
 execute if predicate player_manager:is_sneaking run function skill:check_mp/sneak
 

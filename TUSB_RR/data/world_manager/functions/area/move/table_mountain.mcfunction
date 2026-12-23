@@ -1,7 +1,5 @@
 #> world_manager:area/move/table_mountain
 # テーブルマウンテンに移動したときの演出
-
-
 execute at @s run playsound minecraft:entity.elder_guardian.ambient master @s ~ ~ ~ 4 0.5 0
 title @s subtitle {"text":"= Table Mountain =","italic":true,"color":"dark_green"}
 title @s title {"text":"テーブルマウンテン","color":"green","bold":true,"underlined":true}

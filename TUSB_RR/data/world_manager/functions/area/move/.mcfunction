@@ -1,7 +1,5 @@
 #> world_manager:area/move/
 # エリア移動した時の処理
-
-
 # ディメンションの番号を設定
     scoreboard players operation @s USBDimension = @s AreaChangeFlag
 

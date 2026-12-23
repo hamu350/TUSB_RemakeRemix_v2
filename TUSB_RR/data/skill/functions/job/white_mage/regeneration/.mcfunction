@@ -1,7 +1,5 @@
 #> skill:job/white_mage/regeneration/
 # ハートブーストを発動させる(402X)
-
-
 playsound entity.item.pickup master @a[distance=..16] ~ ~ ~ 1 0.6 0
 
 # 効果時間を90sから45sに、エフェクトレベルを各レベル+1

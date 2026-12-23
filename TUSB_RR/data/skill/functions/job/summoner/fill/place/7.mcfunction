@@ -1,7 +1,5 @@
 #> skill:job/summoner/fill/place/7
 # 7x7
-
-
 #### ␣␣␣␣␣␣␣
 #### ␣ＸＹＺＹＸ␣
 #### ␣ＹＹ␣ＹＹ␣

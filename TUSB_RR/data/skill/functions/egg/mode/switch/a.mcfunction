@@ -1,7 +1,5 @@
 #> skill:egg/mode/switch/a
 # ルビーにチェンジ
-
-
 tellraw @s {"text":"ルビーモードにチェンジ！","color":"red","bold":true}
 playsound minecraft:block.note_block.harp master @s ~ ~ ~ 1 1.42 0
 scoreboard players operation @s CurrentMode = @s ModeSkillA

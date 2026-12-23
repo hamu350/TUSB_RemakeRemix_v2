@@ -1,7 +1,5 @@
 #> world_manager:dimension/cloudia/brazil/
 # ブラジルに入った時
-
-
 function #oh_my_dat:please
 ### チュートリアル満たしてないなら警告
 execute unless data storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB{tutorial:[I;1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]} run function world_manager:dimension/cloudia/brazil/caution

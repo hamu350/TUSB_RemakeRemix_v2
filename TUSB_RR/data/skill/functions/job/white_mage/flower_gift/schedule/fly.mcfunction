@@ -1,7 +1,5 @@
 #> skill:job/white_mage/flower_gift/schedule/fly
 ### フラワーギフトが飛んでいる演出
-
-
 ### 音がかわいくなくなったので変更
 # playsound minecraft:entity.shulker_bullet.hit master @a[distance=..32] ~ ~ ~ 2 2 0
 playsound minecraft:entity.axolotl.idle_air master @a[distance=..32] ~ ~ ~ 2 2 0

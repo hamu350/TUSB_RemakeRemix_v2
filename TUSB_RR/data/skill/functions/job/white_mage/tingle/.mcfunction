@@ -1,7 +1,5 @@
 #> skill:job/white_mage/tingle/
 # キアリクを発動させる(400X)
-
-
 playsound entity.rabbit.hurt master @a[distance=..16] ~ ~ ~ 1 2 0
 
 execute unless predicate player_manager:is_sneaking run function skill:job/white_mage/tingle/apply

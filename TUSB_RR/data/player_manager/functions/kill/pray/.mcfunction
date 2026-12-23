@@ -1,7 +1,5 @@
 #> player_manager:kill/pray/
 # お祈り(最終手段)
-
-
 tellraw @a [{"selector":"@s"},{"text":"は切腹した。","color":"dark_red","bold":true}]
 
 scoreboard players set @s MP 0

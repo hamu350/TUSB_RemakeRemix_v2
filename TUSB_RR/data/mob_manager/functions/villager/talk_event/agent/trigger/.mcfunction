@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/agent/trigger/
 # エージェントとの会話処理
-
-
 ### エージェントの近くでYESと答えていたらOK
 execute if entity @e[distance=..6,type=villager,tag=Agent,limit=1] run function mob_manager:villager/talk_event/agent/trigger/yes
 

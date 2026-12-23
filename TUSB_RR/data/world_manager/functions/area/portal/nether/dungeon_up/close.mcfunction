@@ -1,7 +1,5 @@
 #> world_manager:area/portal/nether/dungeon_up/close
 # 迷い断ち切る地へのワープ閉じる
-
-
 # クリスタルのmin.min -1948 123 -55
 # 看板 -1937 120 -34 rot12
 

@@ -9,5 +9,6 @@ playsound minecraft:ambient.basalt_deltas.mood master @a ~ ~ ~ 100 2 1
     data modify storage score_damage: Argument set value {Damage:1024,EPF:0,BypassArmor:true,BypassResistance:true,DeathCause:'[{"translate":"%1$sは好奇心を抑えきれず[%2$s]に殺された。","with":[{"selector":"@s"},{"translate":"ゲームの仕様","color":"#ff1c1c","bold":true}]}]'}
   # 対象を実行者にしてfunctionを実行
     execute as @s run function score_damage:api/attack
+data remove storage score_damage: Argument
   # 引数を明示的にリセット
-    data remove storage score_damage: Argument
+    

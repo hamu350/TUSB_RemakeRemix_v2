@@ -1,7 +1,5 @@
 #> skill:job/white_mage/heart_boost/
 # ハートブーストを発動させる(401X)
-
-
 playsound minecraft:entity.player.levelup master @a[distance=..16] ~ ~ ~ 1 2 0
 
 execute if score @s ActivatedSkill matches 4010 run effect give @a[distance=..15] minecraft:absorption 180 1

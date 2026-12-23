@@ -1,7 +1,5 @@
 #> skill:trigger/bow/crossbow_multishot
 # クロスボウを使った時
-
-
 # クロスボウ用に内容を変更
 
 ### エンチェイス
@@ -14,4 +12,4 @@ execute as @s[scores={CurrentMode=3240..3249}] run function skill:job/archer/bir
 execute as @s[scores={CurrentMode=3250..3259}] run function skill:job/archer/ghast_cannon/shoot
 execute as @s[scores={CurrentMode=3260..3269}] run function skill:job/archer/fatal_shot/shoot
 execute as @s[scores={CurrentMode=3270..3279}] run function skill:job/archer/madan/shoot
-execute as @s[scores={CurrentMode=3280..3289}] run function skill:job/archer/e_su/shoot
+execute as @s[scores={CurrentMode=3280..3289}] run function skill:job/archer/ace/shoot

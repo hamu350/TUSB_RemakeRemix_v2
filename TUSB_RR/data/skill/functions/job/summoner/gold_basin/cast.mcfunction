@@ -1,7 +1,5 @@
 #> skill:job/summoner/gold_basin/cast
 # 金タライ発動
-
-
 execute as @e[distance=..15,type=#lib:mob,tag=Enemy] at @s anchored eyes positioned ^ ^ ^ anchored feet positioned ~ ~1.0 ~ run function skill:job/summoner/gold_basin/summon
 
 execute in minecraft:overworld run schedule function skill:job/summoner/gold_basin/schedule/ 1t

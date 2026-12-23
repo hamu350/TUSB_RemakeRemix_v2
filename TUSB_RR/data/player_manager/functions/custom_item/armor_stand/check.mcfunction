@@ -1,7 +1,5 @@
 #> player_manager:custom_item/armor_stand/check
 # 看板との会話処理
-
-
 ### 設置されたばかりかどうかをチェック(trueなら古い)
 data modify storage tusb_remake: motion_y set value 0d
 execute store result storage tusb_remake: motion_y byte 1 run data modify storage tusb_remake: motion_y set from entity @s Motion[1]

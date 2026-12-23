@@ -1,7 +1,5 @@
 #> skill:job/archer/ghast_cannon/apply/
 ### 矢をガストキャノンにする
-
-
 execute at @s run playsound item.flintandsteel.use master @a[distance=..16] ~ ~ ~ 1 1.2 0
 # タグ判別追加
 execute as @e[distance=0,tag=!GhastCannon,type=#lib:arrow,limit=1] run function skill:job/archer/ghast_cannon/apply/arrow

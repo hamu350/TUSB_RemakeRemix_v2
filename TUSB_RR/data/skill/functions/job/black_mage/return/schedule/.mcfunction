@@ -1,7 +1,5 @@
 #> skill:job/black_mage/return/schedule/
 # ルーラ待機(507X)
-
-
 execute store result score _ ReturnTimer run time query gametime
 ### 待機中のプレイヤーは演出を入れる
 execute as @a[tag=Return] if score @s ReturnTimer >= _ ReturnTimer at @s run function skill:job/black_mage/return/schedule/check

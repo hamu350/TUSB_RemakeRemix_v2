@@ -6,5 +6,6 @@ particle enchant ~ ~1.5 ~ 0.1 0.1 0.1 1 90 force
 
 execute if score _ ActivatedSkill matches 5260..5269 run data modify storage score_damage: Argument set value {Damage:50.00,DamageType:"None"}
 function score_damage:api/attack
+data remove storage score_damage: Argument
 
 data modify storage tusb_remake: drain_result set value true

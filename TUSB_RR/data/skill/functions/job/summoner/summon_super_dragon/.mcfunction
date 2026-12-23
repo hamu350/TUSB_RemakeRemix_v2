@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_super_dragon/
 # スーパードラゴンを召喚(6030)
-
-
 ### 演出
 playsound minecraft:entity.horse.gallop master @a[distance=..16] ~ ~ ~ 1 0.5 0
 particle cloud ~ ~1 ~ 0.5 0.5 0.5 0.1 30 force

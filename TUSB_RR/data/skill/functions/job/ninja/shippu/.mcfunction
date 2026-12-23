@@ -1,7 +1,5 @@
 #> skill:job/ninja/shippu/
 # 疾風を発動させる(201X)
-
-
 playsound minecraft:entity.wither.shoot master @a[distance=..16] ~ ~ ~ 1 1.6 0
 particle minecraft:cloud ~ ~1 ~ 0.5 0.5 0.5 0.1 60 force
 

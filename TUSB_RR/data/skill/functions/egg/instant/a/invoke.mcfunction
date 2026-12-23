@@ -1,7 +1,5 @@
 #> skill:egg/instant/a/invoke
 # ルビースキル発動
-
-
 scoreboard players operation @s ActivatedSkill = @s InstantSkillA
 scoreboard players operation @s MPConsumption = @s InstantCostA
 

@@ -1,7 +1,5 @@
 #> skill:job/black_mage/wind_wall/check
 # ウィンドウォールをチェックします
-
-
 particle minecraft:sweep_attack ~ ~1 ~ 2 2 2 0 1 force
 
 ### 1秒ごとに音をならす

@@ -1,7 +1,5 @@
 #> player_manager:block_interact/chest_event/skill_setting_area_eggs
 # テーブルマウンテンの試供品をリセット
-
-
 ## クローンコマンドを破壊！！！
 data modify block -2735 86 -383 Command set value ""
 

@@ -1,13 +1,10 @@
 #> skill:job/summoner/fill/spell
-# フィールを詠唱(620X)
-
-
-###
+# skill
 scoreboard players operation @s ActivatedSkill = @s CurrentMode
 scoreboard players operation @s MPConsumption = @s CurrentModeCost
-### MPチェック
+# MP check
 function skill:check_mp/
-
+# act
 scoreboard players operation _ ActivatedSkill = @s ActivatedSkill
 execute if score _ ActivatedSkill matches 6200..6209 if entity @s[gamemode=adventure] run function skill:job/summoner/fill/adventure
 execute if score _ ActivatedSkill matches 6200..6209 run function skill:job/summoner/fill/cast

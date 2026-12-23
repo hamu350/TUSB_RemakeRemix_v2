@@ -1,7 +1,5 @@
 #> world_manager:dimension/nether/athletic/pattern6/clear
 # パターン６クリア時
-
-
 ### 停止
 function world_manager:dimension/nether/athletic/pattern6/pause
 

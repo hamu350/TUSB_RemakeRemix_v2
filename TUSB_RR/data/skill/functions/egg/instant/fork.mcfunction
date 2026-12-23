@@ -1,7 +1,5 @@
 #> skill:egg/instant/fork
 # 即時スキル発動
-
-
 ### ActivatedSkillに合わせてスキルを実行
 execute if score @s ActivatedSkill matches 1000..1009 at @s run function skill:job/knight/phalanx/
 execute if score @s ActivatedSkill matches 1010..1019 at @s run function skill:job/knight/iron_will/

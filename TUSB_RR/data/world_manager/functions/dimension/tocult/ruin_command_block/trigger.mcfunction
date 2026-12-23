@@ -1,7 +1,5 @@
 #> world_manager:dimension/tocult/ruin_command_block/trigger
 # コマンドブロック遺跡のコマンドを修正する
-
-
 data merge block 1538 139 1324 {Command:"tp @p 1547 124 1332"}
 data merge block 1548 139 1324 {Command:"tp @p 1557 124 1342"}
 data merge block 1558 139 1334 {Command:"tp @p 1547 134 1332"}

@@ -1,7 +1,5 @@
 #> world_manager:warp/plate
 # 
-
-
 data modify storage tusb_remake: press set value false
 
 ### 木製以外の感圧板を踏んでる

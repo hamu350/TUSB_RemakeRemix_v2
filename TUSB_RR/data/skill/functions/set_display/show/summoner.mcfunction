@@ -1,7 +1,5 @@
 #> skill:set_display/show/summoner
 # 召喚士スキル名称の表示
-
-
 execute if score @s ShowSkill matches 6000 run data modify storage tusb_remake: skill_name set value "サモンP：スノー"
 execute if score @s ShowSkill matches 6010 run data modify storage tusb_remake: skill_name set value "サモンE：マーチャント"
 execute if score @s ShowSkill matches 6020 run data modify storage tusb_remake: skill_name set value "ヘイカモンα"

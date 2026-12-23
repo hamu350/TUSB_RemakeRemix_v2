@@ -1,7 +1,5 @@
 #> skill:job/ninja/choyaku/sneak
 # 跳躍を発動(222X)
-
-
 ### 剣を装備している＆モードが真空斬り
 ### モンスターを見ている＆スニーク時間が短い時だけ
 execute if score @s CurrentMode matches 2220..2229 if entity @s[nbt={OnGround:true}] run function skill:job/ninja/choyaku/triggered

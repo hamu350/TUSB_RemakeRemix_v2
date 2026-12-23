@@ -1,7 +1,5 @@
 #> skill:job/archer/stakes_fire/apply/
 ### 次に弓を使うと、エンチェイスがかかる
-
-
 ### リメイク：成功確率を少しアップ
 ### まずは負け確定にしておく
 data modify storage tusb_remake: stakes_result set value false

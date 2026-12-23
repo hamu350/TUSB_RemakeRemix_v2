@@ -1,7 +1,5 @@
 #> skill:job/black_mage/thunder_bolt/schedule/invoke/apply
 # サンダーボルトの範囲をテスト
-
-
 tag @s remove ThunderBoltTarget
 
 ### あたったときの演出
@@ -11,4 +9,5 @@ particle crit ~ ~4 ~ 0.1 2 0.1 0.0 90 force
 
 ### ダメージを与える
 execute unless entity @s[nbt={ActiveEffects:[{Id:23}]}] run function score_damage:api/attack
+data remove storage score_damage: Argument
 effect give @s saturation 10 0 false 

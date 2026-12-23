@@ -1,7 +1,5 @@
 #> skill:job/ninja/kodama/
 # 呼魂を発動させる(203X)
-
-
 playsound entity.wolf.shake master @a[distance=..32] ~ ~ ~ 2 0.6 0
 particle minecraft:enchant ~ ~2 ~ 0 0 0 5 100 force
 

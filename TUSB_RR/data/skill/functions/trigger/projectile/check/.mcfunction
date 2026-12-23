@@ -1,7 +1,5 @@
 #> skill:trigger/projectile/check/
 # 近くのモブをチェック
-
-
 # 接地矢無効化
 execute as @s[nbt={inGround:true}] run function skill:trigger/projectile/check/ground
 

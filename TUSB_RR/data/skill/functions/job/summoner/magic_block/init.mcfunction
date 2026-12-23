@@ -1,7 +1,5 @@
 #> skill:job/summoner/magic_block/init
 # 魔法のブロックのチェック
-
-
 execute store result score _ TUSB run data get entity @s Pos[1]
 
 ### 高さが256以上なら 20tick

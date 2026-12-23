@@ -1,7 +1,5 @@
 #> core:clock/last
 # 毎ティック最後に実行したいもの
-
-
 # マジックシールドのチェック
     execute as @a[tag=MagicShield] run effect give @s minecraft:resistance 1 100
 # ウィンドウォール

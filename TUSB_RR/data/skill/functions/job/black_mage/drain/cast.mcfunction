@@ -1,7 +1,5 @@
 #> skill:job/black_mage/drain/cast
 # ドレイン発動
-
-
 data modify storage tusb_remake: drain_result set value false
 execute as @e[distance=..10,type=#lib:living,limit=1] run function skill:job/black_mage/drain/apply
 

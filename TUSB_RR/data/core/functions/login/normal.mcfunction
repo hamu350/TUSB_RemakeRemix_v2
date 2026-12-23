@@ -1,7 +1,5 @@
 #> core:login/normal
 # ログイン時にエラーがない場合の処理
-
-
 ### 正常な時の処理
 scoreboard players add @s MP 0
 scoreboard players set @s[scores={MP=..0,MPMaxFlag=1..}] MPMaxFlag 0

@@ -6,8 +6,6 @@
 # function player_manager:custom_item/undying/use/remove_uuid
 # function player_manager:custom_item/undying/use/set_uuid
 # data modify storage tusb_remake: undying_uuid append from storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].undying.tag.UUID
-
-
 # 手に持っているアイテムを他のスロットの移す(埋まってたらドロップして保護)
 data remove block 3500 0 3500 Items
 execute unless data storage tusb_remake: {SelectedItem:{tag:{Undying:true}}} run data modify block 3500 0 3500 Items append from entity @s SelectedItem
@@ -22,11 +20,6 @@ clear @s debug_stick{Clear:true}
 data remove block 3500 0 3500 Items
 data modify block 3500 0 3500 Items append from storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].undying
 item replace entity @s weapon.mainhand from block 3500 0 3500 container.0
-
-
-
-
-
 # execute in overworld run data remove block 3500 0 3500 Items
 # execute in overworld run data modify block 3500 0 3500 Items append from storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].UndyingItem
 

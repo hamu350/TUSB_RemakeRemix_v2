@@ -1,7 +1,5 @@
 #> skill:job/black_mage/return/schedule/clear
 # ルーラ待機(507X)
-
-
 ### 丁度ならリターン
 execute if score @s ReturnTimer = _ ReturnTimer run function skill:job/black_mage/return/schedule/return
 ### 丁度じゃなかったらキャンセルしたメッセージ

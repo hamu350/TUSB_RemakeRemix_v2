@@ -1,7 +1,5 @@
 #> skill:display/translate/
 ## スキルテーブルを設定
-
-
 ### 選択肢１つ分を作る
 data modify storage tusb_remake: skill_choice set from storage tusb_remake: list[-1]
 

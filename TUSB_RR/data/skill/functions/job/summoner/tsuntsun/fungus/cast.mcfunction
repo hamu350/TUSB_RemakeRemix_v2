@@ -1,7 +1,5 @@
 #> skill:job/summoner/tsuntsun/fungus/cast
 # つんつんを詠唱(624X)
-
-
 ### スノーゴーレム
 ### 石をなげる(ダメージ)
 

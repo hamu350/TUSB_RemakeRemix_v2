@@ -1,7 +1,5 @@
 #> skill:job/knight/decoy/
 # デコイを発動させる(103X)
-
-
 execute if score @s ActivatedSkill matches 1030 as @e[distance=..15,type=#lib:mob,tag=Enemy] run function skill:job/knight/decoy/tp
 execute if score @s ActivatedSkill matches 1031..1039 as @e[distance=..25,type=#lib:mob,tag=Enemy] run function skill:job/knight/decoy/tp
 

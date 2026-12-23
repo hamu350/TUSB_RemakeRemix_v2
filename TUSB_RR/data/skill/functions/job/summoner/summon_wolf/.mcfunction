@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_wolf/
 # ウルフを召喚(6040)
-
-
 # 変更点: 3分で消えるように
 
 playsound minecraft:entity.wolf.death master @a[distance=..16] ~ ~ ~ 1 0.5 0

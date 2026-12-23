@@ -14,14 +14,6 @@ execute if data storage tusb_remake: {cheak:false} run function player_manager:c
 
 # 非実行フラグが折れていたらgive
 execute if data storage tusb_remake: {cheak:false} run function player_manager:custom_item/undying/use/give
-
-
-
-
-
-
-
-
 # tag @s remove UndyingMainhand
 
 # function #oh_my_dat:please

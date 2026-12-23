@@ -11,6 +11,7 @@
 # damage
     data modify storage score_damage: Argument set value {Damage:30.00,DamageType:"Projectile"}
     execute at @s as @a[distance=..6] run function score_damage:api/attack
+data remove storage score_damage: Argument
 # chat
     me §cうわあああああああ！！
     kill @s

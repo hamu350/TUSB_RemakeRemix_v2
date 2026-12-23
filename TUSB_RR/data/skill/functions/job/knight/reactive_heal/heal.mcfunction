@@ -1,7 +1,5 @@
 #> skill:job/knight/reactive_heal/heal
 ### リアクティブヒールの効果
-
-
 playsound entity.player.levelup master @a[distance=..16] ~ ~ ~ 1 1.88 0
 particle heart ~ ~1 ~ 0.5 0.5 0.5 0 30 force
 

@@ -1,7 +1,5 @@
 #> core:set_difficulty/
 # 難易度調整するやつ
-
-
 ### プレイヤー人数を取得
 execute store result score Difficulty Settings if entity @a
 ### プレイヤー人数^2が基本の難易度補正

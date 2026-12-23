@@ -1,7 +1,5 @@
 #> skill:job/summoner/blast_basin/schedule/fly
 ### きらきらタライが飛んでいる演出
-
-
 data modify storage tusb_remake: hit set value false
 execute positioned ~-0.5 ~ ~-0.5 as @e[dy=0,type=#lib:mob,tag=Enemy,nbt=!{ActiveEffects:[{Id:23}]},limit=1] at @s run function skill:job/summoner/blast_basin/schedule
 

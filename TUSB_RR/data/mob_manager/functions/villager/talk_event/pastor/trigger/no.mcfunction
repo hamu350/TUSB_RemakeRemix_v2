@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/pastor/trigger/no
 # 牧師との会話処理(御存知でない)
-
-
 scoreboard players reset @s PastorFlag
 
 ### 解説タイム

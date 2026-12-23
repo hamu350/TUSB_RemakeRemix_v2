@@ -1,7 +1,5 @@
 #> skill:job/summoner/hey_cmon/
 # ヘイカモン(6020)
-
-
 playsound minecraft:entity.enderman.teleport master @a[distance=..32] ~ ~ ~ 2 1.4 0
 
 ## リメイク：引き寄せるペットの数を２倍

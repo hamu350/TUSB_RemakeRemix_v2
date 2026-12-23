@@ -1,7 +1,5 @@
 #> skill:job/black_mage/snow/schedule/check
 ### スノウの効果判定
-
-
 execute positioned ^ ^0.5 ^ run function skill:job/black_mage/snow/schedule/deco
 
 execute positioned ^-1 ^ ^ as @e[dy=1,type=#lib:mob,tag=Enemy] positioned as @s positioned ^ ^ ^1 rotated as @s run tp @s ~ ~ ~ ~ ~

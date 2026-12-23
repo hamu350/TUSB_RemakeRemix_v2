@@ -1,7 +1,5 @@
 #> mob_manager:delete/
 # エンティティ削除処理のまとめ
-
-
 # 接地削除処理(FloatingRequired)
     tag @e[tag=FloatingRequired,nbt={OnGround:true}] add Garbage
 # 乗っていないと削除(RidingRequired)

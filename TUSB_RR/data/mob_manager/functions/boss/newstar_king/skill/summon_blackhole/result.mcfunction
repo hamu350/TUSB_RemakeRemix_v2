@@ -18,6 +18,7 @@ execute as @e[type=marker,tag=Blackhole] run tp @a[distance=..7,tag=Boss_Fightin
 data modify storage score_damage: Argument set value {Damage:2.00}
 # 実行
 execute as @a[distance=..1,tag=Boss_Fighting] run function score_damage:api/attack
+data remove storage score_damage: Argument
 
 # ぱーちくる
 execute as @a[distance=..1,tag=Boss_Fighting] run effect give @s darkness 3 0

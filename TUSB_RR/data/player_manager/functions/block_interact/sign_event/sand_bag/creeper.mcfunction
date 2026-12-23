@@ -1,7 +1,5 @@
 #> player_manager:block_interact/sign_event/sand_bag/creeper
 # スキル設定場のサンドバッグ看板
-
-
 summon minecraft:creeper -2727 89 -417 {DeathLootTable:"minecraft:empty",ExplosionRadius:0b,Fuse:30s,Tags:[SandBag]}
 particle minecraft:block minecraft:lime_wool -2727 89 -417 1 3 1 0 200
 playsound minecraft:entity.generic.swim master @a[distance=..10]

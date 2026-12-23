@@ -1,7 +1,5 @@
 #> player_manager:volcano/eruption
 # ネザーでネザーラックを壊すと噴火
-
-
 ### 火山が怒って噴火する～！
 playsound minecraft:entity.blaze.ambient master @a[distance=..16] ~ ~ ~ 0.5 0.5
 # execute if entity @e[distance=..6,type=item,nbt={Item:{id:"minecraft:netherrack"},Age:1s}] run 

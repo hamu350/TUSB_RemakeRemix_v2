@@ -1,7 +1,5 @@
 #> player_manager:eating_fruit/drop/mainhand
 # メインのアイテムを減らすよ
-
-
 data modify storage tusb_remake: item set from entity @s SelectedItem
 item replace entity @s weapon.mainhand with minecraft:air
 ### 数を１つ減らす

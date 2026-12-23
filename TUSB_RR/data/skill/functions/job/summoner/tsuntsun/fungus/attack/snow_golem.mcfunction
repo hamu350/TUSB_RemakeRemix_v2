@@ -1,7 +1,5 @@
 #> skill:job/summoner/tsuntsun/fungus/attack/snow_golem
 # スノーゴーレムによる攻撃をかける
-
-
 ### 雪玉を出す
 execute anchored eyes positioned ^ ^ ^1 anchored feet run summon minecraft:snowball ~ ~ ~ {Fire:2s,Tags:[TsuntsunSnowball,Projectile,FlyingObject,Driftable,TypeChecked],NoGravity:true,Item:{id:"minecraft:cobblestone",Count:1b}}
 execute anchored eyes positioned ^ ^ ^1 anchored feet run scoreboard players operation @e[distance=0,type=snowball,limit=1] ProjectileSkill = _ ActivatedSkill

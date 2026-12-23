@@ -1,7 +1,5 @@
 #> skill:set_display/show/black_mage
 # 黒魔導士スキル名称の表示
-
-
 execute if score @s ShowSkill matches 5000 run data modify storage tusb_remake: skill_name set value "スノウ"
 execute if score @s ShowSkill matches 5010 run data modify storage tusb_remake: skill_name set value "キャンドル"
 execute if score @s ShowSkill matches 5020 run data modify storage tusb_remake: skill_name set value "ウェザー"

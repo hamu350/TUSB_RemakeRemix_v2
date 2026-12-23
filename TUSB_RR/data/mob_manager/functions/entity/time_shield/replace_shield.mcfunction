@@ -1,8 +1,6 @@
 #> mob_manager:entity/time_shield/replace_shield
 #
 # 確率に引っかかったmobの盾を変える
-
-
 # 初期化する
 data modify storage remake_remix: time_shield.mob_data set value {}
 

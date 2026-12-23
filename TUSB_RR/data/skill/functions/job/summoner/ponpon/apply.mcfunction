@@ -1,7 +1,5 @@
 #> skill:job/summoner/ponpon/apply
 # ぽんぽんをかける
-
-
 ### 回復したペットにだけ
 particle heart ~ ~1 ~ 0.5 0.5 0.5 0 20 force
 

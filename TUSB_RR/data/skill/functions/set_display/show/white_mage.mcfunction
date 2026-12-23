@@ -1,7 +1,5 @@
 #> skill:set_display/show/white_mage
 # 白魔導士スキル名称の表示
-
-
 execute if score @s ShowSkill matches 4000 run data modify storage tusb_remake: skill_name set value "キアリク"
 execute if score @s ShowSkill matches 4010 run data modify storage tusb_remake: skill_name set value "ハートブースト"
 execute if score @s ShowSkill matches 4011 run data modify storage tusb_remake: skill_name set value "ハートブーストⅡ"

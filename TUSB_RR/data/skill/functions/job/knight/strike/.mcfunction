@@ -1,7 +1,5 @@
 #> skill:job/knight/strike/
 # ストライを発動させる(102X)
-
-
 playsound entity.blaze.death master @a[distance=..16] ~ ~ ~ 1 2 0
 
 scoreboard players operation _ ActivatedSkill = @s ActivatedSkill

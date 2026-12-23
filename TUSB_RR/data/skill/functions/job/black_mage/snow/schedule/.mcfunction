@@ -1,8 +1,6 @@
 #> skill:job/black_mage/snow/schedule/
 ### スノウの効果判定
-
-
 data modify storage tusb_remake: _ set value false
 execute as @e[type=area_effect_cloud,tag=Snow] at @s run function skill:job/black_mage/snow/schedule/check
 
-execute if data storage tusb_remake: {_:true} in minecraft:overworld run schedule function skill:job/black_mage/snow/schedule/ 1t
+execute if data storage tusb_remake: {_:true} run schedule function skill:job/black_mage/snow/schedule/ 1t

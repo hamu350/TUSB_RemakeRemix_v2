@@ -1,12 +1,10 @@
 #> skill:job/knight/zan_tetsu_ken/hit
 # 斬鉄剣を発動(125X)
-
-
-###
+# skill
 scoreboard players operation @s ActivatedSkill = @s CurrentMode
 scoreboard players operation @s MPConsumption = @s CurrentModeCost
-### MPチェック
+# MP check
 function skill:check_mp/
-
+# act
 scoreboard players operation _ ActivatedSkill = @s ActivatedSkill
 execute if score _ ActivatedSkill matches 1250..1259 run function skill:job/knight/zan_tetsu_ken/apply

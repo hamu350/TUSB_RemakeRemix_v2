@@ -1,7 +1,5 @@
 #> world_manager:area/conquer/total
 # 攻略したとき共通
-
-
 ### トータル攻略数を取得
 execute store result score _ TUSB run data get storage tusb_remake: conquer.count.total
 ### トータル攻略数を１増やす

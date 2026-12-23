@@ -1,7 +1,5 @@
 #> skill:job/ninja/suriken/apply
 ### 雪玉を手裏剣にする
-
-
 ### 最近なげた手裏剣のリストがなければ初期化
 function #oh_my_dat:please
 execute unless data storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB.SurikenCount run data modify storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB.SurikenCount set value [{f:0},{f:0},{f:0},{f:0},{f:0},{f:0},{f:0},{f:0},{f:0},{f:0}]

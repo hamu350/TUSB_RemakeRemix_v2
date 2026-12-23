@@ -19,8 +19,6 @@
 
     # 紡がれし星光
         execute if predicate player_manager:equipment/full_set/tumugi run function player_manager:custom_item/equipments/full_set/tumugi
-
-
 # エリトラ
     # 虹
         execute if predicate player_manager:equipment/elytra/niji run function player_manager:custom_item/equipments/elytra/niji

@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_snow/
 # スノーを召喚(6000)
-
-
 # 変更点: 3分で消える
 
 ### 演出

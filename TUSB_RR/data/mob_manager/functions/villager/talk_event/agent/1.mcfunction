@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/agent/1
 # エージェントとの会話１
-
-
 ## エージェントと話したら転送コストを計算
 ## コスト = (レベル - 50) ^ 2 / 5
 scoreboard players operation @s AgentWarpCost = @s Level

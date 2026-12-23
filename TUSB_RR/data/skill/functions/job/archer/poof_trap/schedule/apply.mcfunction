@@ -1,7 +1,5 @@
 #> skill:job/archer/poof_trap/schedule/apply
 ### ニフラムトラップの効果をかける
-
-
 ### 確認は一度きり
 tag @s remove Poofable
 

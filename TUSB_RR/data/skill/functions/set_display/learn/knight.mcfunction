@@ -1,7 +1,5 @@
 #> skill:set_display/learn/knight
 # スキル習得
-
-
 scoreboard players set @s[scores={Level=1}] ShowSkill 1000
 scoreboard players set @s[scores={Level=3}] ShowSkill 1200
 scoreboard players set @s[scores={Level=5}] ShowSkill 1010

@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_petit_black/black/fall
 # ぷちブラックに落ちる処理
-
-
 # 変更点: ペットを巻き込まないように。プレイヤーは相変わらず巻き込まれます。
 
 ### 発動中のサウンド

@@ -1,7 +1,5 @@
 #> skill:job/summoner/gold_basin/schedule/fly
 ### 金タライが飛んでいる演出
-
-
 # playsound entity.experience_orb.pickup master @a[distance=..32] ~ ~ ~ 0.3 2 0.05
 # particle end_rod ~ ~ ~ 1 1 1 0.1 3 force
 

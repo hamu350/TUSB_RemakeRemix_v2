@@ -1,7 +1,5 @@
 #> world_manager:area/portal/nether/dungeon_down/close
 # 恐れ断ち切る地へのワープ閉じる
-
-
 # クリスタルのmin.min -1948 118 -55
 # 看板 -1858 78 -58
 

@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/augur/1
 # 占い師との会話１
-
-
 ## 初期会話
 tellraw @s {"translate":"[占い師] 占いの館へようこそ。エメラルド%1$s個であなたの運勢を占います。\n占いますか？ %2$s","with":[{"text":"１","color":"green","bold":true},{"text":"はい","color":"aqua","bold":true,"underlined":true,"clickEvent":{"action":"run_command","value":"/trigger AugurFlag set 1"}}]}
 

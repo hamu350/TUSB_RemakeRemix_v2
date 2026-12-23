@@ -1,7 +1,5 @@
 #> skill:job/white_mage/flower_gift/apply/
 ### 雪玉をフラワーギフトにする
-
-
 execute as @e[distance=0,type=snowball,limit=1] run function skill:job/white_mage/flower_gift/apply/snowball
 
 # 発射時攻撃判定

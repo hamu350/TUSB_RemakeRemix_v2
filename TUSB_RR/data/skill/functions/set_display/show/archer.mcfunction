@@ -1,7 +1,5 @@
 #> skill:set_display/show/archer
 # 狩人スキル名称の表示
-
-
 execute if score @s ShowSkill matches 3000 run data modify storage tusb_remake: skill_name set value "ルカナントラップ"
 execute if score @s ShowSkill matches 3001 run data modify storage tusb_remake: skill_name set value "ルカナントラップⅡ"
 execute if score @s ShowSkill matches 3002 run data modify storage tusb_remake: skill_name set value "ルカナントラップⅢ"

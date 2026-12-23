@@ -1,7 +1,5 @@
 #> skill:set_display/show/ninja
 # 忍者スキル名称の表示
-
-
 execute if score @s ShowSkill matches 2000 run data modify storage tusb_remake: skill_name set value "アイサツ"
 execute if score @s ShowSkill matches 2010 run data modify storage tusb_remake: skill_name set value "疾風"
 execute if score @s ShowSkill matches 2011 run data modify storage tusb_remake: skill_name set value "疾風Ⅱ"

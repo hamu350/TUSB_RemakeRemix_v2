@@ -1,7 +1,5 @@
 #> skill:job/black_mage/cross_fire/apply/snowball
 ### 雪玉をクロスファイアーにする
-
-
 data modify entity @s Tags set value [CrossFire,FlyingObject,Driftable,TypeChecked]
 
 execute if score _ ActivatedSkill matches 5210 run tag @s add CrossFire1

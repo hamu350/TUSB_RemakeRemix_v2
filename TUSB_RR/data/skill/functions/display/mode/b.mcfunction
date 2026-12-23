@@ -1,7 +1,5 @@
 #> skill:display/mode/b
 ## スキルテーブルを設定
-
-
 ### 
 data modify storage tusb_remake: skill_slot_title set from storage tusb_remake: skill_slot_titles.mode.b
 tellraw @s [{"text":"以下のスキルから１つを","color":"green"},{"nbt":"skill_slot_title","storage":"tusb_remake:","interpret":true},"に設定できます。"]

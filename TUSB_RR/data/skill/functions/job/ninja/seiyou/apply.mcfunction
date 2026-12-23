@@ -13,8 +13,6 @@ playsound minecraft:entity.experience_orb.pickup master @a[distance=..16] ~ ~ ~ 
 title @s times 0 70 10
 title @s subtitle {"translate":"                            %1$s Charge!","with":[{"score":{"name":"*","objective":"seiyou"}}],"color":"green","italic":true,"bold":true}
 title @s title {"text":""}
-
-
 # effect give @s[scores={seiyou=1..12}] minecraft:instant_damage 1 1
 # effect give @s[scores={seiyou=13..22}] minecraft:instant_damage 1 2
 # effect give @s[scores={seiyou=23..}] minecraft:instant_damage 1 3
@@ -28,13 +26,14 @@ title @s title {"text":""}
     execute if score @s seiyou matches 23.. run data modify storage score_damage: Argument.Damage set value 180
   # 対象を実行者にしてfunctionを実行
     execute at @s as @e[distance=..16,type=#lib:mob,tag=Enemy] run function score_damage:api/attack
+data remove storage score_damage: Argument
   # 引数を明示的にリセット
-    data remove storage score_damage: Argument
-
+    
 # 軽減不可の0.5-1.0-2.0dmg
   # 引数を設定
     data modify storage score_damage: Argument set value {Damage:4.00,EPF:0,BypassArmor:true,BypassResistance:true}
   # 対象を実行者にしてfunctionを実行
     function score_damage:api/attack
+data remove storage score_damage: Argument
   # 引数を明示的にリセット
-    data remove storage score_damage: Argument
+    

@@ -1,8 +1,6 @@
 #> skill:job/ninja/isukumi/schedule/
 ### 居縮が飛んでいるときの処理
-
-
 data modify storage tusb_remake: _ set value false
 execute as @e[type=snowball,tag=Isukumi] at @s run function skill:job/ninja/isukumi/schedule/fly
 
-execute if data storage tusb_remake: {_:true} in minecraft:overworld run schedule function skill:job/ninja/isukumi/schedule/ 1t
+execute if data storage tusb_remake: {_:true} run schedule function skill:job/ninja/isukumi/schedule/ 1t

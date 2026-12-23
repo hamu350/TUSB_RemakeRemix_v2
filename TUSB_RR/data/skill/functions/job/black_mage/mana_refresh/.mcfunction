@@ -1,7 +1,5 @@
 #> skill:job/black_mage/mana_refresh/
 # マナリフレッシュを発動させる(504X)
-
-
 playsound block.portal.trigger master @a[distance=..16] ~ ~100 ~ 0.1 2 0.4
 
 scoreboard players operation _ ActivatedSkill = @s ActivatedSkill

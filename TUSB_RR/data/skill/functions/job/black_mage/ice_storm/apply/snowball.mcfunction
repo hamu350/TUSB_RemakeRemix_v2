@@ -1,7 +1,5 @@
 #> skill:job/black_mage/ice_storm/apply/snowball
 ### 雪玉をアイスストームにする
-
-
 data modify entity @s Tags set value [IceStorm,FlyingObject,Driftable,TypeChecked]
 
 execute if score _ ActivatedSkill matches 5200 run tag @s add IceStorm1

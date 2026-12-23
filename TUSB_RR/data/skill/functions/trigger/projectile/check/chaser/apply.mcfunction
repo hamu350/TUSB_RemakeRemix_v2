@@ -1,9 +1,8 @@
 #> skill:trigger/projectile/check/chaser/apply
 # エンチェイス効果発動
-
-
 ### 矢のダメージを入れる
 function score_damage:api/attack
+data remove storage score_damage: Argument
 
 ### スキルの効果があれば付与
 scoreboard players operation @s PotentialSkill = _ PotentialSkill

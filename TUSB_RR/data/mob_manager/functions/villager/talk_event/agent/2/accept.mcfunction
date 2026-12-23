@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/agent/2/accept
 # エージェントとの会話２
-
-
 tag @s remove AgentOK
 
 ## もし転送するとき、モードスキルが設定されていたら解除する

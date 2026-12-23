@@ -1,7 +1,5 @@
 #> skill:job/archer/wild_cooking/cooked_vegetable
 # ベークドポテトを焼く
-
-
 ### リメイク：イカスミ→木炭
 execute store result score _ TUSB run clear @s #lib:cooked_vegetable 1
 execute if score _ TUSB matches 1.. run give @s minecraft:charcoal{display:{Name:'"§r焦がした芋"'}} 1

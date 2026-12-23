@@ -1,7 +1,5 @@
 #> mob_manager:entity/check_projectile
 # 飛んでいるエンティティが動かなくなったら消す
-
-
 ## 飛んでるエンティティのストレージ
 function #oh_my_dat:please
 ### エンティティの座標を取得

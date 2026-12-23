@@ -12,3 +12,4 @@
         execute store result storage score_damage: Argument.Damage double 0.6 run data get entity @s Health
     # attack
         function score_damage:api/attack
+data remove storage score_damage: Argument

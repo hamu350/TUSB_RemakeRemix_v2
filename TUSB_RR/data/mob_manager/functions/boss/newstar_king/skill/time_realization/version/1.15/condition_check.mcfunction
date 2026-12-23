@@ -1,8 +1,6 @@
 #> mob_manager:boss/newstar_king/skill/time_realization/version/1.15/condition_check
 
 # 条件をチェックします
-
-
 # Ageが0~20ならここだけをscheduleします
 
 # Ageが21~100ならハチを動かします
@@ -10,17 +8,11 @@
 # Ageが101以降なら消します
 
 # 21~100の間にプレイヤーが当たったらダメージ判定をし、該当のハチは処分されます
-
-
 # scheduleするのでasをつけろーw
 
 # これAgeを何処かに代入しないといけないのくっそだるいな
-
-
 # スポーン時にPortalcdを設定して、減ってく値を参照する形式にする
 # ageは成長するえんちちにしかはんえいされないっぽい
-
-
 # PortalCDを取得
 execute as @e[type=bee,tag=1_15_bee] store result score @s TUSB run data get entity @s PortalCooldown
 

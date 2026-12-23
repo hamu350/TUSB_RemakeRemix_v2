@@ -1,7 +1,5 @@
 #> skill:job/archer/enchase/shoot/
 # 弓矢を発射したらエンチェイスをかける
-
-
 execute if entity @s[tag=EnChase1] anchored eyes positioned ^ ^ ^ anchored feet as @e[distance=..2,type=#lib:arrow,nbt={life:0s},sort=nearest,limit=1] run function skill:job/archer/enchase/shoot/1
 execute if entity @s[tag=EnChase2] anchored eyes positioned ^ ^ ^ anchored feet as @e[distance=..2,type=#lib:arrow,nbt={life:0s},sort=nearest,limit=1] run function skill:job/archer/enchase/shoot/2
 

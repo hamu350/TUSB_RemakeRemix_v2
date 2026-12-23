@@ -1,7 +1,5 @@
 #> skill:job/black_mage/thunder_bolt/schedule/test
 # サンダーボルトの範囲をテスト
-
-
 ### 威力を設定
 execute if score @s ActivatedSkill matches 5220 run data modify storage score_damage: Argument set value {Damage:150.00,DamageType:"Projectile"}
 execute if score @s ActivatedSkill matches 5221 run data modify storage score_damage: Argument set value {Damage:250.00,DamageType:"Projectile"}

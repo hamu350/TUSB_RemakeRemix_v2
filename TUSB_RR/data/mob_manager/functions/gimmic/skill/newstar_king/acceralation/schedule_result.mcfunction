@@ -2,8 +2,6 @@
 
 # アクセラレーションスキル
 # 爆発+雷どかーん
-
-
 # 爆発はクリーパー?
 # 雷はえんちちの方じゃなくて召喚してコマンドでダメージ与える?
 # gamerule mobGriefing false
@@ -15,8 +13,6 @@ execute at @a[tag=!Spectator,tag=Boss_Fighting] run summon marker ~ ~ ~ {Tags:["
 
 # 演出
 execute at @e[type=marker,tag=acceralation] run function mob_manager:gimmic/skill/newstar_king/acceralation/particle
-
-
 # 上のやつちょっとの猶予時間の後にどーんってやってもいいよなぁ
 # 起点マーカーだしてschedule,その後範囲指定してkillかねー
 

@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_healing_cat/
 # サモンヒーリングを召喚(6050)
-
-
 # 変更点: 移動速度の低下
 
 playsound minecraft:entity.cat.ambient master @a[distance=..16] ~ ~ ~ 1 1.2 0

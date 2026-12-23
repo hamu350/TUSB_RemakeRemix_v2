@@ -1,7 +1,5 @@
 #> skill:trigger/snowball/
 # 雪玉を使った時
-
-
 execute as @s[scores={CurrentMode=2200..2209}] run function skill:job/ninja/suriken/throw
 execute as @s[scores={CurrentMode=2230..2239}] run function skill:job/ninja/isukumi/throw
 

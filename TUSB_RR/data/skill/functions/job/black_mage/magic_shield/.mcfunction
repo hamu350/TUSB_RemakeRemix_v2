@@ -1,7 +1,5 @@
 #> skill:job/black_mage/magic_shield/
 # マジックシールドを発動させる(506X)
-
-
 playsound minecraft:block.anvil.use master @a[distance=..16] ~ ~ ~ 0.5 0.5 0
 particle minecraft:crit ~ ~1 ~ 0.5 0.5 0.5 0.1 30 force
 

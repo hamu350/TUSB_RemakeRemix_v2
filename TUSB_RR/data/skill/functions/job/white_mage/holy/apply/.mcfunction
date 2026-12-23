@@ -1,7 +1,5 @@
 #> skill:job/white_mage/holy/apply/
-### 雪玉をホーリーにする
-
-
+# 投射物のデータ変更
 execute as @e[distance=0,type=snowball,limit=1] run function skill:job/white_mage/holy/apply/snowball
 
 # 発射時攻撃判定

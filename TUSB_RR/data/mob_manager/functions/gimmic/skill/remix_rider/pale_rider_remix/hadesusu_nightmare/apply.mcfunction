@@ -9,6 +9,6 @@
     title @s actionbar [{"selector":"@s","color": "dark_green","bold": true}," にハデーススナイトメアが的中した！"]
   # 対象を実行者にしてfunctionを実行
     function score_damage:api/attack
+data remove storage score_damage: Argument
   # 引数を明示的にリセット
-    data remove storage score_damage: Argument
-  
+      

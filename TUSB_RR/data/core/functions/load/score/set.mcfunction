@@ -369,8 +369,6 @@
     scoreboard players set $180*1000000 Const 180000000
     scoreboard players set $270*1000000 Const 270000000
     scoreboard players set $360*1000000 Const 360000000
-
-
     #bit周り
     scoreboard players set $2^1 Const 2
     scoreboard players set $2^2 Const 4

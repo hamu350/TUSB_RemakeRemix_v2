@@ -1,7 +1,5 @@
 #> skill:job/knight/nagi_harai/apply
 ### 薙ぎ払いの対象に効果をかける
-
-
 playsound minecraft:entity.ender_dragon.flap master @a[distance=..32] ~ ~ ~ 2 1.2 0
 particle minecraft:crit ~ ~4.5 ~ 0.3 3 0.3 0.1 50 force
 

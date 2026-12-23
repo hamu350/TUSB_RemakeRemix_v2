@@ -1,6 +1,4 @@
 #> mob_manager:boss/newstar_king/calculate_hp/health_remove
-
-
 # 最初に割合設定しないとバグると思う
 # ボスの体力を減らします
 # 102400から現在の体力を引いた値をhealthから引く？

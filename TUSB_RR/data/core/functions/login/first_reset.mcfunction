@@ -1,7 +1,5 @@
 #> core:login/first_reset
 # 初回ログイン時の安全なリセット
-
-
 scoreboard players set @s Job 0
 scoreboard players set @s HP 20
 scoreboard players set @s Food 20

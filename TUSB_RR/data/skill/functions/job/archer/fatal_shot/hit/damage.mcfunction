@@ -1,7 +1,5 @@
 #> skill:job/archer/fatal_shot/hit/damage
 # フェイタルショット効果をかける
-
-
 ### 演出する表示するカウントが残っているときだけ表示
 execute unless data storage tusb_remake: {fatal_shot_count:0} run playsound minecraft:block.fire.extinguish master @a[distance=..32] ~ ~ ~ 2 0.6 0.1
 execute unless data storage tusb_remake: {fatal_shot_count:0} run particle minecraft:witch ~ ~1 ~ 5 1 5 0.1 90 force

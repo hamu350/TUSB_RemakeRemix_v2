@@ -1,7 +1,5 @@
 #> skill:job/black_mage/hocus_pocus/invoke
 # パルプンテ
-
-
 me はパルプンテを唱えた！
 
 ### リメイク：確率はMPによらず一定に＆悪い確率を下げた

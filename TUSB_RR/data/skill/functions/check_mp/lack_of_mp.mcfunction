@@ -1,7 +1,5 @@
 #> skill:check_mp/lack_of_mp
 # MP不足時
-
-
 title @s times 0 0 20
 title @s subtitle {"text":"ＭＰが足りない！","color":"red"}
 title @s title {"text":""}

@@ -1,7 +1,5 @@
 #> skill:job/ninja/aisatsu/
 # アイサツを発動させる(200X)
-
-
 playsound minecraft:entity.iron_golem.attack master @a[distance=..16] ~ ~ ~ 1 1.4 0
 ### オジギ
 execute unless predicate lib:is_riding run tp @s ~ ~ ~ ~ 90

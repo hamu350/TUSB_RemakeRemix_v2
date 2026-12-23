@@ -1,7 +1,5 @@
 #> world_manager:area/conquer/luna
 # 夜をつかさどる島だった場合
-
-
 ### もしもまだ昼を取り戻していなければ、メッセージを出す
 execute if data storage tusb_remake: settings{force_night:true} run tellraw @a {"text":"昼を取り戻した☀","color":"gold"}
 execute if data storage tusb_remake: settings{force_night:true} run time set day

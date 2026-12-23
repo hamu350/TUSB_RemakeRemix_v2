@@ -1,7 +1,5 @@
 #> player_manager:effect/guardian_curse/
 # エルダーガーディアンの呪いを受けた時、効果を変更する
-
-
 ## ガーディアン呪い効果変更
 effect clear @s minecraft:mining_fatigue
 effect give @s minecraft:mining_fatigue 15 2

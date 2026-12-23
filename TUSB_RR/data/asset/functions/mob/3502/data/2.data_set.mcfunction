@@ -63,8 +63,6 @@
     # Attribute Modifierというものも使用可能。ただし、UUIDを指定する必要がある(めんどい)
         # data modify storage asset: mob.Attributes[{Name:generic.max_health}] append value {Modifiers:[{Amount:1,Operation:0,UUID:[I;1525,58721857,885,8867183],Name:"example_modifier"}]}
         # Operation:0はn+x+y+z、Operation:1はn×(1+x+y+z)、Operation:2はn×(1+x)×(1+y)×(1+z) Nameは必須ではなさそう
-
-
 ### アイテム
     # init
         data modify storage asset: mob.HandItems set value [{},{}]
@@ -86,8 +84,6 @@
     # 武器、防具のドロップ率を設定します。基本0で [足,脚,胴,頭]、[メインハンド,オフハンド]
         data modify storage asset: mob.ArmorDropChances set value [0.0F,0.0F,0.0F,0.01F]
         data modify storage asset: mob.HandDropChances set value [0.0F,0.0F]
-
-
 ### ActiveEffects
     # 直接nbtを指定して追加します
     #effect一覧

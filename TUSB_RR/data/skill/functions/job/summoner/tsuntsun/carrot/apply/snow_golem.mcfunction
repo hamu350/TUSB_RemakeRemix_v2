@@ -1,7 +1,5 @@
 #> skill:job/summoner/tsuntsun/carrot/apply/snow_golem
 # スノーゴーレムによる補助をかける
-
-
 playsound minecraft:block.amethyst_cluster.break master @a[distance=..16] ~ ~ ~ 1 0.72 0
 particle minecraft:snowflake ~ ~1 ~ 0.5 0.5 0.5 0 20 force
 ### レベル１

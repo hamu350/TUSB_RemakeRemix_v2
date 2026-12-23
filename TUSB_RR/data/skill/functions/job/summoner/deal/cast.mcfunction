@@ -1,7 +1,5 @@
 #> skill:job/summoner/deal/cast
 # ディール発動
-
-
 playsound minecraft:block.wool.break master @a[distance=..32] ~ ~ ~ 2 0.6 0
 
 ## リメイク：ダメージを少しアップ

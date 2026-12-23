@@ -1,7 +1,5 @@
 #> player_manager:custom_item/armor_stand/log_breaker/1/1/x
 # 看板を設置する
-
-
 execute positioned ~-9 ~ ~ run function player_manager:custom_item/armor_stand/log_breaker/1/1/z
 execute positioned ~-8 ~ ~ run function player_manager:custom_item/armor_stand/log_breaker/1/1/z
 execute positioned ~-7 ~ ~ run function player_manager:custom_item/armor_stand/log_breaker/1/1/z

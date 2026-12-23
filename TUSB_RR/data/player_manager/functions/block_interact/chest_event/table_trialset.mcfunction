@@ -1,7 +1,5 @@
 #> player_manager:block_interact/chest_event/table_trialset
 # テーブルマウンテンの試供品をリセット
-
-
 ## テーブルマウンテンの試供品のデータがなければ、データを取得
 execute unless data storage tusb_remake: settings.table_trialset run function player_manager:block_interact/chest_event/table_trial_dataset
 

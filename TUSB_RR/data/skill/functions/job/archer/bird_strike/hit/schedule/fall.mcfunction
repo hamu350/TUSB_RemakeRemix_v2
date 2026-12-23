@@ -1,7 +1,5 @@
 #> skill:job/archer/bird_strike/hit/schedule/fall
 # バードストライク効果中
-
-
 particle minecraft:cloud ~ ~ ~ 0.1 0.2 0.1 0.1 1 force
 
 execute if predicate lib:under-64 run tag @s remove FallDown

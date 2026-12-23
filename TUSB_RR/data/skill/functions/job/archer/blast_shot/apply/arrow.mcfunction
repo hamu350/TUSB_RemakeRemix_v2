@@ -1,7 +1,5 @@
 #> skill:job/archer/blast_shot/apply/arrow
 ### 矢をブラストショットにする
-
-
 ### ブラストショットのレベルを追加
 scoreboard players operation @s ProjectileSkill = _ ActivatedSkill
 

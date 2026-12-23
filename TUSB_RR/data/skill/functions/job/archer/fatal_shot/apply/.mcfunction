@@ -1,7 +1,5 @@
 #> skill:job/archer/fatal_shot/apply/
 ### 矢をフェイタルショットにする
-
-
 # execute at @s run playsound item.flintandsteel.use master @a[distance=..16] ~ ~ ~ 1 1.2 0
 # タグ判別追加
 execute as @e[distance=0,tag=!FatalShot,type=#lib:arrow,limit=1] run function skill:job/archer/fatal_shot/apply/arrow

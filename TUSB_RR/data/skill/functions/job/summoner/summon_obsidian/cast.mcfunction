@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_obsidian/cast
 # 黒曜石を召喚
-
-
 playsound minecraft:entity.zombie.attack_iron_door master @a[distance=..16] ~ ~ ~ 1 0.6 0
 particle minecraft:dragon_breath ~ ~ ~ 0.5 0.5 0.5 0.1 30 force
 

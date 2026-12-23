@@ -1,7 +1,5 @@
 #> player_manager:block_interact/item_frame_event/table_mountain_capsule/check
 # ガチャガチャ回した
-
-
 ### エメラルドブロックだった時
 ### 回転を記録
 data modify entity @s Item.tag.Rotations append from entity @s ItemRotation

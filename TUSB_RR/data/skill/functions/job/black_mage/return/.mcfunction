@@ -1,7 +1,5 @@
 #> skill:job/black_mage/return/
 # ルーラを発動させる(507X)
-
-
 ### 一回ライトブロックがあったら空気に置き換え
 execute store success storage tusb_remake: test byte 1 run fill ~ 320 ~ ~ 320 ~ air replace light
 ### 頭上の障害物の数を取得

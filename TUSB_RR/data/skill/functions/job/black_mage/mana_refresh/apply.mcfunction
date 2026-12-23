@@ -1,7 +1,5 @@
 #> skill:job/black_mage/mana_refresh/apply
 # マナリフレッシュをかける
-
-
 ### レベル１
 execute if score _ ActivatedSkill matches 5040 unless score @s ManaRefresh matches 30.. run scoreboard players set @s ManaRefresh 30
 ### レベル２

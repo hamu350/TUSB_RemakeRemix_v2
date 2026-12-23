@@ -1,7 +1,5 @@
 #> skill:job/ninja/suriken/count/shift
 ### 最近投げた手裏剣の履歴を更新
-
-
 ### 手裏剣の履歴をずらす
 function #oh_my_dat:please
 data remove storage oh_my_dat: _[-4][-4][-4][-4].[-4][-4][-4][-4].TUSB.SurikenCount[0]

@@ -1,6 +1,4 @@
 #> mob_manager:boss/newstar_king/skill/time_realization/version/1_18
-
-
 # ジャンプ不可
 effect give @a[tag=Boss_Fighting] jump_boost 10 200
 # potion summon

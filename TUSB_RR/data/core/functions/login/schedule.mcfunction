@@ -1,7 +1,5 @@
 #> core:login/schedule
 # ログイン時にエラーがない場合の処理
-
-
 ### もし職業があれば、現在のスキル設定を表示
 execute as @a[tag=LoginMessage,scores={Job=1..}] run function player_manager:show_text/skill
 ### もし観光モードなら、それを表示

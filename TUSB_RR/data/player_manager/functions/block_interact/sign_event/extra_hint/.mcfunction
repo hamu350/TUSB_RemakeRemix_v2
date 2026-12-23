@@ -1,7 +1,5 @@
 #> player_manager:block_interact/sign_event/extra_hint/
 # エクストラドメインのヒント看板
-
-
 tellraw @s {"text":"～このチェストの鍵のヒント～","color":"white","bold":true,"underlined":true}
 playsound entity.experience_orb.pickup master @s ~ ~ ~ 1 0.5 0
 particle enchant ~ ~1 ~ 0.1 0.1 0.1 1 90

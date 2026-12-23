@@ -1,7 +1,5 @@
 #> skill:job/knight/phalanx/
 # ファランクスを発動させる(100X)
-
-
 playsound minecraft:block.anvil.use master @a[distance=..16] ~ ~ ~ 1 1.4 0
 
 scoreboard players operation _ ActivatedSkill = @s ActivatedSkill

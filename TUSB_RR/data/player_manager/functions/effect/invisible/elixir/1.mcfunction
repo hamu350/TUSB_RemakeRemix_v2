@@ -1,7 +1,5 @@
 #> player_manager:effect/invisible/elixir/1
 # 透明化がかかっている場合、それに応じて特殊効果をかける
-
-
 ### HP回復
 scoreboard players operation @s HealCount += @s HPMax
 ### MP回復

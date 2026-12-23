@@ -1,7 +1,5 @@
 #> skill:job/white_mage/baall/
 # バオルを発動させる(404X)
-
-
 ### リメイク：効果時間30秒アップ
 playsound minecraft:entity.firework_rocket.launch master @a[distance=..16] ~ ~ ~ 1 2 0
 effect give @a[distance=..15] minecraft:fire_resistance 60 0

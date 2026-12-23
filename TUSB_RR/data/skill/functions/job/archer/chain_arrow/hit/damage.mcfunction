@@ -10,3 +10,4 @@ execute store result storage tusb_remake: chain_arrow_count int 0.9999999999 run
 
 ### ダメージを入れる
 function score_damage:api/attack
+data remove storage score_damage: Argument

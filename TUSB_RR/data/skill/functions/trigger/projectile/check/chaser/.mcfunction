@@ -1,7 +1,5 @@
 #> skill:trigger/projectile/check/chaser/
 # エンチェイス
-
-
 data modify storage score_damage: Argument set value {Damage:0.00,DamageType:"Projectile"}
 execute store result storage score_damage: Argument.Damage double 0.01 run data get entity @s damage 250
 

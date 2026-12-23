@@ -1,7 +1,5 @@
 #> player_manager:block_interact/item_frame_event/table_mountain_capsule/return
 # ガチャガチャの中身を返す
-
-
 ### 額縁の中身がエメラルドブロックじゃなかったら
 ### アイテムを返却
 summon minecraft:item ~ ~ ~ {Item:{id:"minecraft:white_wool",Count:1b},PickupDelay:1s,Tags:[CapsuleReturn]}

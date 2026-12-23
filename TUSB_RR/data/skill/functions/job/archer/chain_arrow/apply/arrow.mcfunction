@@ -1,7 +1,5 @@
 #> skill:job/archer/chain_arrow/apply/arrow
 ### 矢をチェインアローにする
-
-
 ### damage * 100 + 10000
 execute store result score @s ProjectileSkill run data get entity @s damage 100
 scoreboard players add @s ProjectileSkill 10000

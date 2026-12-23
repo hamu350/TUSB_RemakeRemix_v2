@@ -1,7 +1,5 @@
 #> skill:job/black_mage/hocus_pocus/chance/8
 # パルプンテ
-
-
 ### ８
 me 達の感覚が研ぎ澄まされた。
 effect give @a[distance=..15] minecraft:night_vision 30 4 false

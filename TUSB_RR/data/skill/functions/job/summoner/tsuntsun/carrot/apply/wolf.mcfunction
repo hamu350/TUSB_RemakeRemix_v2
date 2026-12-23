@@ -1,7 +1,5 @@
 #> skill:job/summoner/tsuntsun/carrot/apply/wolf
 # ウルフによる補助をかける
-
-
 playsound minecraft:entity.wolf.growl master @a[distance=..16] ~ ~ ~ 1 0.8 0
 particle minecraft:angry_villager ~ ~0.5 ~ 0.5 0.5 0.5 0 5 force
 ### リメイク：効果量アップ

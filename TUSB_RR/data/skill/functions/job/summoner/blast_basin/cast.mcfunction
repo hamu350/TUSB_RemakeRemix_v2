@@ -1,7 +1,5 @@
 #> skill:job/summoner/blast_basin/cast
 # きらきらタライ発動
-
-
 execute as @e[distance=..15,type=#lib:mob,tag=Enemy] at @s anchored eyes positioned ^ ^ ^ anchored feet positioned ~ ~1.0 ~ run function skill:job/summoner/blast_basin/summon
 
 execute in minecraft:overworld run schedule function skill:job/summoner/blast_basin/schedule/ 1t

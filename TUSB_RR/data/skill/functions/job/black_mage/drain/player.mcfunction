@@ -1,7 +1,5 @@
 #> skill:job/black_mage/drain/player
 # ドレインで吸う側
-
-
 ### 
 particle minecraft:portal ~ ~1.5 ~ 0.1 0.1 0.1 1 90 force
 

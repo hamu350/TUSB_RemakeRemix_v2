@@ -1,7 +1,5 @@
 #> skill:job/ninja/tsuremai/apply
 ### 流し斬りがヒットした敵に効果をかける
-
-
 # あまりにも強すぎるのでTLEでの連舞はナーフする
 
 # multiの部分を0.3から0.2へ

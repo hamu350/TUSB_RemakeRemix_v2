@@ -1,7 +1,5 @@
 #> skill:job/knight/iron_will/rollback
 #
-
-
 function #oh_my_dat:please
 tag @s add IronWillRollbackTarget
 

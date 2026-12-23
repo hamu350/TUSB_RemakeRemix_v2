@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/augur/trigger/yes
 # 占い師との会話処理
-
-
 ### 近くでYESだったら支払い
 scoreboard players set _ TUSB 1
 function mob_manager:villager/talk_event/pay/

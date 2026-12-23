@@ -1,7 +1,5 @@
 #> skill:job/knight/iron_will/
 # アイアンウィル発動(101X)
-
-
 playsound block.anvil.land master @a[distance=..16] ~ ~ ~ 1 1.4 0
 particle crit ~ ~1 ~ 0.5 0.5 0.5 0.5 30 force
 

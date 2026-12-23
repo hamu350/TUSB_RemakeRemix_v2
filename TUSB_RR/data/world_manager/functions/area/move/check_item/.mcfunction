@@ -1,7 +1,5 @@
 #> world_manager:area/move/check_item/
 # エリア移動した時のアイテム持ち込み判定
-
-
 ### エリア処理持ち込み判定 BringItemError 
 scoreboard players set @s[tag=IgnoreEnderChest] EnderChestOpened 0
 tag @s[tag=IgnoreEnderChest] remove IgnoreEnderChest

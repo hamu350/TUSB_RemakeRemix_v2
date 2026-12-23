@@ -1,7 +1,5 @@
 #> skill:job/archer/energy_save/
 # エナジーセーブ付与(306X)
-
-
 playsound minecraft:entity.enderman.teleport master @a[distance=..16] ~ ~ ~ 1 1.4 0
 
 scoreboard players operation _ ActivatedSkill = @s ActivatedSkill

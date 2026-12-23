@@ -7,6 +7,4 @@ execute as @e[distance=..0.01,type=minecraft:marker,tag=MusouPoint] store result
 execute as @e[distance=..30,type=#lib:mob,tag=Enemy] at @s run particle dragon_breath ~ ~1 ~ 0.6 0.8 0.6 0.5 30 force
 execute as @e[distance=..30,type=#lib:mob,tag=Enemy] at @s run playsound item.totem.use master @a[distance=..16] ~ ~ ~ 1 2 0
 execute as @e[distance=..30,type=#lib:mob,tag=Enemy] at @s run playsound entity.lightning_bolt.thunder master @a[distance=..16] ~ ~ ~ 1 2 0.1
-
-
 schedule function skill:job/knight/musou/slash/ 10t append

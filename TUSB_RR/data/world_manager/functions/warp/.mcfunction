@@ -1,7 +1,5 @@
 #> world_manager:warp/
 ## ワープをチェックして実行
-
-
 ### オーバーワールドでのチェック
 execute if entity @s[nbt={Dimension:"minecraft:overworld"}] run function world_manager:warp/overworld/
 ### ネザーでのチェック

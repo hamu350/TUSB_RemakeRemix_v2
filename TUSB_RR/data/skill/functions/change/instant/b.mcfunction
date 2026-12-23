@@ -1,7 +1,5 @@
 #> skill:change/instant/b
 # スキル変更
-
-
 ### 設定するスロットの名称を取得
 data modify storage tusb_remake: skill_slot_title set from storage tusb_remake: skill_slot_titles.instant.b
 

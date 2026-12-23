@@ -1,7 +1,5 @@
 #> player_manager:block_interact/sign_event/sand_bag/zombie
 # スキル設定場のサンドバッグ看板
-
-
 summon minecraft:zombie -2727 89 -417 {DeathLootTable:"minecraft:empty",Attributes:[{Name:"minecraft:generic.attack_damage",Base:0d}],ArmorItems:[{},{},{},{id:"minecraft:poppy"}],Tags:[SandBag]}
 particle minecraft:block minecraft:warped_planks -2727 89 -417 1 3 1 0 200
 playsound minecraft:entity.generic.swim master @a[distance=..10]

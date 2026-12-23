@@ -1,7 +1,5 @@
 #> skill:job/archer/stakes_fire/apply/lose
 ### ステークスファイアで負けた
-
-
 ### 賭けに負けた矢のデータを作成する
 data modify storage tusb_remake: stakes_tag set value {Tags:[Arrow,StatesFire,StakesLose,FlyingObject,Driftable,TypeChecked],damage:0d}
 

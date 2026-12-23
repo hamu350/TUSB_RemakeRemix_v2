@@ -13,7 +13,9 @@ execute if score _ PotentialSkill matches 3251..3259 run data modify storage sco
 
 ### ブラストショットのレベルに応じて呼び出し
 execute if score _ PotentialSkill matches 3250 as @e[distance=..3,type=#lib:mob,tag=Enemy] run function score_damage:api/attack
+data remove storage score_damage: Argument
 execute if score _ PotentialSkill matches 3251..3259 as @e[distance=..6,type=#lib:mob,tag=Enemy] run function score_damage:api/attack
+data remove storage score_damage: Argument
 
 ### サバイバルエリアなら爆発させる
 execute if predicate world_manager:area/survival run function skill:job/archer/ghast_cannon/hit/blast

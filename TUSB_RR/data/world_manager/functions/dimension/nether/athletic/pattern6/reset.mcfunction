@@ -1,7 +1,5 @@
 #> world_manager:dimension/nether/athletic/pattern6/reset
 # パターン６開始
-
-
 fill -470 66 1203 -449 70 1202 air replace minecraft:jack_o_lantern
 
 fill -469 61 1200 -450 77 1200 minecraft:air replace #minecraft:terracotta

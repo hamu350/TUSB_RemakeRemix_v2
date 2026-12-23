@@ -13,5 +13,6 @@ effect give @a[distance=..20] strength 5 11 true
 execute as @a[distance=..20] run function player_manager:effect/clear_bad_effect
 ### ダメージを与える
 function score_damage:api/attack
+data remove storage score_damage: Argument
 
 data modify storage tusb_remake: hit set value true

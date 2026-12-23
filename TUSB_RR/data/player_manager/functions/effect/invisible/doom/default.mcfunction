@@ -1,8 +1,6 @@
 #> player_manager:effect/invisible/doom/default
 
 # 死の宣告の処理
-
-
 ## 死の宣告
 scoreboard players remove @s DoomSecond 1
 scoreboard players remove @s[scores={DoomSecond=..0}] Doom 1

@@ -1,7 +1,5 @@
 #> skill:set_display/learn/ninja
 # スキル習得
-
-
 # tag=ShowNewSkill,score_Level_min=(\d+),score_Level=(\d+),score_Job_min=2,score_Job=2
 
 scoreboard players set @s[scores={Level=1}] ShowSkill 2000

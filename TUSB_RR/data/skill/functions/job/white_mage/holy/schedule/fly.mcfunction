@@ -1,7 +1,5 @@
 #> skill:job/white_mage/holy/schedule/fly
 ### ホーリーが飛んでいる演出
-
-
 # 変更点: 範囲を8mから6mに
 # 戻したった
 

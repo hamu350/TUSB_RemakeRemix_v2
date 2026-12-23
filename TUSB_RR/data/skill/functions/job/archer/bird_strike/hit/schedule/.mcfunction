@@ -4,4 +4,4 @@
 data modify storage tusb_remake: _ set value false
 execute as @e[tag=FallDown] at @s run function skill:job/archer/bird_strike/hit/schedule/fall
 
-execute if data storage tusb_remake: {_:true} in minecraft:overworld run schedule function skill:job/archer/bird_strike/hit/schedule/ 1t
+execute if data storage tusb_remake: {_:true} run schedule function skill:job/archer/bird_strike/hit/schedule/ 1t

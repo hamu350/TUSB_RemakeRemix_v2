@@ -1,10 +1,8 @@
 #> skill:job/summoner/summon_glider/schedule/
 ### サモンバルーンの発射の音
-
-
 data modify storage tusb_remake: _ set value false
 execute if entity @e[type=phantom,tag=Glider] as @a if predicate skill:on_glider at @s run function skill:job/summoner/summon_glider/schedule/check
 
 execute if data storage tusb_remake: {_:false} run function skill:job/summoner/summon_glider/schedule/test
 
-execute if data storage tusb_remake: {_:true} in minecraft:overworld run schedule function skill:job/summoner/summon_glider/schedule/ 1t
+execute if data storage tusb_remake: {_:true} run schedule function skill:job/summoner/summon_glider/schedule/ 1t

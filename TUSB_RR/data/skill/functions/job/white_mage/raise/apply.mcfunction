@@ -1,7 +1,5 @@
 #> skill:job/white_mage/raise/apply
 # レイズをかける
-
-
 playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 1 1.2 0
 particle minecraft:firework ~ ~ ~ 0.5 0.5 0.5 0.1 30 force
 tag @s add Raise

@@ -1,7 +1,5 @@
 #> skill:job/black_mage/ranaruta/turn
 # ラナルータ
-
-
 ### 昼夜を逆転させる
 time add 12000t
 

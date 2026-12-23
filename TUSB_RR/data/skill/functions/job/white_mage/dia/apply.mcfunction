@@ -1,7 +1,5 @@
 #> skill:job/white_mage/dia/apply
 ### 雪玉をディアにする
-
-
 data merge entity @s {Tags:[Dia,Projectile,FlyingObject,Driftable,TypeChecked],NoGravity:true}
 scoreboard players operation @s ProjectileSkill = _ ActivatedSkill
 

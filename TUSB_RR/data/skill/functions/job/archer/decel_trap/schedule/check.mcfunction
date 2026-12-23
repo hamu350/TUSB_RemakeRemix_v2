@@ -1,7 +1,5 @@
 #> skill:job/archer/decel_trap/schedule/check
 ### ボミオストラップの効果判定
-
-
 playsound minecraft:entity.chicken.step master @a[distance=..16] ~ ~ ~ 0.15 2 0
 
 ### パーティクル表示

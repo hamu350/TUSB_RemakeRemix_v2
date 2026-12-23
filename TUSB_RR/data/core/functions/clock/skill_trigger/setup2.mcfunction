@@ -1,7 +1,5 @@
 #> core:clock/skill_trigger/setup2
 #
-
-
 ### 前のHPから今のHPを引く
 scoreboard players operation @s DamageResisted = @s HP
 execute store result storage tusb_remake: _ int 10 run scoreboard players operation @s DamageResisted -= @s HPChanging

@@ -1,7 +1,5 @@
 #> mob_manager:villager/talk_event/old_shopstaff/
 # 古い交易島村人に話しかけた時
-
-
 tag @s add TalkingToOldStaff
 
 ### 農業家

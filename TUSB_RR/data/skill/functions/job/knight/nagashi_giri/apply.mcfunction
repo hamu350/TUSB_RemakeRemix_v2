@@ -1,7 +1,5 @@
 #> skill:job/knight/nagashi_giri/apply
 ### 流し斬りがヒットした敵に効果をかける
-
-
 playsound minecraft:entity.iron_golem.death master @a[distance=..16] ~ ~ ~ 1 2 0
 particle minecraft:witch ~ ~1 ~ 0.5 0.5 0.5 0.1 30 force
 

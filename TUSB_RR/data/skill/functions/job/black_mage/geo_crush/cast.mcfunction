@@ -1,7 +1,5 @@
 #> skill:job/black_mage/geo_crush/cast
 # ジオクラッシュ発動
-
-
 # 変更点: ダメージの増加
 
 playsound entity.wither.hurt master @a[distance=..32] ~ ~ ~ 2 0.5 0.1
@@ -14,3 +12,4 @@ execute if score @s ActivatedSkill matches 5231 run data modify storage score_da
 execute if score @s ActivatedSkill matches 5232..5239 run data modify storage score_damage: Argument set value {Damage:200.00,DamageType:"Projectile"}
 
 execute positioned ~-15 ~-2 ~-15 as @e[dx=30,dy=4,dz=30,type=#lib:mob,tag=Enemy] at @s unless block ~ ~-1 ~ minecraft:air run function score_damage:api/attack
+data remove storage score_damage: Argument

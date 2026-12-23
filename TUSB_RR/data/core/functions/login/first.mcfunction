@@ -1,7 +1,5 @@
 #> core:login/first
 # 初回ログイン時にだけする処理
-
-
 ### 最初は通常世界にいることにする -> 最初にクラウディアに出てくると、タイトルが表示される
 scoreboard players add @s USBDimension 0
 ### 空腹関係の何かのトリガー

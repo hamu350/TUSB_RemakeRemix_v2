@@ -1,7 +1,5 @@
 #> skill:job/archer/chain_arrow/apply/
 ### 矢をチェインアローにする
-
-
 execute at @s run playsound entity.mooshroom.shear master @a[distance=..32] ~ ~ ~ 0.2 1.2 0
 execute at @s run particle explosion ~ ~-0.3 ~ 0 0 0 0 1 force
 # タグ判別追加

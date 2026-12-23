@@ -1,7 +1,5 @@
 #> skill:job/ninja/suiton/
 # 水遁を発動させる(202X)
-
-
 playsound minecraft:entity.wolf.pant master @a[distance=..16] ~ ~ ~ 1 0.5 0
 
 execute unless predicate player_manager:is_sneaking run function skill:job/ninja/suiton/apply

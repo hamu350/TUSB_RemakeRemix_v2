@@ -1,7 +1,5 @@
 #> skill:job/black_mage/return/schedule/return
 # ルーラ待機(507X)
-
-
 title @s actionbar {"text":"ルーラ発動！！","color":"dark_aqua","bold":true}
 
 ### 交易島に戻す

@@ -1,7 +1,5 @@
 #> skill:job/white_mage/raise/return
 # レイズでもどる
-
-
 tag @s remove Raise
 
 ### 死んだ場所を取り出す

@@ -1,7 +1,5 @@
 #> skill:job/ninja/kazakiri/check
 # 風切の継続チェック(207X)
-
-
 scoreboard players remove @s Kazakiri 1
 
 playsound minecraft:entity.ender_dragon.flap master @a[distance=..16] ~ ~ ~ 0.5 1.6 0

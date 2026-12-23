@@ -1,7 +1,5 @@
 #> core:load_chunk
 ## チャンクを読み込む
-
-
 ### 現在地点がforceloadされているかチェック
 execute store result storage tusb_remake: _ byte 1 run forceload query ~ ~
 ### チャンク読み込み

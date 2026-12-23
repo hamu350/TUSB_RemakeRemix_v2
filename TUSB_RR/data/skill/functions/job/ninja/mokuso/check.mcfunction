@@ -1,7 +1,5 @@
 #> skill:job/ninja/mokuso/check
 # 黙想の継続チェック(204X)
-
-
 ### 継続チェック
 tag @s remove Mokuso
 tag @s[scores={WalkOneCm=..5,SprintOneCm=..5,CrouchOneCm=..5}] add Mokuso

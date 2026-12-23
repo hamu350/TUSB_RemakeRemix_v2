@@ -1,7 +1,5 @@
 #> player_manager:job/pick_exp/
 # 経験値取得処理
-
-
 ### ネザースターの所持数を取得
 execute store result score @s ItemCount run clear @s minecraft:nether_star
 execute store result score _ _ run clear @s minecraft:heart_of_the_sea

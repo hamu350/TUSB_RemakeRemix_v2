@@ -1,7 +1,5 @@
 #> skill:job/summoner/summon_merchant/
 # 商人を召喚(6010)
-
-
 # 変更点: 3分で消える
 
 ### 演出

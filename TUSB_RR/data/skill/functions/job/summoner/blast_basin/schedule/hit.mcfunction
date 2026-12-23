@@ -1,7 +1,5 @@
 #> skill:job/summoner/blast_basin/schedule/hit
 # きらきらタライが当たった時
-
-
 ### 演出
 particle minecraft:explosion_emitter ~ ~ ~ 0 0 0 0 1 force
 playsound minecraft:entity.generic.explode master @a[distance=..16] ~ ~ ~ 1 1 0

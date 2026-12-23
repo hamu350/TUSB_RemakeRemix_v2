@@ -1,7 +1,5 @@
 #> skill:change/get_skill_level
 # レベルチェック
-
-
 ### 習得レベルを満たしていたらスキルのレベル+1
 execute store result score _ Level run data get storage tusb_remake: change_skill.level[-1]
 data remove storage tusb_remake: change_skill.level[-1]

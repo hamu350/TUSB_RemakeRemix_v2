@@ -1,6 +1,4 @@
 #> skill:job/black_mage/ranaruta/
 # ラナルータ
-
-
 execute if data storage tusb_remake: settings{force_night:true} run tellraw @s {"text":"先に昼を取り戻さなくては…。","color":"light_purple"}
 execute unless data storage tusb_remake: settings{force_night:true} run function skill:job/black_mage/ranaruta/turn

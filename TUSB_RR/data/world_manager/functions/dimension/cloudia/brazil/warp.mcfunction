@@ -1,7 +1,5 @@
 #> world_manager:dimension/cloudia/brazil/warp
 # ブラジルワープ
-
-
 ## 職業がないときハローワークに飛ぶ
 clear @s[scores={MPMax=..101}] minecraft:white_wool
 give @s[scores={Job=..0}] minecraft:white_wool 16

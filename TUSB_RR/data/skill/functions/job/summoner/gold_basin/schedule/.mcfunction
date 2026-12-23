@@ -1,9 +1,7 @@
 #> skill:job/summoner/gold_basin/schedule/
 ### 金タライが飛んでいるときの処理
-
-
 data modify storage tusb_remake: _ set value false
 data modify storage score_damage: Argument set value {Damage:25.00}
 execute as @e[type=falling_block,tag=KanaTarai] at @s run function skill:job/summoner/gold_basin/schedule/fly
 
-execute if data storage tusb_remake: {_:true} in minecraft:overworld run schedule function skill:job/summoner/gold_basin/schedule/ 1t
+execute if data storage tusb_remake: {_:true} run schedule function skill:job/summoner/gold_basin/schedule/ 1t
