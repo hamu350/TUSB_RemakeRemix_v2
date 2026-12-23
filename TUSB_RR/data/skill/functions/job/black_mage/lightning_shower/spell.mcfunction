@@ -7,4 +7,4 @@ scoreboard players operation @s MPConsumption = @s CurrentModeCost
 function skill:check_mp/
 # act
 scoreboard players operation _ ActivatedSkill = @s ActivatedSkill
-execute if score _ ActivatedSkill matches 5270..5279 run function skill:job/black_mage/lightning_shower/cast
+execute if score _ ActivatedSkill matches 5270..5279 run function skill:job/black_mage/lightning_shower/summon

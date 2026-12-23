@@ -1,6 +1,7 @@
 #> skill:job/archer/crazy/summon
 
 # 召喚
+kill @e[type=minecraft:armor_stand,tag=Crazy]
 summon armor_stand ~ ~ ~ {Tags:[Crazy,CooldownRequired],PortalCooldown:220,Marker:true,Invisible:true,Invulnerable:true,Small:true,NoGravity:true,NoBasePlate:true}
 
 # ダメージ
