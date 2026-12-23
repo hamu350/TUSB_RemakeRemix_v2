@@ -59,9 +59,6 @@
 # 死の宣告
     execute as @a[tag=Doom] run function player_manager:effect/invisible/doom/count
 
-# 空腹ペナルティ
-    execute as @a[nbt={ActiveEffects:[{Id:17}]}] if score @s MP matches 1.. run scoreboard players remove @s MP 10
-
 # サバイバルスポナー処理
     execute as @e[type=minecraft:spawner_minecart,tag=SpawnerCore] at @s if block ~ ~ ~ minecraft:air run kill @s
     execute as @e[type=minecraft:armor_stand,tag=Spawner] at @s unless entity @e[type=minecraft:spawner_minecart,tag=SpawnerCore,distance=..0.99] run kill @s

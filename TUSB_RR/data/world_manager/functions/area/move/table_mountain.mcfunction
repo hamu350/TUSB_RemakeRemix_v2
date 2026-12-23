@@ -12,8 +12,5 @@ data modify storage tusb_remake: area_name.table_mountain set value "テーブ�
 ### Adv処理
 tag @s add Adv
 
-### 手持ちアイテムがないはずなのでクリアしちゃえ！！
-clear @s[gamemode=!creative]
-
 # 向きを調整
 execute at @s run tp @s ~ ~ ~ 180 0

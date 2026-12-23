@@ -28,6 +28,9 @@
 # MP自然回復
     execute as @a[scores={CoolTickCounter=1..}] unless score @s MP >= @s MPMax run function player_manager:mp/natural
 
+# 空腹ペナルティ
+    execute as @a[nbt={ActiveEffects:[{Id:17}]}] if score @s MP matches 1.. run scoreboard players remove @s MP 2
+
 # 島攻略
     execute as @a[scores={UseEnderEye=1..}] at @s run function world_manager:area/conquer/
 
