@@ -31,4 +31,4 @@ scoreboard players set @s[scores={Level=49}] ShowSkill 3251
 scoreboard players set @s[scores={Level=50}] ShowSkill 3260
 scoreboard players set @s[scores={Level=75}] ShowSkill 3270
 scoreboard players set @s[scores={Level=100}] ShowSkill 3280
-scoreboard players set @s[scores={Level=150}] ShowSkill 3290
+scoreboard players set @s[scores={Level=100}] ShowSkill 3290

@@ -8,4 +8,4 @@ scoreboard players operation @s MPConsumption = @s CurrentModeCost
 function skill:check_mp/
 
 scoreboard players operation _ ActivatedSkill = @s ActivatedSkill
-execute if score _ ActivatedSkill matches 2270..2279 run function skill:job/ninja/syungokusatsu/punch/apply
+execute if score _ ActivatedSkill matches 2260..2269 run function skill:job/ninja/syungokusatsu/punch/apply

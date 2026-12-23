@@ -1,7 +1,7 @@
 #> skill:trigger/carrot_stick/
 # ニンジン棒を使った時
 
-execute as @s[scores={CurrentMode=2270..2279}] run function skill:job/ninja/syungokusatsu/carrot/spell
+execute as @s[scores={CurrentMode=2260..2269}] run function skill:job/ninja/syungokusatsu/carrot/spell
 execute as @s[scores={CurrentMode=3290..3299}] run function skill:job/archer/crazy/spell
 execute as @s[scores={CurrentMode=4200..4209}] run function skill:job/white_mage/cure/spell
 execute as @s[scores={CurrentMode=4240..4249}] run function skill:job/white_mage/tenki/spell

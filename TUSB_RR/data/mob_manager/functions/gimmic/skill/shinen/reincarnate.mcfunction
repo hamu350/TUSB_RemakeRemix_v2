@@ -16,31 +16,33 @@ function api:random/update
 scoreboard players set _ TUSB 7
 scoreboard players operation @s Random %= _ TUSB
 
-execute if score @s Random matches 0 run function asset:mob/0193/summon/2.summon
-execute if score @s Random matches 1 run function asset:mob/0158/summon/2.summon
-execute if score @s Random matches 3 run function asset:mob/0160/summon/2.summon
-execute if score @s Random matches 4 run function asset:mob/0162/summon/2.summon
-execute if score @s Random matches 5 run function asset:mob/0159/summon/2.summon
-execute if score @s Random matches 6 run function asset:mob/0163/summon/2.summon
+execute if score @s Random matches 0 run function asset:mob/0141/summon/2.summon
+execute if score @s Random matches 1 run function asset:mob/0142/summon/2.summon
+execute if score @s Random matches 3 run function asset:mob/0143/summon/2.summon
+execute if score @s Random matches 4 run function asset:mob/0144/summon/2.summon
+execute if score @s Random matches 5 run function asset:mob/0145/summon/2.summon
+execute if score @s Random matches 6 run function asset:mob/0146/summon/2.summon
 
+# 乱数を生成 x3
 function api:random/update
 scoreboard players set _ TUSB 7
 scoreboard players operation @s Random %= _ TUSB
 
-execute if score @s Random matches 0 run function asset:mob/0193/summon/2.summon
-execute if score @s Random matches 1 run function asset:mob/0158/summon/2.summon
-execute if score @s Random matches 3 run function asset:mob/0160/summon/2.summon
-execute if score @s Random matches 4 run function asset:mob/0162/summon/2.summon
-execute if score @s Random matches 5 run function asset:mob/0159/summon/2.summon
-execute if score @s Random matches 6 run function asset:mob/0163/summon/2.summon
+execute if score @s Random matches 0 run function asset:mob/0141/summon/2.summon
+execute if score @s Random matches 1 run function asset:mob/0142/summon/2.summon
+execute if score @s Random matches 3 run function asset:mob/0143/summon/2.summon
+execute if score @s Random matches 4 run function asset:mob/0144/summon/2.summon
+execute if score @s Random matches 5 run function asset:mob/0145/summon/2.summon
+execute if score @s Random matches 6 run function asset:mob/0146/summon/2.summon
 
+# 乱数を生成 x3
 function api:random/update
 scoreboard players set _ TUSB 7
 scoreboard players operation @s Random %= _ TUSB
 
-execute if score @s Random matches 0 run function asset:mob/0193/summon/2.summon
-execute if score @s Random matches 1 run function asset:mob/0158/summon/2.summon
-execute if score @s Random matches 3 run function asset:mob/0160/summon/2.summon
-execute if score @s Random matches 4 run function asset:mob/0162/summon/2.summon
-execute if score @s Random matches 5 run function asset:mob/0159/summon/2.summon
-execute if score @s Random matches 6 run function asset:mob/0163/summon/2.summon
+execute if score @s Random matches 0 run function asset:mob/0141/summon/2.summon
+execute if score @s Random matches 1 run function asset:mob/0142/summon/2.summon
+execute if score @s Random matches 3 run function asset:mob/0143/summon/2.summon
+execute if score @s Random matches 4 run function asset:mob/0144/summon/2.summon
+execute if score @s Random matches 5 run function asset:mob/0145/summon/2.summon
+execute if score @s Random matches 6 run function asset:mob/0146/summon/2.summon

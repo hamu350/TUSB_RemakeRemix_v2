@@ -4,4 +4,4 @@ execute as @e[tag=waltz] at @s run particle sweep_attack ~ ~ ~ 4 4 4 0.1 80 forc
 execute as @e[tag=waltz] at @s run function skill:job/knight/waltz/otomitame
 data modify storage score_damage: Argument set value {Damage:25.00,DamageType:"None"}
 execute at @e[tag=waltz] as @e[tag=Enemy,type=#lib:mob,distance=..60] run function score_damage:api/attack
-execute if data storage tusb_remake: {_:true} in minecraft:overworld run schedule function skill:job/knight/waltz/hit 1t
+schedule function skill:job/knight/waltz/hit 1t

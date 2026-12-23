@@ -13,7 +13,7 @@ execute as @s[scores={CurrentMode=1250..1259},predicate=lib:has_sword] run funct
 ### 連舞
 execute as @s[scores={CurrentMode=2210..2219}] run function skill:job/ninja/tsuremai/hit
 ### 瞬獄殺
-execute as @s[scores={CurrentMode=2270..2279}] run function skill:job/ninja/syungokusatsu/punch/hit
+execute as @s[scores={CurrentMode=2260..2269}] run function skill:job/ninja/syungokusatsu/punch/hit
 ### 夢想
 execute as @s[scores={CurrentMode=1270..1279},predicate=lib:has_sword] run function skill:job/knight/musou/hit
 ### ブレードワルツ
