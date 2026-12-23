@@ -1,0 +1,7 @@
+#> asset:mob/6000/data/2.data_set
+#
+# 6000.the_Boiled_one
+
+# The Boiled One
+
+data modify storage asset: mob set value {id:"minecraft:villager",Tags:["Garbage"],Passengers:[{id:"minecraft:zombie",Silent:1b,AbsorptionAmount:1600f,IsBaby:1b,CustomName:'{"text":"The Boiled One","color":"dark_red","bold":true,"italic":true}',HandItems:[{id:"minecraft:netherite_sword",Count:1b,tag:{display:{Name:'{"text":"THE BOILED ONE PHENOMENON","color":"dark_red","bold":true,"italic":true}'},Unbreakable:1b,Enchantments:[{}]}},{}],ArmorItems:[{id:"minecraft:leather_boots",Count:1b,tag:{display:{color:0},Enchantments:[{}]}},{id:"minecraft:leather_leggings",Count:1b,tag:{display:{color:2359296},Unbreakable:1b,Enchantments:[{}]}},{id:"minecraft:leather_chestplate",Count:1b,tag:{display:{color:0},Unbreakable:1b,Enchantments:[{id:"minecraft:protection",lvl:5s}]}},{id:"minecraft:player_head",Count:1b,tag:{display:{Name:'{"text":"The Boiled One"}'},SkullOwner:{Id:[I;1605032973,-769703936,-1786684071,460310201],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjU4OTFiY2QzOWRkNTc2NjNmZTRiY2EzMTdhYTU2MmUzNWY4NWMwMmRlNTEzOWQ3MTkzOWNiOTUwYTk1YTg5OSJ9fX0="}]}}}}],ArmorDropChances:[0.085F,0.000F,0.000F,0.000F],Attributes:[{Name:generic.knockback_resistance,Base:1.0},{Name:generic.movement_speed,Base:0.33},{Name:generic.attack_damage,Base:200}]}]}
