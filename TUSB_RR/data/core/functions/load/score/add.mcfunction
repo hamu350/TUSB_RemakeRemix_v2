@@ -227,6 +227,9 @@
 
     # 死亡検知用スコア
         scoreboard objectives add DeathCount deathCount
+    
+    # スキルアイテム
+        scoreboard objectives add ActivatedItem dummy
 
     # トカルトモード
         scoreboard objectives add isfmode trigger
