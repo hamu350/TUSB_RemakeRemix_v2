@@ -15,12 +15,12 @@
     execute as @e[type=item_frame,tag=MagicBlock] at @s run function skill:job/summoner/magic_block/check
 
 # 不滅
-    # TypeCheckedされると不都合なのでここ
-    # 使用しても消えないようになるエンチャント
-    # tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
-    # execute as @a[tag=Undying] at @s unless predicate player_manager:open_container run function player_manager:custom_item/undying/
-    # tag @a[tag=Undying] remove Undying
-    # tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
+    #_TypeCheckedされると不都合なのでここ
+    #_使用しても消えないようになるエンチャント
+    #_tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
+    #_execute as @a[tag=Undying] at @s unless predicate player_manager:open_container run function player_manager:custom_item/undying/
+    #_tag @a[tag=Undying] remove Undying
+    #_tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
 
 # TypeCheck 新しくでてきた敵に色々設定するやつ
     execute as @e[type=!#lib:ignore_type_check,type=!minecraft:area_effect_cloud,tag=!TypeChecked] at @s run function mob_manager:entity/type_check

@@ -22,12 +22,18 @@ title @s title {"text":""}
 ###   +2   +4   +6                    +30
 ### +30% +60% +90%                  +450%
 
-attribute @s minecraft:generic.attack_damage modifier remove 6765f63f-00a6-47e7-81ec-5647ceecf0f1
-attribute @s[scores={Syungoku=1}] minecraft:generic.attack_damage modifier add 6765f63f-00a6-47e7-81ec-5647ceecf0f1 "Syungoku" 50.0 add
-attribute @s[scores={Syungoku=2}] minecraft:generic.attack_damage modifier add 6765f63f-00a6-47e7-81ec-5647ceecf0f1 "Syungoku" 80.0 add
-attribute @s[scores={Syungoku=3}] minecraft:generic.attack_damage modifier add 6765f63f-00a6-47e7-81ec-5647ceecf0f1 "Syungoku" 100.0 add
-attribute @s[scores={Syungoku=4}] minecraft:generic.attack_damage modifier add 6765f63f-00a6-47e7-81ec-5647ceecf0f1 "Syungoku" 150.0 add
-attribute @s[scores={Syungoku=5}] minecraft:generic.attack_damage modifier add 6765f63f-00a6-47e7-81ec-5647ceecf0f1 "Syungoku" 200.0 add
+attribute @s minecraft:generic.attack_damage modifier remove 0-0-c1-0-1
+attribute @s[scores={Syungoku=1}] minecraft:generic.attack_damage modifier add 0-0-c1-0-1 "Syungoku1" 30.0 add
+attribute @s[scores={Syungoku=2}] minecraft:generic.attack_damage modifier add 0-0-c1-0-1 "Syungoku1" 60.0 add
+attribute @s[scores={Syungoku=3}] minecraft:generic.attack_damage modifier add 0-0-c1-0-1 "Syungoku1" 90.0 add
+attribute @s[scores={Syungoku=4}] minecraft:generic.attack_damage modifier add 0-0-c1-0-1 "Syungoku1" 120.0 add
+attribute @s[scores={Syungoku=5}] minecraft:generic.attack_damage modifier add 0-0-c1-0-1 "Syungoku1" 150.0 add
+
+attribute @s minecraft:generic.attack_damage modifier remove 0-0-c1-0-2
+attribute @s[scores={Syungoku=1}] minecraft:generic.attack_damage modifier add 0-0-c1-0-2 "Syungoku2" 1.2 multiply
+attribute @s[scores={Syungoku=2}] minecraft:generic.attack_damage modifier add 0-0-c1-0-2 "Syungoku2" 1.4 multiply
+attribute @s[scores={Syungoku=3}] minecraft:generic.attack_damage modifier add 0-0-c1-0-2 "Syungoku2" 1.6 multiply
+attribute @s[scores={Syungoku=4}] minecraft:generic.attack_damage modifier add 0-0-c1-0-2 "Syungoku2" 2.0 multiply
 
 execute if score @s Syungoku matches 1 run data modify storage score_damage: Argument set value {Damage:100.00,DamageType:"Projectile"}
 execute if score @s Syungoku matches 2 run data modify storage score_damage: Argument set value {Damage:150.00,DamageType:"Projectile"}

@@ -220,6 +220,8 @@
         scoreboard objectives add Blackhole dummy
 
 # RR追加
+    # スキル
+        scoreboard objectives add Phalanx dummy
 
     # ライブラリ用
         scoreboard objectives add Temporary dummy
