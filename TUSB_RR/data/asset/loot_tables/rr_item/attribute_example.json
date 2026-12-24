@@ -1,0 +1,20 @@
+{
+    "pools": [
+      {
+        "rolls": 1,
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "minecraft:stick",
+            "functions": [
+              {
+                "function": "minecraft:set_nbt",
+                "tag": "{AttributeModifiers:[],Damage:0,RepairCost:100000000,Unbreakable:1b,Kyoumei:1b}"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+  

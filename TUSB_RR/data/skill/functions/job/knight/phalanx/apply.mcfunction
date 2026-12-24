@@ -15,7 +15,7 @@ execute if score _ ActivatedSkill matches 1003..1009 run attribute @s minecraft:
 
 execute if score _ ActivatedSkill matches 1000 run effect give @s minecraft:resistance 60 0
 execute if score _ ActivatedSkill matches 1001 run effect give @s minecraft:resistance 60 1
-execute if score _ ActivatedSkill matches 1002 run effect give @s minecraft:resistance 60 1
-execute if score _ ActivatedSkill matches 1003..1009 run effect give @s minecraft:resistance 60 2
+execute if score _ ActivatedSkill matches 1002 run effect give @s minecraft:resistance 90 1
+execute if score _ ActivatedSkill matches 1003..1009 run effect give @s minecraft:resistance 120 1
 
 function skill:job/knight/phalanx/loop

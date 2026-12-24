@@ -1,0 +1,32 @@
+{
+    "condition": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+        "equipment": {
+            "head": {
+                "items": [
+                    "minecraft:leather_helmet"
+                ],
+                "nbt": "{Oldiblis:1b}"
+            },
+            "chest": {
+                "items": [
+                    "minecraft:elytra"
+                ],
+                "nbt": "{Oldiblis:1b}"
+            },
+            "legs": {
+                "items": [
+                    "minecraft:leather_leggings"
+                ],
+                "nbt": "{Oldiblis:1b}"
+            },
+            "feet": {
+                "items": [
+                    "minecraft:leather_boots"
+                ],
+                "nbt": "{Oldiblis:1b}"
+            }
+        }
+    }
+}

@@ -63,9 +63,6 @@
     execute as @e[type=minecraft:spawner_minecart,tag=SpawnerCore] at @s if block ~ ~ ~ minecraft:air run kill @s
     execute as @e[type=minecraft:armor_stand,tag=Spawner] at @s unless entity @e[type=minecraft:spawner_minecart,tag=SpawnerCore,distance=..0.99] run kill @s
 
-# CooldownRequired 誤差許容長期用
-    tag @e[tag=CooldownRequiredLong,nbt={PortalCooldown:0}] add Garbage
-
 # カートスポナーポータルin対策
     tag @e[type=spawner_minecart,tag=CooldownRequired,nbt={PortalCooldown:300}] add Garbage
 
