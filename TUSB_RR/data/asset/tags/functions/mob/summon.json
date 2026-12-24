@@ -608,6 +608,11 @@
         "asset:mob/4807/summon/1.trigger", 
         "asset:mob/6000/summon/1.trigger",
         "asset:mob/6001/summon/1.trigger",
-        "asset:mob/6002/summon/1.trigger"
+        "asset:mob/6002/summon/1.trigger",
+        "asset:mob/6010/summon/1.trigger",
+        "asset:mob/6011/summon/1.trigger",
+        "asset:mob/6012/summon/1.trigger",
+        "asset:mob/6013/summon/1.trigger",
+        "asset:mob/6014/summon/1.trigger"
     ]
 }
