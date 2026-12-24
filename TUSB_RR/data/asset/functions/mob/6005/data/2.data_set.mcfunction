@@ -1,0 +1,6 @@
+#> asset:mob/6005/data/2.data_set
+#
+# 6005
+
+# Sniper
+data modify storage asset: mob set value {id:"minecraft:villager",Tags:["Garbage"],Passengers:[{id:"minecraft:skeleton",Silent:1b,AbsorptionAmount:600f,CustomName:'{"text":"Sniper","color":"dark_red","bold":true,"italic":false}',HandItems:[{id:"minecraft:bow",Count:1b,tag:{display:{Name:'{"text":"M1903A4","color":"dark_red","bold":true,"italic":false}'},Enchantments:[{id:"minecraft:power",lvl:11s},{id:"minecraft:punch",lvl:5s}]}},{id:"minecraft:tipped_arrow",Count:1b,tag:{CustomPotionEffects:[{Id:7,Amplifier:6b,Duration:20}],CustomPotionColor:0}}],HandDropChances:[0.000F,0.000F],ArmorItems:[{},{},{id:"minecraft:leather_chestplate",Count:1b,tag:{display:{color:0},Enchantments:[{}]}},{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;-1496147957,376916094,-1580744781,-1821256287],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGFjNjZjZTUwMDAzNzUwMTgyNzFhZWRkNDdkZWU0OWFmYjIyMDE3YTBhNDkxNTY0M2JlMTEzYmZhMGMzZjIyZCJ9fX0="}]}}}}],ArmorDropChances:[0.085F,0.085F,0.085F,0.010F],ActiveEffects:[{Id:14,Amplifier:1b,Duration:120000}],Attributes:[{Name:generic.movement_speed,Base:0.31},{Name:generic.attack_damage,Base:120}]}]}
