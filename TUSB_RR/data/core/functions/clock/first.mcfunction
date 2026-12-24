@@ -23,9 +23,9 @@
     # tag @a[nbt={SelectedItem:{tag:{Undying:true}}}] add Undying
 
 # TypeCheck 新しくでてきた敵に色々設定するやつ
-    execute as @e[type=!#lib:ignore_type_check,type=!area_effect_cloud,tag=!TypeChecked] at @s run function mob_manager:entity/type_check
+    execute as @e[type=!#lib:ignore_type_check,type=!minecraft:area_effect_cloud,tag=!TypeChecked] at @s run function mob_manager:entity/type_check
 ## TODO
-    execute as @e[type=area_effect_cloud,tag=!TypeChecked] at @s run function mob_manager:entity/type_check
+    execute as @e[type=minecraft:area_effect_cloud,tag=!TypeChecked] at @s run function mob_manager:entity/type_check
 
 # 削除対象のエンティティを削除する
     function mob_manager:delete/
