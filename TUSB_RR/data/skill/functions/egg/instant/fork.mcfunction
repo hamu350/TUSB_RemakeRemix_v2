@@ -56,4 +56,4 @@ execute if score @s ActivatedSkill matches 6050..6059 run function skill:job/sum
 execute if score @s ActivatedSkill matches 6060..6069 run function skill:job/summoner/summon_golem/
 execute if score @s ActivatedSkill matches 6070..6079 run function skill:job/summoner/summon_balloon/
 execute if score @s ActivatedSkill matches 6080..6089 run function skill:job/summoner/summon_glider/
-execute if score @s ActivatedSkill matches 6090..6099 run function skill:job/summoner/zyunnkan/
+execute if score @s ActivatedSkill matches 6090..6099 run function skill:job/summoner/zauberkreis/

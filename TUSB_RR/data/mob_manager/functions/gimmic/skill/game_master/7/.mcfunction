@@ -15,7 +15,7 @@
 # tellraw
     execute at @e[tag=GM,limit=1] run tellraw @a "§l§4> 逃げろ!!!!"
 # summon
-    execute at @e[tag=GM,limit=1] run summon armor_stand ~ ~ ~ {Glowing:1b,CustomNameVisible:1b,NoGravity:1b,Silent:1b,Invulnerable:1b,Invisible:1b,Tags:["GM7"],ArmorItems:[{},{},{},{id:"minecraft:obsidian",Count:1b}],CustomName:'{"text":"！","color":"dark_red","bold":true}'}
+    execute at @e[tag=GM,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Glowing:1b,CustomNameVisible:1b,NoGravity:1b,Silent:1b,Invulnerable:1b,Invisible:1b,Tags:["GM7"],ArmorItems:[{},{},{},{id:"minecraft:obsidian",Count:1b}],CustomName:'{"text":"！","color":"dark_red","bold":true}'}
 
     execute at @e[tag=GM,limit=1] run effect give @a[distance=..60] minecraft:slowness 8 12
     execute at @e[tag=GM,limit=1] run effect give @a[distance=..60] minecraft:blindness 4 0

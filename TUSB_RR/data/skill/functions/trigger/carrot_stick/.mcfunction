@@ -1,12 +1,13 @@
 #> skill:trigger/carrot_stick/
 # ニンジン棒を使った時
 
-execute as @s[scores={CurrentMode=2260..2269}] run function skill:job/ninja/syungokusatsu/carrot/spell
+execute as @s[scores={CurrentMode=2260..2269}] run function skill:job/ninja/taiso/spell
+execute as @s[scores={CurrentMode=2270..2279}] run function skill:job/ninja/syungokusatsu/carrot/spell
 execute as @s[scores={CurrentMode=3290..3299}] run function skill:job/archer/crazy/spell
 execute as @s[scores={CurrentMode=4200..4209}] run function skill:job/white_mage/cure/spell
 execute as @s[scores={CurrentMode=4240..4249}] run function skill:job/white_mage/tenki/spell
 execute as @s[scores={CurrentMode=4250..4259}] run function skill:job/white_mage/holy_shower/spell
-execute as @s[scores={CurrentMode=4260..4269}] run function skill:job/white_mage/ora/spell
+execute as @s[scores={CurrentMode=4260..4269}] run function skill:job/white_mage/sacred_ora/spell
 execute as @s[scores={CurrentMode=5220..5229}] run function skill:job/black_mage/thunder_bolt/spell
 execute as @s[scores={CurrentMode=5230..5239}] run function skill:job/black_mage/geo_crush/spell
 execute as @s[scores={CurrentMode=5240..5249}] run function skill:job/black_mage/drain/spell
@@ -26,8 +27,8 @@ execute as @s[scores={CurrentMode=6270..6279}] run function skill:job/summoner/p
 execute as @s[scores={CurrentMode=6280..6289}] run function skill:job/summoner/summon_ender_chest/spell
 execute as @s[scores={CurrentMode=6290..6299}] run function skill:job/summoner/blast_basin/spell
 execute as @s[scores={CurrentMode=6300..6309}] run function skill:job/summoner/summon_petit_black/spell
-execute as @s[scores={CurrentMode=6310..6319}] run function skill:job/summoner/furea/spell
-execute as @s[scores={CurrentMode=6320..6329}] run function skill:job/summoner/abisu/spell
-execute as @s[scores={CurrentMode=6330..6339}] run function skill:job/summoner/katatoro/spell
+execute as @s[scores={CurrentMode=6310..6319}] run function skill:job/summoner/tesla_flare/spell
+execute as @s[scores={CurrentMode=6320..6329}] run function skill:job/summoner/abyss/spell
+execute as @s[scores={CurrentMode=6330..6339}] run function skill:job/summoner/catastrophe/spell
 
 scoreboard players reset @s UseCarrotStick

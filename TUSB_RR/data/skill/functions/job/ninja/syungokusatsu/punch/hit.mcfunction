@@ -1,5 +1,4 @@
 #> skill:job/ninja/syungokusatsu/punch/hit
-# 連舞を発動(221X)
 
 # skill
 scoreboard players operation @s ActivatedSkill = @s CurrentMode
