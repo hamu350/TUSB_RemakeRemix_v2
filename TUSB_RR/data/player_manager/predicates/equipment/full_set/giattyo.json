@@ -7,25 +7,25 @@
                 "items": [
                     "minecraft:leather_helmet"
                 ],
-                "nbt": "{giattyo:1b}"
+                "nbt": "{Giattyo:1b}"
             },
             "chest": {
                 "items": [
                     "minecraft:elytra"
                 ],
-                "nbt": "{giattyo:1b}"
+                "nbt": "{Giattyo:1b}"
             },
             "legs": {
                 "items": [
                     "minecraft:leather_leggings"
                 ],
-                "nbt": "{giattyo:1b}"
+                "nbt": "{Giattyo:1b}"
             },
             "feet": {
                 "items": [
                     "minecraft:leather_boots"
                 ],
-                "nbt": "{giattyo:1b}"
+                "nbt": "{Giattyo:1b}"
             }
         }
     }
