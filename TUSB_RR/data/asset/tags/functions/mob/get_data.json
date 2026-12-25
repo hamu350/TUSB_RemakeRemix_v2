@@ -617,10 +617,6 @@
         "asset:mob/6007/data/1.trigger",
         "asset:mob/6008/data/1.trigger",
         "asset:mob/6009/data/1.trigger",
-        "asset:mob/6010/data/1.trigger",
-        "asset:mob/6011/data/1.trigger",
-        "asset:mob/6012/data/1.trigger",
-        "asset:mob/6013/data/1.trigger",
-        "asset:mob/6014/data/1.trigger"
+        "asset:mob/6010/data/1.trigger"
     ]
 }
