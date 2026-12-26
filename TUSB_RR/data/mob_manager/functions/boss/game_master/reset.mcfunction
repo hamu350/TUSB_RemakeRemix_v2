@@ -16,8 +16,8 @@ setblock -3007 100 0 minecraft:warped_sign[rotation=4]{Text1:'{"text":""}',Text2
 bossbar set game_master visible false
 
 # 敵消し
-execute as @e[type=armor_stand,tag=Boss_Marker.C] at @s run tag @e[distance=..60,tag=Enemy] add Garbage
-execute as @e[type=armor_stand,tag=Boss_Marker.C] at @s run tag @e[distance=..60,type=area_effect_cloud] add Garbage
+execute as @e[type=armor_stand,tag=BossMarker.C] at @s run tag @e[distance=..60,tag=Enemy] add Garbage
+execute as @e[type=armor_stand,tag=BossMarker.C] at @s run tag @e[distance=..60,type=area_effect_cloud] add Garbage
 
 tag @e[tag=GM7] add Garbage
 

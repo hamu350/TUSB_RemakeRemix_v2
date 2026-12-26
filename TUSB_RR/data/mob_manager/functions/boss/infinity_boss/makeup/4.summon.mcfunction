@@ -18,4 +18,4 @@ execute positioned ~ ~1 ~ run function mob_manager:boss/infinity_boss/makeup/vfx
     bossbar set minecraft:infinity_boss style notched_10
 
 # Summon
-execute at @e[type=armor_stand,tag=Boss_Marker.B] positioned ~ ~2 ~ run function mob_manager:boss/infinity_boss/makeup/5.spawn
+execute at @e[type=armor_stand,tag=BossMarker.B] positioned ~ ~2 ~ run function mob_manager:boss/infinity_boss/makeup/5.spawn

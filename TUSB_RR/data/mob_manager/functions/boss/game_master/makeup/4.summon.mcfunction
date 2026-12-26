@@ -17,4 +17,4 @@ execute positioned ~ ~1 ~ run function mob_manager:boss/game_master/makeup/vfx
     bossbar set minecraft:game_master style notched_10
 
 # Summon
-execute at @e[type=armor_stand,tag=Boss_Marker.C] positioned ~ ~2 ~ run function mob_manager:boss/game_master/makeup/5.spawn
+execute at @e[type=armor_stand,tag=BossMarker.C] positioned ~ ~2 ~ run function mob_manager:boss/game_master/makeup/5.spawn

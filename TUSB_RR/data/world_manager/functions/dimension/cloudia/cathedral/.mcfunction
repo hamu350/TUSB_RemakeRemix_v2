@@ -1,0 +1,23 @@
+#> world_manager:dimension/cloudia/cathedral/
+#
+# 深淵ノ王戦開始
+#
+# @within function world_manager:dimension/cloudia/
+
+# 読み込みを強制
+forceload add -1573 -133 -1565 -141
+
+# boss用アマスタの召喚
+kill @e[type=minecraft:armor_stand,tag=BossMarker.A]
+summon minecraft:armor_stand ~ ~-4 ~ {Invisible:1b,Invulnerable:1b,Tags:["TypeCheaked","BossMarker.A"]}
+
+fill ~1 ~ ~1 ~-1 ~1 ~-1 minecraft:air
+setblock ~ ~ ~ minecraft:bedrock
+
+# phase1起動
+data modify storage remake_remix: boss.shinen_king.phase set value 1
+
+# 演出
+
+# schedule 5s
+schedule function world_manager:dimension/cloudia/cathedral/1/ 5s
