@@ -13,12 +13,6 @@ execute if data storage tusb_remake: game_master{battle:1b} unless entity @p[tag
 execute if score _ TUSB matches 21.. run tellraw @p {"text":"アイテムを持ち込めるのは20スロットまでです。","color":"dark_red","bold":true}
 
 # 戦闘外なので誰でもウェルカム
-execute if data storage tusb_remake: settings{toculting:1b} unless data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 run give @p torch 64
-
-# 関係者なので入場可能
-execute if data storage tusb_remake: settings{toculting:1b} if data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 if entity @p[tag=GameMasterBattle] run give @p torch 64
-
-# 戦闘外なので誰でもウェルカム
 execute unless data storage tusb_remake: game_master{battle:1b} if score _ TUSB matches ..20 run tp @p -3000 100 0 90 0
 
 # 関係者なので入場可能

@@ -9,7 +9,6 @@ tag @s[tag=SaveTorch] remove SaveTorch
 execute if entity @e[distance=..5,type=armor_stand,tag=ISFInvalid] run scoreboard players set @s TocultInvalid 6
 
 execute if score @s TocultInvalid matches 1.. run tag @s remove RemoveTorch
-execute if score @s TocultInvalid matches 1.. run scoreboard players remove @s TocultInvalid 1
 
 ### トカルトに初めてきたプレイヤーに松明を渡す処理
 

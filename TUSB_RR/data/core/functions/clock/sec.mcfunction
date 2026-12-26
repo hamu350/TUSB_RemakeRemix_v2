@@ -42,11 +42,6 @@
 # 嫌な予感を実行する
     execute as @a[predicate=world_manager:area/skyland,tag=CauseEvent] at @s if score #SecCount Global matches 0.. run function world_manager:event/rank/
 
-# トカルトの処理
-    execute unless data storage tusb_remake: settings{toculting:1b} as @a[predicate=world_manager:area/tocult_colde,tag=!Spectator] at @s run function world_manager:dimension/tocult/process/
-    execute unless data storage tusb_remake: settings{toculting:1b} as @a[predicate=!world_manager:area/tocult_colde,tag=!Spectator] at @s if entity @e[tag=TocultArea,distance=..32] run function world_manager:dimension/tocult/process/
-    execute if data storage tusb_remake: settings{toculting:1b} as @a[predicate=!world_manager:area/nether_trial,tag=!Spectator] at @s run function world_manager:dimension/tocult/process/
-
 # ゾンビピッグマンのおこる対象を設定する
     execute as @a[gamemode=!spectator] at @s run function world_manager:dimension/nether/angry
 
@@ -81,8 +76,18 @@
 # エリア境界不正侵入(バリアめり込み)防止
     execute as @a[predicate=player_manager:player] at @s if block ~ ~ ~ #lib:unbreakable run function player_manager:kill/unbreakable_block
 
+# 装備効果
+    execute as @a at @s run function player_manager:custom_item/equipments/
+
+# トカルトの処理
+    execute as @a[predicate=world_manager:area/tocult_colde,tag=!Spectator] at @s run function world_manager:dimension/tocult/process/
+
 # 煉獄マグマ
     execute as @a if dimension minecraft:the_nether unless score @s PurgatoryInvalid matches 1.. at @s if block ~ ~0.5 ~ minecraft:lava run function world_manager:dimension/nether/in_lava
+
+# 煉獄・トカルト無効スコア
+    execute as @a if score @s TocultInvalid matches 1.. run scoreboard players remove @s TocultInvalid 1
+    execute as @a if score @s PurgatoryInvalid matches 1.. run scoreboard players remove @s PurgatoryInvalid 1
 
 # loop
     execute in minecraft:overworld run schedule function core:clock/sec 1s

@@ -233,9 +233,6 @@
     # スキルアイテム
         scoreboard objectives add ActivatedItem dummy
 
-    # トカルトモード
-        scoreboard objectives add isfmode trigger
-
     # ハードコアモード
         scoreboard objectives add hcmode trigger
 
