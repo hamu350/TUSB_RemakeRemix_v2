@@ -17,7 +17,4 @@ setblock ~ ~ ~ minecraft:bedrock
 # phase1起動
 data remove storage remake_remix: boss.shinen_king.phase
 
-# 演出
-
-# schedule 5s
-schedule function world_manager:dimension/cloudia/boss/1/ 5s
+execute as @e[type=minecraft:armor_stand,tag=BossMarker.A] at @s run function world_manager:dimension/cloudia/boss/1/
