@@ -15,7 +15,7 @@ fill ~1 ~ ~1 ~-1 ~1 ~-1 minecraft:air
 setblock ~ ~ ~ minecraft:bedrock
 
 # phase1起動
-data modify storage remake_remix: boss.shinen_king.phase set value 1
+data remove storage remake_remix: boss.shinen_king.phase
 
 # 演出
 
