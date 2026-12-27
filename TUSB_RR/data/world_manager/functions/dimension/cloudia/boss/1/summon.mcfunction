@@ -1,8 +1,8 @@
-#> world_manager:dimension/cloudia/cathedral/1/summon
+#> world_manager:dimension/cloudia/boss/1/summon
 #
 # 
 #
-# @within function world_manager:dimension/cloudia/cathedral/1/
+# @within function world_manager:dimension/cloudia/boss/1/
 
 # スポナーブロックに置き換え
 fill ~4 ~ ~4 ~-4 ~ ~-4 minecraft:spawner replace minecraft:crying_obsidian

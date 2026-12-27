@@ -1,4 +1,4 @@
-#> world_manager:dimension/cloudia/cathedral/
+#> world_manager:dimension/cloudia/boss/
 #
 # 深淵ノ王戦開始
 #
@@ -20,4 +20,4 @@ data modify storage remake_remix: boss.shinen_king.phase set value 1
 # 演出
 
 # schedule 5s
-schedule function world_manager:dimension/cloudia/cathedral/1/ 5s
+schedule function world_manager:dimension/cloudia/boss/1/ 5s
