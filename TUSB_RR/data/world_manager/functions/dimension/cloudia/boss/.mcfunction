@@ -15,6 +15,6 @@ fill ~1 ~ ~1 ~-1 ~1 ~-1 minecraft:air
 setblock ~ ~ ~ minecraft:bedrock
 
 # phase1起動
-data remove storage remake_remix: boss.shinen_king.phase
+data modify storage remake_remix: boss.shinen_king.phase set value 1
 
 execute as @e[type=minecraft:armor_stand,tag=BossMarker.A] at @s run function world_manager:dimension/cloudia/boss/1/

@@ -10,5 +10,4 @@ forceload remove -1573 -133 -1565 -141
 # boss用アマスタの召喚
 kill @e[type=minecraft:armor_stand,tag=BossMarker.A]
 
-# phase1起動
-data modify storage remake_remix: boss.shinen_king.phase set value 0
+data remove storage remake_remix: boss.shinen_king.phase
