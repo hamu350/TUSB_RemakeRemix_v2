@@ -47,6 +47,7 @@
 
 # オーラ(AEC)纏ってる敵のオーラを維持する？
     execute as @e[tag=MobCloud] at @s as @e[dx=0,tag=Enemy,sort=nearest,limit=1] at @s as @e[dy=10,tag=MobCloud] run data modify entity @s Age set value 5
+    execute as @e[tag=SpawnerCloud] at @s if entity @e[type=minecraft:armor_stand,tag=Spawner,distance=..0.1] run data modify entity @s Age set value 5
 
 # 煉獄ボスと戦闘中の処理
     execute as 0-0-1-0-4 at @s positioned ~ ~-19 ~74 if block -1860 20 -51 minecraft:slime_block if entity @p[distance=..65,tag=!Spectator] run function world_manager:dimension/purgatory/boss/attack_check

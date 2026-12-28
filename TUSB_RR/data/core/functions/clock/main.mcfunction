@@ -81,6 +81,9 @@
 # ボスチーム
     execute as @e[team=Boss] at @s run function mob_manager:boss/tick
 
+# オーラスポナー
+    execute as @e[tag=SpawnerCloud] at @s run function mob_manager:spawner/aura
+
 # くもの巣を設置してくる害悪
     execute as @e[tag=CanSpin] at @s positioned ~-0.5 ~ ~-0.5 run fill ~ ~ ~ ~1 ~1 ~1 minecraft:cobweb keep
 

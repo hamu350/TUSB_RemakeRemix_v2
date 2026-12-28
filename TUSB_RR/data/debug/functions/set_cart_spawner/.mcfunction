@@ -1,8 +1,6 @@
 #> debug:set_cart_spawner/
 # storageの情報通りにスポナーを設置します
 
-function #oh_my_dat:please
-
 # まず生成用storageを他に移す
 data modify storage _: _ set from storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].set_spawner
 
@@ -22,15 +20,15 @@ data modify storage _: _ set from storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-
     # Display
         execute unless data storage _: _.DisplayState unless data storage _: {_:{Display:"boss"}} run data modify storage _: _ merge value {CustomDisplayTile:1b,DisplayOffset:12,DisplayState:{Name:"minecraft:chorus_plant"}}
         execute if data storage _: {_:{Display:"boss"}} run data modify storage _: _ merge value {CustomDisplayTile:1b,DisplayOffset:14,DisplayState:{Name:"minecraft:redstone_torch"}}
-        
+
 # singleを起動
     function debug:set_cart_spawner/single
 
 # Aura:trueならオーラを乗っける
-    execute if data storage _: {_:{Aura:true}} as @e[type=armor_stand,tag=this,limit=1] run function debug:set_cart_spawner/aura
+    execute if data storage _: _{Aura:true} as @e[type=minecraft:armor_stand,tag=this,limit=1] run function debug:set_cart_spawner/aura
 
 # 情報表示
-  #  function debug:dataget/cart_spawner
+  function debug:dataget/cart_spawner
 
 # reset
     tag @e[tag=this] remove this
