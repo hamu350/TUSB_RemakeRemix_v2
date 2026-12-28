@@ -1,12 +1,8 @@
 #> player_manager:show_text/trigger
 
-execute if score @s hcmode matches 1 run function core:hard_core_mode/no
+execute if score @s HC.Mode matches 1 run function core:hard_core_mode/no
 
-execute if score @s hcmode matches 1 run scoreboard players reset @s hcmode
-
-execute if score @s isfmode matches 1 run function core:tocult_mode/no
-
-execute if score @s isfmode matches 1 run scoreboard players reset @s isfmode
+execute if score @s HC.Mode matches 1 run scoreboard players reset @s HC.Mode
 
 # スニークトリガー
 execute if entity @s[scores={SneakingTime=1..}] run function player_manager:sneak/

@@ -234,7 +234,7 @@
         scoreboard objectives add ActivatedItem dummy
 
     # ハードコアモード
-        scoreboard objectives add hcmode trigger
+        scoreboard objectives add HC.Mode trigger
 
     # inf_boss
         scoreboard objectives add MakeupTick.B dummy
@@ -245,7 +245,7 @@
         scoreboard objectives add GMA dummy
         scoreboard objectives add GM.2_HP dummy
         scoreboard objectives add GM.2_MP dummy
-        scoreboard objectives add game_master.reward dummy
+        scoreboard objectives add GameMaster.Reward dummy
         scoreboard objectives add MakeupTick.C dummy
         scoreboard objectives add UNO dummy
 
