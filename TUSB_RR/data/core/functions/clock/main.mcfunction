@@ -43,15 +43,12 @@
     execute as @a[scores={kill=1..}] at @s run function player_manager:kill/pray/
 
 # 交易島落下防止＆製作者村人の追加
-    execute positioned -58 23 22 in minecraft:overworld run tp @e[distance=25..,type=villager,tag=NewShopStaff] -54.5 24.5 9.0
+    execute positioned -58 23 22 in minecraft:overworld run tp @e[distance=38..,type=villager,tag=NewShopStaff] -54.5 24.5 9.0
 
 # 村人会話
     execute as @a[scores={AgentFlag=1..}] at @s run function mob_manager:villager/talk_event/agent/trigger/
     execute as @a[scores={PastorFlag=1..}] at @s run function mob_manager:villager/talk_event/pastor/trigger/
     execute as @a[scores={AugurFlag=1..}] at @s run function mob_manager:villager/talk_event/augur/trigger/
-
-# スポナー更新
-    execute as @e[tag=Spawner,type=armor_stand,scores={SpawnerId=-2147483648..2147483647}] at @s run function asset_manager:spawner/
 
 # テーブルマウンテンの不思議な力
     execute positioned -6 65 -2148 as @a[dx=64,dy=135,dz=48,gamemode=adventure] run function world_manager:dimension/table_mountain/fall_force

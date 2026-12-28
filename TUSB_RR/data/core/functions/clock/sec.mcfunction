@@ -45,7 +45,7 @@
 # ゾンビピッグマンのおこる対象を設定する
     execute as @a[gamemode=!spectator] at @s run function world_manager:dimension/nether/angry
 
-# オーラ(AEC)纏ってる敵のオーラを維持する？
+# AECを維持する
     execute as @e[tag=MobCloud] at @s as @e[dx=0,tag=Enemy,sort=nearest,limit=1] at @s as @e[dy=10,tag=MobCloud] run data modify entity @s Age set value 5
     execute as @e[tag=SpawnerCloud] at @s if entity @e[type=minecraft:armor_stand,tag=Spawner,distance=..0.1] run data modify entity @s Age set value 5
 
@@ -62,7 +62,7 @@
 # カートスポナーポータルin対策
     tag @e[type=spawner_minecart,tag=CooldownRequired,nbt={PortalCooldown:300}] add Garbage
 
-###### 島ギミック ########
+## 島ギミック
 # エンダーチェスト島のワープ
     execute positioned 58 93 -103 as @e[dx=17,dy=3,dz=17,team=!Boss,type=!minecraft:player] at @s if block ~ ~-1 ~ #lib:stained_glass_and_pane run function world_manager:dimension/skylands/ender_chest/
 # ホッパー島のワープ

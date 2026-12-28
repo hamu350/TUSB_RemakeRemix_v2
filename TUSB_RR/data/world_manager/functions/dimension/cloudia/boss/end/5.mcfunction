@@ -19,7 +19,9 @@ kill @e[type=minecraft:armor_stand,tag=BossMarker.A]
 data remove storage remake_remix: boss.shinen_king.phase
 data remove storage remake_remix: boss.shinen_king.phase
 
-
 # 条件更新
     data modify storage remake_remix: chaos_entrance.conditions append value {6:true}
     function world_manager:dimension/skylands/chaos_entrance/crystal/
+
+# 村人追加
+    schedule function world_manager:dimension/cloudia/villager 1s
