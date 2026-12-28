@@ -41,18 +41,8 @@ execute if entity @s[tag=PaleRider] run function mob_manager:gimmic/skill/pale_r
 # game_master
     execute if entity @s[tag=GM] unless entity @s[tag=GMend] run function mob_manager:gimmic/skill/game_master/
 
-<<<<<<< HEAD
 # MadFather
     execute if entity @s[tag=Madfather] run function mob_manager:gimmic/skill/madfather/
 
-### 次のスキルとタイミングを設定
-### 0-99を取得
-data modify storage math: in set value [1,100]
-function #math:dice
-execute store result score @s[tag=!FastCast] MobCastTime run data get storage math: out.sum 0.9999999999
-### fastcastなモブなら3倍する
-execute store result score @s[tag=FastCast] MobCastTime run data get storage math: out.sum 2.9999999999
-=======
 # reset
     scoreboard players reset @s MobCastTime
->>>>>>> dc249011715cbde66dbf07c6e8ca2f6d8c786889
