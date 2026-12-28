@@ -16,6 +16,6 @@ execute if data storage debug:get_oh_my_dat DebugId run function debug:tick/get_
 execute at @a run function debug:tick/spawner
 
 # ほぼ無敵化
-execute as @a at @s run function debug:tick/unbreakable
+execute as @a at @s run function debug:tick/invulnerable
 
 execute if data storage debug: Debug{Mode:-1s} run schedule function debug:tick/ 1t
