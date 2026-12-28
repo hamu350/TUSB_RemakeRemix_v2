@@ -37,6 +37,9 @@ execute if entity @s[tag=PaleRider] run function mob_manager:gimmic/skill/pale_r
 # game_master
     execute if entity @s[tag=GM] unless entity @s[tag=GMend] run function mob_manager:gimmic/skill/game_master/
 
+# MadFather
+    execute if entity @s[tag=Madfather] run function mob_manager:gimmic/skill/madfather/
+
 ### 次のスキルとタイミングを設定
 ### 0-99を取得
 data modify storage math: in set value [1,100]
