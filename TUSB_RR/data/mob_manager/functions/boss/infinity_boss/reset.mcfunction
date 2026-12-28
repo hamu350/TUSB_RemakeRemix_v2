@@ -17,8 +17,8 @@ setblock -2995 199 0 minecraft:warped_sign[rotation=4]{Text1:'{"text":""}',Text2
 tag @a remove InfinityBossBattle
 
 # 敵、アイテム削除
-execute at @e[type=armor_stand,tag=Boss_Marker.B] run kill @e[tag=Enemy,distance=..25]
-execute at @e[type=armor_stand,tag=Boss_Marker.B] run kill @e[type=item,distance=..25]
+execute at @e[type=armor_stand,tag=BossMarker.B] run kill @e[tag=Enemy,distance=..25]
+execute at @e[type=armor_stand,tag=BossMarker.B] run kill @e[type=item,distance=..25]
 
 # タグ外し
 tag @a remove InfinityBossBattle

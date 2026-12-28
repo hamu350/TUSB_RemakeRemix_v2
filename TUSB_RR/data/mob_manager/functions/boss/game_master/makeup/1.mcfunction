@@ -6,7 +6,7 @@
 scoreboard players add Count MakeupTick.C 1
 
 # loop
-execute as @e[type=armor_stand,tag=Boss_Marker.C] at @s if score Count MakeupTick.C matches ..243 run function mob_manager:boss/game_master/makeup/2.loop
+execute as @e[type=armor_stand,tag=BossMarker.C] at @s if score Count MakeupTick.C matches ..243 run function mob_manager:boss/game_master/makeup/2.loop
 
 # summon
-execute as @e[type=armor_stand,tag=Boss_Marker.C] at @s positioned ~ ~1 ~ if score Count MakeupTick.C matches 244.. run function mob_manager:boss/game_master/makeup/4.summon
+execute as @e[type=armor_stand,tag=BossMarker.C] at @s positioned ~ ~1 ~ if score Count MakeupTick.C matches 244.. run function mob_manager:boss/game_master/makeup/4.summon

@@ -8,26 +8,27 @@ function api:random/update
 scoreboard players set _ TUSB 2
 scoreboard players operation @s Random %= _ TUSB
 
-execute if score @s Random matches 0 run function asset:mob/0137/summon/2.summon
-execute if score @s Random matches 1 run function asset:mob/0190/summon/2.summon
+execute if score @s Random matches 0 run function asset:mob/0130/summon/2.summon
+execute if score @s Random matches 1 run function asset:mob/0198/summon/2.summon
 
 function api:random/update
 scoreboard players set _ TUSB 2
 scoreboard players operation @s Random %= _ TUSB
 
-execute if score @s Random matches 0 run function asset:mob/0137/summon/2.summon
-execute if score @s Random matches 1 run function asset:mob/0190/summon/2.summon
+execute if score @s Random matches 0 run function asset:mob/0130/summon/2.summon
+execute if score @s Random matches 1 run function asset:mob/0198/summon/2.summon
 
 function api:random/update
 scoreboard players set _ TUSB 2
 scoreboard players operation @s Random %= _ TUSB
 
-execute if score @s Random matches 0 run function asset:mob/0137/summon/2.summon
-execute if score @s Random matches 1 run function asset:mob/0190/summon/2.summon
+execute if score @s Random matches 0 run function asset:mob/0130/summon/2.summon
+execute if score @s Random matches 1 run function asset:mob/0198/summon/2.summon
 
 function api:random/update
 scoreboard players set _ TUSB 2
 scoreboard players operation @s Random %= _ TUSB
 
-execute if score @s Random matches 0 run function asset:mob/0137/summon/2.summon
-execute if score @s Random matches 1 run function asset:mob/0190/summon/2.summon
+execute if score @s Random matches 0 run function asset:mob/0130/summon/2.summon
+execute if score @s Random matches 1 run function asset:mob/0198/summon/2.summon
+

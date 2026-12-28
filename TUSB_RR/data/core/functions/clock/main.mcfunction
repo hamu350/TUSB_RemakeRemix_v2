@@ -1,5 +1,6 @@
 #> core:clock/main
-# メインクロック？
+# メインクロック
+
 # 初回ログイン時
     execute as @a[team=] at @s run function core:login/first
 # ログイン時
@@ -61,6 +62,8 @@
 
 # 透明化＆エーテル Invisible
     execute as @a[nbt={ActiveEffects:[{Id:14}]}] at @s run function player_manager:effect/invisible/
+# ヘルスダウナー
+    execute as @a[nbt={ActiveEffects:[{Amplifier:0b,Id:21}]}] at @s run function player_manager:effect/health_downer/
 
 # 奈落防止
     execute as @e[tag=AbyssWarp] at @s positioned ~-0.5 -70 ~-0.5 run tp @s[dy=-29] @p
@@ -89,9 +92,6 @@
 
 # tick/trigger
     execute as @a at @s run function player_manager:show_text/trigger
-
-# 装備効果
-    execute as @a at @s run function player_manager:custom_item/equipments/
 
 # CantTp
     tag @a[tag=CantTp] remove CantTp

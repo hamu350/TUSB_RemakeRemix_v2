@@ -1,0 +1,11 @@
+# mob asset id
+
+0000 ~ 1999    TUSB mob
+2000 ~ 2999    RR v1 mob
+3000 ~ 3499    RR v1 boss
+
+3500 ~ 3999    RR v2 mob
+
+4000 ~ 4999    二次創作移植 mob
+
+6000 ~ 6999    new devil mob
