@@ -249,6 +249,9 @@
         scoreboard objectives add MakeupTick.C dummy
         scoreboard objectives add UNO dummy
 
+    # mob skill
+        scoreboard objectives add MadfatherSlashCounter dummy
+    
     # 生存tick
         scoreboard objectives add LiveTime dummy
 
