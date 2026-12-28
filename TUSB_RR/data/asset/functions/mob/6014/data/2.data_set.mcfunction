@@ -1,0 +1,6 @@
+#> asset:mob/6014/data/2.data_set
+#
+#
+
+# MadFather
+data modify storage asset: mob set value {id:"minecraft:villager",Tags:["Garbage"],Passengers:[{id:"minecraft:zombie",Silent:0b,Glowing:0b,UUID:[I;6,0,1,4],AbsorptionAmount:2000f,IsBaby:0b,Tags:["SkillMob","Madfather","TooFastCast"],CustomName:'{"text":"MadFather","color":"dark_red","bold":true,"italic":false}',HandItems:[{},{id:"minecraft:iron_sword",Count:1b,tag:{display:{Name:'{"text":"Chainsaw","bold":true,"italic":false}'}}}],HandDropChances:[0.000F,0.000F],ArmorItems:[{id:"minecraft:leather_boots",Count:1b,tag:{display:{color:13948116}}},{id:"minecraft:leather_leggings",Count:1b,tag:{display:{color:13948116}}},{id:"minecraft:leather_chestplate",Count:1b,tag:{display:{color:13948116}}},{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;-1229061993,12012672,-1541030992,-2018869415],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmY5YWMyY2NmMjgwOTNkNzFiNzA2MGRhZDQ1OTUyZTMzNTRiNGExOTJiNWFhMDJmZTc0M2Y4MzVjNjNjZmVjYyJ9fX0="}]}}}}],ArmorDropChances:[0.000F,0.000F,0.000F,0.000F],Attributes:[{Name:generic.movement_speed,Base:0.30},{Name:generic.attack_damage,Base:480}]}]}
