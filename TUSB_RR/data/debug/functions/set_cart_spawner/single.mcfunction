@@ -27,9 +27,7 @@
         execute if data storage _: {_:{Once:true}} run data remove storage _: _.SpawnPotentials
 
 # 同座標に設置
-    execute unless data storage _: {_:{Feet:true}} align xyz run summon minecraft:armor_stand ~0.5 ~ ~0.5 {NoBasePlate:true,Marker:true,Small:true,Invisible:true,Invulnerable:true,Tags:["Spawner","SystemEntity","this"],Passengers:[{SpawnCount:0,id:"spawner_minecart",Invulnerable:true,Tags:["SystemEntity","Spawner","SpawnerCore","TypeChecked"]}]}
-# 足元に配置する
-    execute if data storage _: {_:{Feet:true}} align xyz run summon minecraft:armor_stand ~0.5 ~-1 ~0.5 {NoBasePlate:true,Marker:true,Small:true,Invisible:true,Invulnerable:true,Tags:["Spawner","SystemEntity","this"],Passengers:[{SpawnCount:0,id:"spawner_minecart",Invulnerable:true,Tags:["SystemEntity","Spawner","SpawnerCore","TypeChecked"]}]}
+    execute align xyz run summon minecraft:armor_stand ~0.5 ~ ~0.5 {NoBasePlate:true,Marker:true,Small:true,Invisible:true,Invulnerable:true,Tags:["Spawner","SystemEntity","this"],Passengers:[{SpawnCount:0,id:"spawner_minecart",Invulnerable:true,Tags:["SystemEntity","Spawner","SpawnerCore","TypeChecked"]}]}
 
 # スポナーのデータをmergeします
     execute as @e[limit=1,tag=this] on passengers run data modify entity @s {} merge from storage _: _

@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:armor_stand",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Enchantments:[],EntityTag:{Tags:[\"SignStand\",\"FolkLore\",\"OverOnly\",\"TypeChecked\"],id:\"minecraft:armor_stand\"},RepairCost:1000000000,display:{Lore:['{\"text\":\"§9§lソテイハ キ§r§9ンドウ マーキャ。\"}','{\"text\":\"§9§lローキリ ド§r§9サント ベシテ。\"}','{\"text\":\"§9§lソブタツ ウ§r§9ニウニ ソブタツ。\"}','{\"text\":\"§9§lロルイケ§r§9 チャモロ シラナイ……。\"}'],Name:'{\"text\":\"§a伝承の印板\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

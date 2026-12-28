@@ -8,4 +8,4 @@ execute at @e[type=minecraft:armor_stand,tag=BossMarker.A] unless entity @e[dist
 
 execute if data storage remake_remix: boss.shinen_king{phase:1} run schedule function world_manager:dimension/cloudia/boss/1/schedule 1t
 
-execute if data storage remake_remix: boss.shinen_king{phase:2} run function world_manager:dimension/cloudia/boss/2/
+execute if data storage remake_remix: boss.shinen_king{phase:2} as @e[type=minecraft:armor_stand,tag=BossMarker.A,limit=1] at @s run function world_manager:dimension/cloudia/boss/2/
