@@ -4,7 +4,7 @@
 function asset:mob/3005/data/2.data_set
 # 人数によって緩衝体力とボスバー
 execute store result storage asset: mob.AbsorptionAmount int 1000 if entity @a[tag=InfinityBossBattle,tag=!Spectator]
-execute store result score _ infinity_boss.reward if entity @a[tag=InfinityBossBattle,tag=!Spectator]
+execute store result score _ InfinityBoss.Reward if entity @a[tag=InfinityBossBattle,tag=!Spectator]
 execute store result bossbar minecraft:infinity_boss max run data get storage asset: mob.AbsorptionAmount
 bossbar set minecraft:infinity_boss visible true
 data modify storage util: in set from storage asset: mob

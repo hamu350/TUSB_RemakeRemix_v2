@@ -238,7 +238,7 @@
 
     # inf_boss
         scoreboard objectives add MakeupTick.B dummy
-        scoreboard objectives add infinity_boss.reward dummy
+        scoreboard objectives add InfinityBoss.Reward dummy
 
     # gamemaster
         scoreboard objectives add GM.CountDown dummy
