@@ -24,11 +24,10 @@ execute if entity @s[scores={AreaChangeFlag=-90}] run function world_manager:are
 execute if entity @s[scores={AreaChangeFlag=-89}] run function world_manager:area/move/nether_dungeon
 execute if entity @s[scores={AreaChangeFlag=110}] run function world_manager:area/move/end
 
-### エリア移動時に初期地点があった場合、そこに移動させる
-### TODO: あとで座標ベタ打ちに変えた方がいいよ
+# エリア移動時に初期地点があった場合、そこに移動させる
 execute if entity @s[scores={AreaChangeFlag=-100..}] run tp @s @e[distance=..4,tag=ViewPoint,limit=1]
 
-### エリア移動時　スキル設定無効化
+# エリア移動時 スキル設定無効化
 scoreboard players reset @s InstantChangeA
 scoreboard players reset @s InstantChangeB
 scoreboard players reset @s ModeChangeA

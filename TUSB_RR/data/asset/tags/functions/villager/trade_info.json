@@ -45,6 +45,13 @@
         "asset:villager/0052.ice_world_trader/summon/1.trigger",
         "asset:villager/0053.sumuhuru_trader_fisher/trade_info/1.trigger",
         "asset:villager/0054.sumuhuru_trader/trade_info/1.trigger",
-        "asset:villager/0055.takenokoha/trade_info/1.trigger"
+        "asset:villager/0055.takenokoha/trade_info/1.trigger",
+        "asset:villager/0101.ninja/trade_info/1.trigger",
+        "asset:villager/0101.ninja/trade_info/1.trigger",
+        "asset:villager/0103.purgatory_trader_remix/trade_info/1.trigger",
+        "asset:villager/0104.kinokoha/trade_info/1.trigger",
+        "asset:villager/0107.melon_books_remix/trade_info/1.trigger",
+        "asset:villager/0108.hello_work_1/trade_info/1.trigger",
+        "asset:villager/0109.hello_work_2/trade_info/1.trigger"
     ]
 }

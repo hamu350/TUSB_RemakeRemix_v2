@@ -197,6 +197,39 @@
                     }
                 }
             }
+        },
+        "cloudia_elytra": {
+            "trigger": "minecraft:item_used_on_block",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "reference",
+                        "name": "player_manager:is_interactable"
+                    }
+                ],
+                "location": {
+                    "block": {
+                        "blocks": [
+                            "minecraft:dropper"
+                        ]
+                    },
+                    "dimension": "minecraft:overworld",
+                    "position": {
+                        "x": {
+                            "min": -2479,
+                            "max": -2478
+                        },
+                        "y": {
+                            "min": 6,
+                            "max": 7
+                        },
+                        "z": {
+                            "min": -138,
+                            "max": -137
+                        }
+                    }
+                }
+            }
         }
     },
     "requirements": [
@@ -206,7 +239,8 @@
             "table_trialset_3",
             "skill_setting_area_eggs",
             "infinity_boss_prep_chest",
-            "game_master_prep_chest"
+            "game_master_prep_chest",
+            "cloudia_elytra"
         ]
     ],
     "rewards": {

@@ -1,7 +1,8 @@
 #> player_manager:block_interact/chest_event/skill_setting_area_eggs
 # テーブルマウンテンの試供品をリセット
+
 ## クローンコマンドを破壊！！！
-data modify block -2735 86 -383 Command set value ""
+# data modify block -2735 86 -383 Command set value ""
 
 ## スキルエッグチェストのデータがなければ、データを取得
 execute unless data storage tusb_remake:chest_template skill_setting_area_eggs run data modify storage tusb_remake:chest_template skill_setting_area_eggs set from block -2734 88 -383 Items

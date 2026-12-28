@@ -101,14 +101,20 @@ data modify storage tusb_remake: skill_liberation set value 0b
 ### スキルテーブルを初期化
 function skill:init_table/
 
+# 無限アイテムのデータ取得
+function core:load/settings/container
+
+# X回路地帯を常に読み込む
+forceload add -1870 -69 -1923 -202
+
+### ブロックに対する設定を予約
+execute in minecraft:overworld run schedule function core:load/settings/block_settings 3s
+
 # シュルカーボックス
 execute in overworld run forceload add 3500 3500 3500 3500
 execute in the_nether run forceload add 3500 3500 3500 3500
 execute in the_end run forceload add 3500 3500 3500 3500
 schedule function core:load/set_shulker_box 1t
-
-# X回路地帯を常に読み込む
-forceload add -1870 -69 -1923 -202
 
 # debug関連
 function debug:load/

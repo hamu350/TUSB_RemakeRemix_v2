@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:elytra",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomModelData:1,Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:7s}],AttributeModifiers:[{Amount:7d,AttributeName:\"generic.armor\",Name:\"generic.armor\",Operation:0,Slot:\"chest\",UUID:[I;0,4,0,1]}],NotTakeout:1b,RepairCost:100000000,display:{Lore:['{\"text\":\"※持ち帰り・エンダーチェスト保存不可\",\"color\":\"dark_red\",\"italic\":false}'],Name:'{\"text\":\"§f§l-- 雲の翼 --\"}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

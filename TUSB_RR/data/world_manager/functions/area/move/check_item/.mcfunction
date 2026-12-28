@@ -9,7 +9,7 @@ tag @s[tag=IgnoreEnderChest] remove IgnoreEnderChest
 tag @s[scores={AreaChangeFlag=11},nbt={Inventory:[{}]}] add BringItemError
 tag @s[scores={AreaChangeFlag=11,EnderChestOpened=1..},nbt={EnderItems:[{}]}] add BringItemError
 
-tellraw @s[scores={AreaChangeFlag=11},tag=BringItemError] [{"text":"エンダーチェスト内を含む","color":"red","bold":true},"\n",{"text":"アイテム持ち込み禁止エリアです！","color":"red","bold":true}]
+tellraw @s[scores={AreaChangeFlag=11},tag=BringItemError] [{"text":"エンダーチェスト・個人ロッカー０番内を含む","color":"red","bold":true},"\n",{"text":"アイテム持ち込み禁止エリアです！","color":"red","bold":true}]
 tp @s[scores={AreaChangeFlag=11},tag=BringItemError] 2 32 125 180 0
 tp @s[scores={AreaChangeFlag=11},tag=NotCaptureIsland] 2 32 125 180 0
 

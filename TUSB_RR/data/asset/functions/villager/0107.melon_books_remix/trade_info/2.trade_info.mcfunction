@@ -1,4 +1,4 @@
-#> asset:villager/0013.melon_books/trade_info/2.trade_info
+#> asset:villager/0107.melon_books_remix/trade_info/2.trade_info
 
 data remove storage asset: villager
 

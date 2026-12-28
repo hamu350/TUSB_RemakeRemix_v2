@@ -230,6 +230,9 @@
     # 死亡検知用スコア
         scoreboard objectives add DeathCount deathCount
     
+    # 最後にエンダーチェストを開けたディメンション
+       scoreboard objectives add EnderChest.Dimension dummy
+
     # スキルアイテム
         scoreboard objectives add ActivatedItem dummy
 

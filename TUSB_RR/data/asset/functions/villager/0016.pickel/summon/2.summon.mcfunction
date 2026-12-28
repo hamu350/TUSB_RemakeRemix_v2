@@ -1,5 +1,5 @@
 #> asset:villager/0016.pickel/summon/2.summon
-# ↑ここは一応やって
+
 
 # まず取引情報を取得します
 function asset:villager/0016.pickel/summon/2.summon
