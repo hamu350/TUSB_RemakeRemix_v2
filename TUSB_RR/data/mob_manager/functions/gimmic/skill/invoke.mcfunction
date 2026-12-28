@@ -48,4 +48,4 @@ execute if entity @s[tag=PaleRider] run function mob_manager:gimmic/skill/pale_r
 ### 0-99を取得
 data modify storage math: in set value [1,100]
 function #math:dice
-execute store result score @s[tag=!FastCast] MobCastTime run data get storage math: out.sum 0.9999999999
+execute store result score @s MobCastTime run data get storage math: out.sum 0.9999999999
