@@ -3,11 +3,10 @@
     "pools": [
       {
         "rolls": 1,
-        "total_weight": 65,
         "entries": [
             {
                 "type": "minecraft:item",
-                "weight": 30,
+                "weight": 35,
                 "name": "minecraft:cod",
                 "functions": [
                     {
@@ -36,7 +35,7 @@
             {
                 "type": "item",
                 "name": "minecraft:tropical_fish",
-                "weight": 5,
+                "weight": 10,
                 "functions": [
                     {
                         "function": "minecraft:set_count",
@@ -58,6 +57,24 @@
                             "min": 2,
                             "max": 4
                         }
+                    }
+                ]
+            },
+            {
+                "type": "item",
+                "name": "minecraft:pufferfish",
+                "weight": 5,
+                "functions": [
+                    {
+                        "function": "minecraft:set_count",
+                        "count": {
+                            "min": 2,
+                            "max": 2
+                        }
+                    },
+                    {
+                        "function": "set_nbt",
+                        "tag": "{display: {Name: '{\"text\":\"高級河豚\",\"color\":\"gold\",\"bold\":true,\"italic\":false}'}}"
                     }
                 ]
             }

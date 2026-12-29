@@ -8,12 +8,7 @@
             "entries": [
                 {
                     "type": "loot_table",
-                    "name": "usb:gameplay/fishing/item",
-                    "weight": 4
-                },
-                {
-                    "type": "loot_table",
-                    "name": "usb:gameplay/fishing/tool",
+                    "name": "usb:gameplay/fishing/default/",
                     "weight": 1
                 }
             ]

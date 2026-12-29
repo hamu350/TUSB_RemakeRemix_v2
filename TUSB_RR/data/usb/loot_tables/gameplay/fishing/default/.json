@@ -1,0 +1,56 @@
+{
+    "type": "minecraft:fishing",
+    "pools": [
+        {
+            "rolls": 1,
+            "total_weight": 200,
+            "entries": [
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 30,
+                    "name": "usb:gameplay/fishing/default/general/disc"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 10,
+                    "name": "usb:gameplay/fishing/default/general/fish"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 10,
+                    "name": "usb:gameplay/fishing/default/general/goat_horn"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 30,
+                    "name": "usb:gameplay/fishing/default/general/other_block"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 30,
+                    "name": "usb:gameplay/fishing/default/general/other_item"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 20,
+                    "name": "usb:gameplay/fishing/default/general/potion"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 30,
+                    "name": "usb:gameplay/fishing/default/general/prism"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 20,
+                    "name": "usb:gameplay/fishing/default/general/tool"
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "weight": 20,
+                    "name": "usb:gameplay/fishing/default/general/tusb_item"
+                }
+            ]
+        }
+    ]
+}

@@ -1,1 +1,53 @@
-﻿{    "pools": [        {            "rolls": 1,            "entries": [                {                    "type": "item",                    "name": "minecraft:potion",                    "weight": 1,                    "functions": [                        {                            "function": "minecraft:set_nbt",                            "tag": "{Potion:\"minecraft:long_swiftness\"}"                        }                    ]                },                {                    "type": "item",                    "name": "minecraft:potion",                    "weight": 1,                    "functions": [                        {                            "function": "minecraft:set_nbt",                            "tag": "{Potion:\"minecraft:long_leaping\"}"                        }                    ]                },                {                    "type": "item",                    "name": "minecraft:potion",                    "weight": 1,                    "functions": [                        {                            "function": "minecraft:set_nbt",                            "tag": "{Potion:\"minecraft:long_regeneration\"}"                        }                    ]                },                {                    "type": "item",                    "name": "minecraft:potion",                    "weight": 1,                    "functions": [                        {                            "function": "minecraft:set_nbt",                            "tag": "{Potion:\"minecraft:long_fire_resistance\"}"                        }                    ]                }            ]        }    ]}
+﻿{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "minecraft:potion",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "minecraft:set_nbt",
+                            "tag": "{Potion:\"minecraft:long_swiftness\",CustomPotionEffects:[{Id:6,Amplifier:2}],CustomPotionColor:8171462}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:potion",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "minecraft:set_nbt",
+                            "tag": "{Potion:\"minecraft:long_leaping\",CustomPotionEffects:[{Id:6,Amplifier:2}],CustomPotionColor:2293580}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:potion",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "minecraft:set_nbt",
+                            "tag": "{Potion:\"minecraft:long_regeneration\",CustomPotionEffects:[{Id:6,Amplifier:2}],CustomPotionColor:13458603}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:potion",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "minecraft:set_nbt",
+                            "tag": "{Potion:\"minecraft:long_fire_resistance\",CustomPotionEffects:[{Id:6,Amplifier:2}],CustomPotionColor:14981690}"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

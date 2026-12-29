@@ -3,96 +3,11 @@
     "pools": [
       {
         "rolls": 1,
-        "total_weight": 64,
         "entries": [
             {
                 "type": "item",
-                "name": "minecraft:crying_obsidian",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 2,
-                            "max": 4
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:crimson_nylium",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 2,
-                            "max": 4
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:warped_nylium",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 2,
-                            "max": 4
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:shroomlight",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 2,
-                            "max": 4
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:budding_amethyst",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 1,
-                            "max": 2
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:moss_block",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 2,
-                            "max": 4
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
                 "name": "minecraft:sculk_sensor",
-                "weight": 3,
+                "weight": 2,
                 "functions": [
                     {
                         "function": "minecraft:set_count",
@@ -102,30 +17,11 @@
                         }
                     }
                 ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:sculk_catalyst",
-                "weight": 1
             },
             {
                 "type": "item",
                 "name": "minecraft:bookshelf",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 2,
-                            "max": 4
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:glowstone",
-                "weight": 3,
+                "weight": 4,
                 "functions": [
                     {
                         "function": "minecraft:set_count",
@@ -144,51 +40,23 @@
             {
                 "type": "item",
                 "name": "minecraft:chipped_anvil",
-                "weight": 3
+                "weight": 2
             },
             {
                 "type": "item",
                 "name": "minecraft:anvil",
-                "weight": 4
+                "weight": 2
             },
             {
                 "type": "item",
-                "name": "minecraft:ochre_froglight",
-                "weight": 3,
+                "name": "minecraft:moss_block",
+                "weight": 5,
                 "functions": [
                     {
                         "function": "minecraft:set_count",
                         "count": {
-                            "min": 2,
-                            "max": 4
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:verdant_froglight",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 2,
-                            "max": 4
-                        }
-                    }
-                ]
-            },
-            {
-                "type": "item",
-                "name": "minecraft:pearlescent_froglight",
-                "weight": 3,
-                "functions": [
-                    {
-                        "function": "minecraft:set_count",
-                        "count": {
-                            "min": 2,
-                            "max": 4
+                            "min": 4,
+                            "max": 8
                         }
                     }
                 ]
@@ -201,8 +69,8 @@
                     {
                         "function": "minecraft:set_count",
                         "count": {
-                            "min": 2,
-                            "max": 4
+                            "min": 4,
+                            "max": 8
                         }
                     }
                 ]
@@ -215,8 +83,8 @@
                     {
                         "function": "minecraft:set_count",
                         "count": {
-                            "min": 2,
-                            "max": 4
+                            "min": 4,
+                            "max": 8
                         }
                     }
                 ]
@@ -229,22 +97,22 @@
                     {
                         "function": "minecraft:set_count",
                         "count": {
-                            "min": 2,
-                            "max": 4
+                            "min": 4,
+                            "max": 8
                         }
                     }
                 ]
             },
             {
                 "type": "item",
-                "name": "minecraft:rooted_dirt",
-                "weight": 3,
+                "name": "minecraft:end_stone",
+                "weight": 5,
                 "functions": [
                     {
                         "function": "minecraft:set_count",
                         "count": {
-                            "min": 2,
-                            "max": 4
+                            "min": 4,
+                            "max": 8
                         }
                     }
                 ]
@@ -253,4 +121,3 @@
       }
     ]
   }
-  

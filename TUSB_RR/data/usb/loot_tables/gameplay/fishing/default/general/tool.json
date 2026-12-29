@@ -1,25 +1,23 @@
-{
-    "type": "minecraft:fishing",
+﻿{
     "pools": [
         {
             "rolls": 1,
-            "total_weight": 25,
             "entries": [
                 {
                     "type": "item",
                     "name": "minecraft:iron_sword",
-                    "weight": 2,
+                    "weight": 1,
                     "functions": [
                         {
                             "function": "minecraft:set_nbt",
-                            "tag": "{display:{Lore:['{\"text\":\"§r幅広い剣身で攻撃を受け止める大剣\"}'],Name:'{\"text\":\"§r§l剣士の大剣\"}'},AttributeModifiers:[{UUID:[I;0,1,0,1],Amount:15.0d,Slot:\"mainhand\",AttributeName:\"minecraft:generic.attack_damage\",Operation:0,Name:\"AttackPlus\"},{UUID:[I;0,1,0,2],Amount:-3d,Slot:\"mainhand\",AttributeName:\"minecraft:generic.attack_speed\",Operation:0,Name:\"AtkSpeedPlus\"},{UUID:[I;0,1,0,3],Amount:10.0d,Slot:\"mainhand\",AttributeName:\"generic.armor\",Operation:0,Name:\"ArmorPlus\"}]}"
+                        "tag": "{display:{Lore:['{\"text\":\"§r幅広い剣身で攻撃を受け止める大剣\"}'],Name:'{\"text\":\"§r§l剣士の大剣\"}'},AttributeModifiers:[{UUID:[I;0,1,0,1],Amount:15.0d,Slot:\"mainhand\",AttributeName:\"minecraft:generic.attack_damage\",Operation:0,Name:\"AttackPlus\"},{UUID:[I;0,1,0,2],Amount:-3d,Slot:\"mainhand\",AttributeName:\"minecraft:generic.attack_speed\",Operation:0,Name:\"AtkSpeedPlus\"},{UUID:[I;0,1,0,3],Amount:10.0d,Slot:\"mainhand\",AttributeName:\"generic.armor\",Operation:0,Name:\"ArmorPlus\"}]}"
                         }
                     ]
                 },
                 {
                     "type": "item",
                     "name": "minecraft:iron_axe",
-                    "weight": 2,
+                    "weight": 1,
                     "functions": [
                         {
                             "function": "minecraft:set_nbt",
@@ -30,7 +28,7 @@
                 {
                     "type": "item",
                     "name": "minecraft:bow",
-                    "weight": 2,
+                    "weight": 1,
                     "functions": [
                         {
                             "function": "minecraft:set_nbt",
@@ -41,7 +39,7 @@
                 {
                     "type": "item",
                     "name": "minecraft:carrot_on_a_stick",
-                    "weight": 2,
+                    "weight": 1,
                     "functions": [
                         {
                             "function": "minecraft:set_nbt",
@@ -52,18 +50,18 @@
                 {
                     "type": "item",
                     "name": "minecraft:carrot_on_a_stick",
-                    "weight": 2,
+                    "weight": 1,
                     "functions": [
                         {
                             "function": "minecraft:set_nbt",
-                            "tag": "{display:{Lore:['{\"text\":\"§rマナがなければ殴ればいいじゃない\"}','{\"text\":\"§rというコンセプトで作られた鈍器\"}'],Name:'{\"text\":\"§r§l黒魔導士のメイス\"}'},AttributeModifiers:[{UUID:[I;0,1,0,1],Amount:10.0d,Slot:\"mainhand\",AttributeName:\"generic.attack_damage\",Operation:0,Name:\"AttackPlus\"},{UUID:[I;0,1,0,2],Amount:-1d,Slot:\"mainhand\",AttributeName:\"generic.attack_speed\",Operation:0,Name:\"AtkSpeedPlus\"}]}"
+                        "tag": "{display:{Lore:['{\"text\":\"§rマナがなければ殴ればいいじゃない\"}','{\"text\":\"§rというコンセプトで作られた鈍器\"}'],Name:'{\"text\":\"§r§l黒魔導士のメイス\"}'},AttributeModifiers:[{UUID:[I;0,1,0,1],Amount:10.0d,Slot:\"mainhand\",AttributeName:\"generic.attack_damage\",Operation:0,Name:\"AttackPlus\"},{UUID:[I;0,1,0,2],Amount:-1d,Slot:\"mainhand\",AttributeName:\"generic.attack_speed\",Operation:0,Name:\"AtkSpeedPlus\"}]}"
                         }
                     ]
                 },
                 {
                     "type": "item",
                     "name": "minecraft:carrot_on_a_stick",
-                    "weight": 2,
+                    "weight": 1,
                     "functions": [
                         {
                             "function": "minecraft:set_nbt",
@@ -73,87 +71,56 @@
                 },
                 {
                     "type": "item",
-                    "name": "minecraft:bundle",
-                    "weight": 2
-                },
-                {
-                    "type": "item",
-                    "name": "minecraft:fishing_rod",
+                    "name": "minecraft:iron_shovel",
                     "weight": 1,
                     "functions": [
                         {
                             "function": "minecraft:set_nbt",
-                            "tag": "{RepairCost: 1000000000, Damage: 0, HideFlags: 1, display: {Lore: ['{\"text\":\"§6本物と見紛うほど精巧な疑似餌の付いた釣り竿\"}'], Name: '{\"text\":\"§b§l高級疑似餌付き釣り竿\"}'}, Enchantments: [{lvl: 5s, id: \"minecraft:lure\"}]}"
+                            "tag": "{RepairCost: 1000000000, Damage: 0, display: {Lore: ['{\"text\":\"§3修繕機能を持ったスコップ！\"}'], Name: '{\"text\":\"§d§l生きてるスコップ\"}'}, Enchantments: [{lvl: 6s, id: \"minecraft:efficiency\"}, {lvl: 1s, id: \"minecraft:mending\"}]}"
                         }
                     ]
                 },
                 {
                     "type": "item",
-                    "name": "minecraft:netherite_shovel",
-                    "weight": 2,
+                    "name": "minecraft:iron_pickaxe",
+                    "weight": 1,
                     "functions": [
                         {
-                            "function": "minecraft:set_damage",
-                            "damage": {
-                                "min": 0.2,
-                                "max": 0.8
-                            }
+                            "function": "minecraft:set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, display: {Lore: ['{\"text\":\"§3修繕機能を持ったツルハシ！\"}'], Name: '{\"text\":\"§d§l生きてるツルハシ\"}'}, Enchantments: [{lvl: 6s, id: \"minecraft:efficiency\"}, {lvl: 1s, id: \"minecraft:mending\"}]}"
                         }
                     ]
                 },
                 {
                     "type": "item",
-                    "name": "minecraft:netherite_pickaxe",
-                    "weight": 2,
+                    "name": "minecraft:iron_axe",
+                    "weight": 1,
                     "functions": [
                         {
-                            "function": "minecraft:set_damage",
-                            "damage": {
-                                "min": 0.2,
-                                "max": 0.8
-                            }
+                            "function": "minecraft:set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, display: {Lore: ['{\"text\":\"§3修繕機能を持った斧！\"}'], Name: '{\"text\":\"§d§l生きてる斧\"}'}, Enchantments: [{lvl: 6s, id: \"minecraft:efficiency\"}, {lvl: 1s, id: \"minecraft:mending\"}]}"
                         }
                     ]
                 },
                 {
                     "type": "item",
-                    "name": "minecraft:netherite_axe",
-                    "weight": 2,
+                    "name": "minecraft:iron_hoe",
+                    "weight": 1,
                     "functions": [
                         {
-                            "function": "minecraft:set_damage",
-                            "damage": {
-                                "min": 0.2,
-                                "max": 0.8
-                            }
+                            "function": "minecraft:set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, display: {Lore: ['{\"text\":\"§3修繕機能を持ったクワ！\"}'], Name: '{\"text\":\"§d§l生きてるクワ\"}'}, Enchantments: [{lvl: 6s, id: \"minecraft:efficiency\"}, {lvl: 1s, id: \"minecraft:mending\"}]}"
                         }
                     ]
                 },
                 {
                     "type": "item",
-                    "name": "minecraft:netherite_hoe",
+                    "name": "minecraft:paper",
                     "weight": 2,
                     "functions": [
                         {
-                            "function": "minecraft:set_damage",
-                            "damage": {
-                                "min": 0.2,
-                                "max": 0.8
-                            }
-                        }
-                    ]
-                },
-                {
-                    "type": "item",
-                    "name": "minecraft:netherite_sword",
-                    "weight": 2,
-                    "functions": [
-                        {
-                            "function": "minecraft:set_damage",
-                            "damage": {
-                                "min": 0.2,
-                                "max": 0.8
-                            }
+                            "function": "set_nbt",
+                            "tag": "{Enchantments:[],HideFlags:3,display:{Lore:['{\"text\":\"§r§e本と交換できるチケット。§r\"}','{\"text\":\"§r§e防水加工が施されている。§r\"}'],Name:'{\"text\":\"§r§a§l§n図書券§r\"}'},AttributeModifiers:[{UUID:[I;0,1,0,1],Amount:0.01d,Slot:\"mainhand\",AttributeName:\"generic.luck\",Operation:2,Name:\"anmin\"},{UUID:[I;0,2,0,2],Amount:0.01d,Slot:\"offhand\",AttributeName:\"generic.luck\",Operation:2,Name:\"anmin\"}]}"
                         }
                     ]
                 }
@@ -161,3 +128,5 @@
         }
     ]
 }
+
+
