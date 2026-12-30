@@ -4,6 +4,8 @@
 
 # 無敵じゃない生物で、味方として出現していないものは、敵のタグをつけておく
     tag @s[team=!FriendlyTeam,type=#lib:mob,nbt={Invulnerable:false}] add Enemy
+# 子供の動物は外す
+    execute as @s[type=lib:animal,tag=Enemy] run function mob_manager:entity/baby_animal
 # ニフラムの対象
     tag @s[tag=Enemy] add Poofable
 # オーラを纏ってる場合は、オーラを初期する
