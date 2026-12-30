@@ -1,0 +1,29 @@
+{
+    "values": [
+		"minecraft:rabbit",
+        "minecraft:axolotl",
+        "minecraft:bee",
+        "minecraft:horse",
+        "minecraft:sheep",
+        "minecraft:camel",
+        "minecraft:llama",
+        "minecraft:cat",
+        "minecraft:mooshroom",
+        "minecraft:chicken",
+        "minecraft:mule",
+        "minecraft:wolf",
+        "minecraft:ocelot",
+        "minecraft:donkey",
+        "minecraft:fox",
+        "minecraft:panda",
+        "minecraft:polar_bear",
+        "minecraft:goat",
+        "minecraft:turtle",
+        "minecraft:dolphin",
+        "minecraft:squid",
+        "minecraft:glow_squid",
+        "minecraft:strider",
+        "minecraft:pig",
+        "minecraft:cow"
+    ]
+}
