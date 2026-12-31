@@ -6,10 +6,8 @@ tag @s remove CauseEvent
 ### 低確率で占いを外す
 execute if predicate lib:random/event run function world_manager:event/rank/roll
 
-say 嫌な予感くるよん
-
 # TUSB RR
-# execute if score @s EventRank matches ..-1 if score @s ChooseEvent matches 1 run function world_manager:event/rank/none
+execute if score @s ChooseEvent matches 1 run function world_manager:event/rank/none
 # execute if score @s EventRank matches 0..9 if score @s ChooseEvent matches 1 run function world_manager:event/rank/nanika
 # execute if score @s EventRank matches 10..19 if score @s ChooseEvent matches 1 run function world_manager:event/rank/breath
 # execute if score @s EventRank matches 20..29 if score @s ChooseEvent matches 1 run function world_manager:event/rank/shadow

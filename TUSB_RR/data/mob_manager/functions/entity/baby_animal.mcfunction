@@ -6,4 +6,5 @@
 
 execute store result score @s _ run data get entity @s Age
 execute if score @s _ matches ..-1 run tag @s remove Enemy
+execute if score @s _ matches ..-1 run tag @s add Animal
 scoreboard players reset @s _

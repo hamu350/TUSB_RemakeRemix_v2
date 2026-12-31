@@ -40,7 +40,7 @@
     execute as @e[tag=SkillMob] at @s run function mob_manager:gimmic/skill/
 
 # 嫌な予感を実行する
-    execute as @a[predicate=world_manager:area/skyland,tag=CauseEvent] at @s if score #SecCount Global matches 0.. run function world_manager:event/rank/
+    execute as @a[predicate=world_manager:area/skyland,tag=CauseEvent,limit=6] at @s if score #SecCount Global matches 0.. run function world_manager:event/rank/
 
 # ゾンビピッグマンのおこる対象を設定する
     execute as @a[gamemode=!spectator] at @s run function world_manager:dimension/nether/angry
