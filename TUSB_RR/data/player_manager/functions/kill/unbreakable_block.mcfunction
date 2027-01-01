@@ -1,7 +1,6 @@
 #> player_manager:kill/unbreakable_block
 # 不可壊ブロックにめり込んだ時のダメージ
-### Copyright © 2022 フレイシェル
-### This software is released under the MIT License, see LICENSE.
+# TLEのやつ
 
 playsound minecraft:ambient.basalt_deltas.mood master @a ~ ~ ~ 100 2 1
 # 軽減不可ダメージ

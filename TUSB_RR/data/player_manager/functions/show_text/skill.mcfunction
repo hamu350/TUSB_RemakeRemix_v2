@@ -1,7 +1,5 @@
 #> player_manager:show_text/skill
 # 現在設定しているスキルを表示する
-### Copyright © 2022 フレイシェル
-### This software is released under the MIT License, see LICENSE.
 ### モードスキル表示
 tellraw @s[scores={ModeState=-1}] ["= ",{"translate":"現在のモードスキル設定(%1$s中)","bold":true,"with": [{"translate":"ルビーモード","bold": true,"color": "#d12e59"}]}," ="]
 tellraw @s[scores={ModeState=1}] ["= ",{"translate":"現在のモードスキル設定(%1$s中)","bold":true,"with": [{"translate":"サファイアモード","bold": true,"color": "#379bff"}]}," ="]

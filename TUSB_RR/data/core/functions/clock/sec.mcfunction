@@ -10,7 +10,8 @@
     execute as @a[scores={seiyou=0..}] at @s run function skill:job/ninja/seiyou/check
     execute as @a[scores={Syungoku=0..}] at @s run function skill:job/ninja/syungokusatsu/punch/check
 
-# スぺク判定
+# Spectator
+    execute as @a[gamemode=spectator,tag=!Spectator,tag=!RadarVision] run tag @s add Spectator
     execute as @a[gamemode=!spectator,tag=Spectator] run tag @s remove Spectator
 
 # 黙想継続
