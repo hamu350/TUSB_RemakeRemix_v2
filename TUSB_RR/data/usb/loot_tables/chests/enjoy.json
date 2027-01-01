@@ -1,0 +1,55 @@
+{
+    "pools": [
+        {
+            "rolls": {
+                "min": 2,
+                "max": 6
+            },
+            "entries": [
+                {
+                    "type": "loot_table",
+                    "name": "item:chests/rank/1",
+                    "weight": 20,
+                    "quality": 1
+                },
+                {
+                    "type": "loot_table",
+                    "name": "item:chests/rank/2",
+                    "weight": 14,
+                    "quality": 2
+                },
+                {
+                    "type": "loot_table",
+                    "name": "item:chests/rank/3",
+                    "weight": 10,
+                    "quality": 3
+                },
+                {
+                    "type": "loot_table",
+                    "name": "item:chests/rank/4",
+                    "weight": 7,
+                    "quality": 4
+                }
+            ]
+        },
+        {
+            "rolls": 1,
+            "entries":[
+                {
+                    "type":"item",
+                    "name": "minecraft:emerald_block",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "min": 2,
+                                "max": 8
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -6,16 +6,34 @@
                 {
                     "type": "item",
                     "name": "minecraft:nether_star",
-                    "weight": 1,
+                    "weight": 2,
                     "functions": [
                         {
                             "function": "minecraft:set_count",
                             "count": {
-                                "min": 3,
-                                "max": 3
+                                "min": 32,
+                                "max": 56
                             }
                         }
                     ]
+                }
+            ]
+        },
+        {
+            "rolls": {
+                "min": 4,
+                "max": 8
+            },
+            "entries": [
+                {
+                    "type": "loot_table",
+                    "name": "item:chests/item_rank/d",
+                    "weight": 2
+                },
+                {
+                    "type": "loot_table",
+                    "name": "item:chests/item_rank/c",
+                    "weight": 1
                 }
             ]
         }

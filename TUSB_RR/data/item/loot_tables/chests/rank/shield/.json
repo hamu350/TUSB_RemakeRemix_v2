@@ -1,0 +1,258 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"bri\", Color: 8}, {Pattern: \"bri\", Color: 0}, {Pattern: \"bri\", Color: 8}], Base: 8}, display: {Name: '{\"text\":\"§7§l砂利の壁\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:unbreaking\"}], Damage: 0, AttributeModifiers: [{Amount: 2.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: 0.02d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"HP\"}, {Amount: -0.15d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 3], Name: \"SPD\"}, {Amount: 2.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"AMR\"}, {Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 5], Name: \"HP\"}, {Amount: 0.02d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 6], Name: \"HP\"}, {Amount: -0.15d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 7], Name: \"SPD\"}, {Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 8], Name: \"AMR\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"tr\", Color: 0}, {Pattern: \"mr\", Color: 4}, {Pattern: \"bo\", Color: 4}, {Pattern: \"moj\", Color: 4}, {Pattern: \"flo\", Color: 14}], Base: 4}, display: {Name: '{\"text\":\"§e§l金装飾の盾\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:thorns\"}, {lvl: 3s, id: \"minecraft:knockback\"}, {lvl: 3s, id: \"minecraft:fire_aspect\"}, {lvl: 3s, id: \"minecraft:sharpness\"}, {lvl: 3s, id: \"minecraft:smite\"}, {lvl: 3s, id: \"minecraft:bane_of_arthropods\"}], Damage: 0, AttributeModifiers: []}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"gra\", Color: 15}, {Pattern: \"sku\", Color: 7}, {Pattern: \"bo\", Color: 7}, {Pattern: \"bri\", Color: 0}, {Pattern: \"gra\", Color: 8}, {Pattern: \"gru\", Color: 8}], Base: 7}, display: {Name: '{\"text\":\"§8§l丸石の盾\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:unbreaking\"}], Damage: 0, AttributeModifiers: [{Amount: -0.15d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"SPD\"}, {Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"AMR\"}, {Amount: -0.15d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 3], Name: \"SPD\"}, {Amount: 4.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"AMR\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"cr\", Color: 0}, {Pattern: \"mr\", Color: 8}, {Pattern: \"tts\", Color: 0}, {Pattern: \"lud\", Color: 7}, {Pattern: \"bo\", Color: 7}, {Pattern: \"gra\", Color: 0}, {Pattern: \"gru\", Color: 0}], Base: 8}, display: {Name: '{\"text\":\"§7§lミラーシールド\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:unbreaking\"}, {lvl: 10s, id: \"minecraft:thorns\"}], Damage: 0, AttributeModifiers: [{Amount: -0.15d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"SPD\"}, {Amount: 0.1d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"KB\"}, {Amount: -0.15d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 3], Name: \"SPD\"}, {Amount: 0.1d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"KB\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"sc\", Color: 3}, {Pattern: \"ss\", Color: 0}, {Pattern: \"mr\", Color: 14}, {Pattern: \"flo\", Color: 0}, {Pattern: \"bo\", Color: 0}], Base: 0}, display: {Name: '{\"text\":\"§c§lレッドシグナル\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:thorns\"}, {lvl: 10s, id: \"minecraft:fire_aspect\"}], Damage: 0, AttributeModifiers: [{Amount: 2.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"ATK\"}, {Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"ATK\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"bri\", Color: 7}, {Pattern: \"cr\", Color: 15}, {Pattern: \"sc\", Color: 15}, {Pattern: \"cbo\", Color: 15}, {Pattern: \"sku\", Color: 8}], Base: 15}, display: {Name: '{\"text\":\"§7§lスケルトンシールド\"}'}, Enchantments: [{lvl: 6s, id: \"minecraft:thorns\"}, {lvl: 6s, id: \"minecraft:smite\"}, {lvl: 6s, id: \"minecraft:bane_of_arthropods\"}], Damage: 0, AttributeModifiers: [{Amount: -0.06d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: -0.06d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"SPD\"}, {Amount: -0.06d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 2, 0, 3], Name: \"KB\"}, {Amount: -0.06d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 4], Name: \"HP\"}, {Amount: -0.06d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 5], Name: \"SPD\"}, {Amount: -0.06d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 1, 0, 6], Name: \"KB\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"sku\", Color: 0}, {Pattern: \"ss\", Color: 0}], Base: 8}, display: {Name: '{\"text\":\"§7§l骸骨の盾\"}'}, Enchantments: [{lvl: 6s, id: \"minecraft:knockback\"}, {lvl: 6s, id: \"minecraft:fire_aspect\"}, {lvl: 6s, id: \"minecraft:sharpness\"}], Damage: 0, AttributeModifiers: [{Amount: -0.06d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: -0.06d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"SPD\"}, {Amount: -0.06d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 2, 0, 3], Name: \"KB\"}, {Amount: -0.06d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 4], Name: \"HP\"}, {Amount: -0.06d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 5], Name: \"SPD\"}, {Amount: -0.06d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 1, 0, 6], Name: \"KB\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"cbo\", Color: 7}, {Pattern: \"flo\", Color: 0}, {Pattern: \"tts\", Color: 7}, {Pattern: \"bts\", Color: 7}], Base: 15}, display: {Name: '{\"text\":\"§8§l歯車の盾\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:sharpness\"}, {lvl: 2s, id: \"minecraft:thorns\"}, {lvl: 1s, id: \"minecraft:fire_aspect\"}], Damage: 0, AttributeModifiers: [{Amount: 1.5d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax\"}, {Amount: 6.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"wax\"}, {Amount: 0.05d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"wax\"}, {Amount: -0.02d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"wax\"}, {Amount: -0.03d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"wax\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 6], Name: \"wax\"}, {Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 7], Name: \"wax\"}, {Amount: -0.03d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 8], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 9], Name: \"wax\"}, {Amount: 0.06d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 10], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"bo\", Color: 0}, {Pattern: \"cr\", Color: 0}, {Pattern: \"flo\", Color: 0}, {Pattern: \"ms\", Color: 0}, {Pattern: \"cs\", Color: 0}, {Pattern: \"bt\", Color: 0}, {Pattern: \"sc\", Color: 9}, {Pattern: \"mr\", Color: 3}, {Pattern: \"cbo\", Color: 9}, {Pattern: \"mc\", Color: 0}, {Pattern: \"bo\", Color: 0}, {Pattern: \"gra\", Color: 0}, {Pattern: \"tts\", Color: 0}], Base: 3}, display: {Name: '{\"text\":\"§b§l金剛の盾\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:unbreaking\"}, {lvl: 2s, id: \"minecraft:knockback\"}, {lvl: 10s, id: \"minecraft:sharpness\"}], Damage: 0, AttributeModifiers: [{Amount: -0.08d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"SPD\"}, {Amount: 6.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"AMR\"}, {Amount: -0.08d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 3], Name: \"SPD\"}, {Amount: 6.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"AMR\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"bri\", Color: 4}, {Pattern: \"bri\", Color: 5}, {Pattern: \"bo\", Color: 15}], Base: 13}, display: {Name: '{\"text\":\"§2§l畳\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:unbreaking\"}], Damage: 0, AttributeModifiers: [{Amount: 5.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: -0.1d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"SPD\"}, {Amount: 0.05d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"KB\"}, {Amount: 5.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"AMR\"}, {Amount: 5.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 5], Name: \"HP\"}, {Amount: -0.1d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 6], Name: \"SPD\"}, {Amount: 0.05d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 7], Name: \"KB\"}, {Amount: 5.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 8], Name: \"AMR\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"ss\", Color: 2}, {Pattern: \"ss\", Color: 2}, {Pattern: \"ms\", Color: 15}, {Pattern: \"sc\", Color: 15}, {Pattern: \"hhb\", Color: 15}, {Pattern: \"ts\", Color: 15}], Base: 10}, display: {Name: '{\"text\":\"§5§lエンダーマンの盾\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:unbreaking\"}], Damage: 0, AttributeModifiers: [{Amount: 10.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: 3.0d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"SPD\"}, {Amount: 0.2d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"KB\"}, {Amount: 0.2d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 2, UUID: [I; 0, 2, 0, 4], Name: \"ATK\"}, {Amount: 10.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 5], Name: \"HP\"}, {Amount: 3.0d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 6], Name: \"SPD\"}, {Amount: 0.2d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 7], Name: \"KB\"}, {Amount: 0.2d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 2, UUID: [I; 0, 1, 0, 8], Name: \"ATK\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"gru\", Color: 1}, {Pattern: \"ss\", Color: 1}, {Pattern: \"cre\", Color: 1}, {Pattern: \"cre\", Color: 4}, {Pattern: \"tts\", Color: 1}], Base: 14}, display: {Name: '{\"text\":\"§6§lジャック・オ・ランタン\"}'}, Enchantments: [], Damage: 0, AttributeModifiers: [{Amount: 0.1d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: 0.31d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"SPD\"}, {Amount: 0.1d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 3], Name: \"HP\"}, {Amount: 0.31d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 4], Name: \"SPD\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"cre\", Color: 13}, {Pattern: \"bt\", Color: 15}, {Pattern: \"tt\", Color: 15}, {Pattern: \"mc\", Color: 15}, {Pattern: \"cbo\", Color: 15}], Base: 5}, display: {Lore: ['{\"text\":\"§a弱い者ほど強くなれる不思議な盾。\"}'], Name: '{\"text\":\"§2§lミステリアスな盾\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:unbreaking\"}], Damage: 0, AttributeModifiers: [{Amount: 60.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: -0.5d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"HP\"}, {Amount: 0.3d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"SPD\"}, {Amount: -0.5d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 4], Name: \"SPD\"}, {Amount: 0.5d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"KB\"}, {Amount: -0.5d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 2, 0, 6], Name: \"KB\"}, {Amount: 20.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 7], Name: \"ATK\"}, {Amount: -0.5d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 2, UUID: [I; 0, 2, 0, 8], Name: \"ATK\"}, {Amount: 20.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 9], Name: \"AMR\"}, {Amount: -0.5d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 2, UUID: [I; 0, 2, 0, 10], Name: \"AMR\"}, {Amount: 5.0d, Slot: \"offhand\", AttributeName: \"generic.attack_speed\", Operation: 0, UUID: [I; 0, 2, 0, 11], Name: \"ATS\"}, {Amount: -0.5d, Slot: \"offhand\", AttributeName: \"generic.attack_speed\", Operation: 2, UUID: [I; 0, 2, 0, 12], Name: \"ATS\"}, {Amount: 60.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 13], Name: \"HP\"}, {Amount: -0.5d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 14], Name: \"HP\"}, {Amount: 0.3d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 15], Name: \"SPD\"}, {Amount: -0.5d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 16], Name: \"SPD\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 17], Name: \"KB\"}, {Amount: -0.5d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 1, 0, 18], Name: \"KB\"}, {Amount: 20.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 19], Name: \"ATK\"}, {Amount: -0.5d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 2, UUID: [I; 0, 1, 0, 20], Name: \"ATK\"}, {Amount: 20.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 21], Name: \"AMR\"}, {Amount: -0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 2, UUID: [I; 0, 1, 0, 22], Name: \"AMR\"}, {Amount: 5.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_speed\", Operation: 0, UUID: [I; 0, 1, 0, 23], Name: \"ATS\"}, {Amount: -0.5d, Slot: \"mainhand\", AttributeName: \"generic.attack_speed\", Operation: 2, UUID: [I; 0, 1, 0, 24], Name: \"ATS\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"ts\", Color: 8}, {Pattern: \"mr\", Color: 15}, {Pattern: \"cr\", Color: 0}, {Pattern: \"bs\", Color: 8}, {Pattern: \"cbo\", Color: 15}, {Pattern: \"tt\", Color: 15}, {Pattern: \"bts\", Color: 15}, {Pattern: \"tts\", Color: 0}], Base: 4}, display: {Name: '{\"text\":\"§7§lベントラー\"}'}, Enchantments: [{lvl: 10s, id: \"minecraft:thorns\"}, {lvl: 10s, id: \"minecraft:knockback\"}], Damage: 0, AttributeModifiers: [{Amount: 10.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: 0.1d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"SPD\"}, {Amount: -0.1d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 2, 0, 3], Name: \"KB\"}, {Amount: 10.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"ATK\"}, {Amount: -10.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"AMR\"}, {Amount: -0.1d, Slot: \"offhand\", AttributeName: \"generic.attack_speed\", Operation: 2, UUID: [I; 0, 2, 0, 6], Name: \"ATS\"}, {Amount: 10.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 7], Name: \"HP\"}, {Amount: 0.1d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 8], Name: \"SPD\"}, {Amount: -0.1d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 1, 0, 9], Name: \"KB\"}, {Amount: 10.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 10], Name: \"ATK\"}, {Amount: -10.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 11], Name: \"AMR\"}, {Amount: -0.1d, Slot: \"mainhand\", AttributeName: \"generic.attack_speed\", Operation: 2, UUID: [I; 0, 1, 0, 12], Name: \"ATS\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"gra\", Color: 15}, {Pattern: \"sku\", Color: 7}, {Pattern: \"bri\", Color: 0}, {Pattern: \"tts\", Color: 0}, {Pattern: \"gru\", Color: 9}, {Pattern: \"gra\", Color: 0}], Base: 9}, display: {Lore: ['{\"text\":\"§r簡単に復元できる素材でできた盾。\"}', '{\"text\":\"§r足元が濡れやすく注意が必要。\"}'], Name: '{\"text\":\"§b§l氷の盾\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:mending\"}, {lvl: 5s, id: \"minecraft:sharpness\"}], Damage: 0, AttributeModifiers: [{Amount: -0.2d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"KB\"}, {Amount: -0.2d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"KB\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"flo\", Color: 0}, {Pattern: \"mr\", Color: 0}, {Pattern: \"bo\", Color: 0}, {Pattern: \"bo\", Color: 15}, {Pattern: \"mc\", Color: 14}, {Pattern: \"flo\", Color: 15}], Base: 15}, display: {Name: '{\"text\":\"§4§lレッド・アイ・シールド\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:thorns\"}, {lvl: 20s, id: \"minecraft:fire_aspect\"}], Damage: 0, AttributeModifiers: [{Amount: -0.1d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: 0.05d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"SPD\"}, {Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"ATK\"}, {Amount: 0.05d, Slot: \"offhand\", AttributeName: \"generic.attack_speed\", Operation: 2, UUID: [I; 0, 2, 0, 4], Name: \"ATS\"}, {Amount: -0.1d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 5], Name: \"HP\"}, {Amount: 0.05d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 6], Name: \"SPD\"}, {Amount: 4.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 7], Name: \"ATK\"}, {Amount: 0.05d, Slot: \"mainhand\", AttributeName: \"generic.attack_speed\", Operation: 2, UUID: [I; 0, 1, 0, 8], Name: \"ATS\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"mr\", Color: 15}, {Pattern: \"cbo\", Color: 0}, {Pattern: \"bl\", Color: 0}, {Pattern: \"tr\", Color: 0}, {Pattern: \"mc\", Color: 14}], Base: 15}, display: {Name: '{\"text\":\"§3§l風車の盾\"}'}, Enchantments: [], Damage: 0, AttributeModifiers: [{Amount: 1.0d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"KB\"}, {Amount: 1.0d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 1, 0, 2], Name: \"KB\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Unbreakable: 1b, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"bri\", Color: 15}, {Pattern: \"cbo\", Color: 15}, {Pattern: \"flo\", Color: 15}, {Pattern: \"sc\", Color: 15}, {Pattern: \"mc\", Color: 14}, {Pattern: \"cs\", Color: 15}, {Pattern: \"mr\", Color: 14}, {Pattern: \"flo\", Color: 15}, {Pattern: \"bts\", Color: 14}, {Pattern: \"tts\", Color: 14}], Base: 14}, display: {Lore: ['{\"text\":\"§c触れたものは永久に燃え続ける…。\"}'], Name: '{\"text\":\"§4§l永久の盾\"}'}, Enchantments: [{lvl: 255s, id: \"minecraft:fire_aspect\"}], Damage: 0, AttributeModifiers: []}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"lud\", Color: 15}, {Pattern: \"rd\", Color: 15}, {Pattern: \"mc\", Color: 6}, {Pattern: \"tt\", Color: 2}, {Pattern: \"bt\", Color: 10}, {Pattern: \"cbo\", Color: 6}, {Pattern: \"tts\", Color: 15}, {Pattern: \"bts\", Color: 15}, {Pattern: \"bo\", Color: 15}, {Pattern: \"cbo\", Color: 15}], Base: 6}, display: {Lore: ['{\"text\":\"§c自らの移動を縛ることで\"}', '{\"text\":\"§c潜在能力を引き出す盾。\"}'], Name: '{\"text\":\"§5§l呪縛の盾\"}'}, Enchantments: [], Damage: 0, AttributeModifiers: [{Amount: -1.0d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"SPD\"}, {Amount: 1.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"ATK\"}, {Amount: -1.0d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 3], Name: \"SPD\"}, {Amount: 1.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 2, UUID: [I; 0, 1, 0, 4], Name: \"ATK\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shield/35",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shield/36",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shield/39",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shield/48",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shield/50",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shield/61",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shield/23",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shield/20",
+                    "weight": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,663 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"tr\", Color: 0}, {Pattern: \"mr\", Color: 4}, {Pattern: \"bo\", Color: 4}, {Pattern: \"moj\", Color: 4}, {Pattern: \"flo\", Color: 14}], Base: 4}, display: {Name: '{\"text\":\"§e§l金装飾の盾\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:thorns\"}, {lvl: 3s, id: \"minecraft:knockback\"}, {lvl: 3s, id: \"minecraft:fire_aspect\"}, {lvl: 3s, id: \"minecraft:sharpness\"}, {lvl: 3s, id: \"minecraft:smite\"}, {lvl: 3s, id: \"minecraft:bane_of_arthropods\"}], Damage: 0, AttributeModifiers: []}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:chainmail_chestplate",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_damage",
+                            "damage": 240
+                        },
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§0§lチェックメイト\"}'}, Enchantments: [{lvl: 20s, id: \"minecraft:thorns\"}], Damage: 240, AttributeModifiers: [{Amount: -0.4875d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: -20.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:redstone",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": 64
+                        },
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.01d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 1.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§4§l熱い赤粉\"}'}, Enchantments: [{lvl: 1, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:oak_boat",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: -0.1d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}], display: {Name: '{\"text\":\"§c§lドニ\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:sharpness\"}, {lvl: 1s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:ocelot_spawn_egg",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§6§l死んだライオン\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:sharpness\"}], EntityTag: {id: \"minecraft:ocelot\"}, AttributeModifiers: [{Amount: -0.05d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:beetroot_soup",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, Legacy: 1b, display: {Name: '{\"text\":\"§c§lビーフストロガノフ\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:fire_aspect\"}], AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:iron_hoe",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§7§lクシザシ\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:unbreaking\"}, {lvl: 2s, id: \"minecraft:sharpness\"}], Damage: 0, AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.06d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"bri\", Color: 8}, {Pattern: \"bri\", Color: 0}, {Pattern: \"bri\", Color: 8}], Base: 8}, display: {Name: '{\"text\":\"§7§l砂利の壁\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:unbreaking\"}], Damage: 0, AttributeModifiers: [{Amount: 2.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"HP\"}, {Amount: 0.02d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"HP\"}, {Amount: -0.15d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 3], Name: \"SPD\"}, {Amount: 2.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"AMR\"}, {Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 5], Name: \"HP\"}, {Amount: 0.02d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 6], Name: \"HP\"}, {Amount: -0.15d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 7], Name: \"SPD\"}, {Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 8], Name: \"AMR\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:shield",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"gra\", Color: 15}, {Pattern: \"sku\", Color: 7}, {Pattern: \"bo\", Color: 7}, {Pattern: \"bri\", Color: 0}, {Pattern: \"gra\", Color: 8}, {Pattern: \"gru\", Color: 8}], Base: 7}, display: {Name: '{\"text\":\"§8§l丸石の盾\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:unbreaking\"}], Damage: 0, AttributeModifiers: [{Amount: -0.15d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"SPD\"}, {Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"AMR\"}, {Amount: -0.15d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 3], Name: \"SPD\"}, {Amount: 4.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"AMR\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:blaze_powder",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{HideFlags: 60, display: {Name: '{\"text\":\"§c特炎\"}'}, Enchantments: [{lvl: 13s, id: \"minecraft:flame\"}, {lvl: 13s, id: \"minecraft:fire_protection\"}, {lvl: 13s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:stone_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{CustomPotionEffects: [{Duration: 3600, Id: 1b, Amplifier: -3b, ShowParticles: 1b}, {Duration: 3600, Id: 3b, Amplifier: -3b, ShowParticles: 1b}], Damage: 0, display: {Lore: ['{\"text\":\"効果は必ずしも叶うものではない\"}'], Name: '{\"text\":\"§5イミテーション\"}'}, Enchantments: [{lvl: 5s, id: \"minecraft:punch\"}, {lvl: 5s, id: \"minecraft:silk_touch\"}, {lvl: 5s, id: \"minecraft:looting\"}, {lvl: 5s, id: \"minecraft:fire_aspect\"}, {lvl: 5s, id: \"minecraft:flame\"}, {lvl: 5s, id: \"minecraft:sharpness\"}, {lvl: 5s, id: \"minecraft:protection\"}, {lvl: 5s, id: \"minecraft:efficiency\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:white_stained_glass",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{AttributeModifiers: [{Amount: 1.2d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax100\"}, {Amount: 3.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax100\"}], display: {Name: '{\"text\":\"§e§lアルクトゥルス\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:purple_stained_glass_pane",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§5§lムラサキカガミ\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:fire_aspect\"}, {lvl: 2s, id: \"minecraft:knockback\"}, {lvl: 3s, id: \"minecraft:sharpness\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bookshelf",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax\"}, {Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}], display: {Name: '{\"text\":\"§4§l仏供御符\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:sharpness\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:gravel",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.04d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§8§lじゃりじゃり\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:sharpness\"}, {lvl: 1s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:golden_horse_armor",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 0.5d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax\"}, {Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"wax\"}, {Amount: 0.02d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"wax\"}, {Amount: -0.01d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"wax\"}, {Amount: -0.03d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"wax\"}], display: {Name: '{\"text\":\"§6§lポータルガン (黄)\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:sharpness\"}, {lvl: 1s, id: \"minecraft:smite\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_horse_armor",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: -0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: -0.05d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: -0.04d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"wax\"}, {Amount: 0.1d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 5], Name: \"wax\"}], display: {Name: '{\"text\":\"§9§lポータルガン (青)\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:sharpness\"}, {lvl: 2s, id: \"minecraft:smite\"}, {lvl: 1s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:chorus_flower",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 6.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.15d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§5§l紫菊花石\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:knockback\"}, {lvl: 1s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:gray_banner",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {Patterns: [{Pattern: \"cbo\", Color: 15}, {Pattern: \"bts\", Color: 15}, {Pattern: \"tts\", Color: 15}, {Pattern: \"mr\", Color: 15}, {Pattern: \"mc\", Color: 11}, {Pattern: \"flo\", Color: 0}, {Pattern: \"mc\", Color: 15}], id: \"minecraft:banner\"},display:{Name:'{\"text\":\"§5§l環§l\"}'},Enchantments:[{lvl:5s,id:\"minecraft:knockback\"},{lvl:2s,id:\"minecraft:looting\"},{lvl: 5s,id:\"minecraft:sharpness\"}], AttributeModifiers:[{Amount: 0.04d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:firework_star",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}], display: {Name: '{\"text\":\"§5§l無\"}'}, Enchantments: [{lvl: 4s, id: \"minecraft:sharpness\"}, {lvl: 2s, id: \"minecraft:knockback\"}, {lvl: 1s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:melon",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 10.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.02d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§1§lスイカ\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:sharpness\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:lead",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.25d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§6§l反重力投げ縄\"}'}, Enchantments: [{lvl: 5s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bone",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§2§lモノホシザオ\"}'}, Enchantments: [{lvl: 5s, id: \"minecraft:sharpness\"}, {lvl: 2s, id: \"minecraft:unbreaking\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:enchanted_book",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§5§l魔導書§l\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:sharpness\"}, {lvl: 1s, id: \"minecraft:fire_aspect\"}], StoredEnchantments: [{lvl: 1s, id: \"minecraft:mending\"}], AttributeModifiers: [{Amount: -0.15d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: -0.05d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: -0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}, {Amount: 10.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"wax\"}, {Amount: 8.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"wax\"}, {Amount: 0.5d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 6], Name: \"wax\"}, {Amount: -0.03d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 7], Name: \"wax\"}, {Amount: 2.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 8], Name: \"wax\"}, {Amount: -10.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 9], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:furnace",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, BlockEntityTag: {CookTime: 0s, BurnTime: 19890s, Items: [{Slot: 0b, id: \"minecraft:redstone_block\", Count: 1b, tag: {RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 1.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.01d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 3.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§4§l熱い赤塊\"}'}, Enchantments: [{lvl: 3, id: \"minecraft:fire_aspect\"}]}}, {Slot: 1b, id: \"minecraft:redstone\", Count: 3b, tag: {RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.01d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 1.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§4§l熱い赤粉\"}'}, Enchantments: [{lvl: 1, id: \"minecraft:fire_aspect\"}]}}], CookTimeTotal: 200s, Lock: \"\", RecipesUsed: {}}, display: {Name: '{\"text\":\"§4§l熱い竈\"}'}, Enchantments: [{lvl: 4, id: \"minecraft:knockback\"}, {lvl: 5, id: \"minecraft:fire_aspect\"}], AttributeModifiers: [{Amount: 4.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.08d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 6.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:redstone_block",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 1.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.01d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 3.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§4§l熱い赤塊\"}'}, Enchantments: [{lvl: 3, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:egg",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{AttributeModifiers: [{Amount: 12.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax100\"}, {Amount: 0.3d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax100\"}], display: {Name: '{\"text\":\"§lコッコタマゴ\"}'}}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:paper",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{AttributeModifiers: [{Amount: 5.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax100\"}, {Amount: 2.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"wax100\"}], display: {Name: '{\"text\":\"§f§l§nポルトゼーヒゥル\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:sharpness\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:spruce_sapling",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.1d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 4.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§9§l棘松\"}'}, Enchantments: [{lvl: 5, id: \"minecraft:thorns\"}, {lvl: 3, id: \"minecraft:knockback\"}, {lvl: 5, id: \"minecraft:looting\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:cobweb",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 1.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.02d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}], display: {Name: '{\"text\":\"§f§l解けた毛糸\"}'}, Enchantments: [{lvl: 4s, id: \"minecraft:sharpness\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:feather",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 8.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: -0.08d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}, {Amount: 0.01d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"wax\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 5], Name: \"wax\"}], display: {Name: '{\"text\":\"§c§lソーラー・ウインド\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:bane_of_arthropods\"}, {lvl: 4s, id: \"minecraft:sharpness\"}, {lvl: 3s, id: \"minecraft:knockback\"}, {lvl: 3s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:ender_pearl",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 6.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax\"}, {Amount: 0.03d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"wax\"}, {Amount: 0.04d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"wax\"}, {Amount: 0.04d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"wax\"}, {Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"wax\"}], display: {Name: '{\"text\":\"§3§lムーン\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:bane_of_arthropods\"}, {lvl: 5s, id: \"minecraft:sharpness\"}, {lvl: 3s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:cake",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§f§lふっ飛ばしケーキ\"}'}, Enchantments: [{lvl: 10s, id: \"minecraft:knockback\"}, {lvl: 20s, id: \"minecraft:unbreaking\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:magma_cream",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 6.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.04d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}, {Amount: 0.04d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"wax\"}, {Amount: 4.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 5], Name: \"wax\"}], display: {Name: '{\"text\":\"§c§lサン\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:fire_aspect\"}, {lvl: 5s, id: \"minecraft:sharpness\"}, {lvl: 3s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:end_crystal",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 20.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: -0.02d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 12.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}], display: {Name: '{\"text\":\"§d§lクリストフェル\"}'}, Enchantments: [{lvl: 2, id: \"minecraft:knockback\"}, {lvl: 5, id: \"minecraft:sharpness\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:pumpkin",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.04d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}, {Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"wax\"}, {Amount: 0.05d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"wax\"}, {Amount: 1.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 6], Name: \"wax\"}, {Amount: 3.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 7], Name: \"wax\"}, {Amount: 10.0d, Slot: \"head\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 3, 0, 8], Name: \"wax\"}, {Amount: 10.0d, Slot: \"head\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 3, 0, 9], Name: \"wax\"}, {Amount: 4.0d, Slot: \"head\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 3, 0, 10], Name: \"wax\"}, {Amount: 15.0d, Slot: \"head\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 3, 0, 11], Name: \"wax\"}], display: {Name: '{\"text\":\"§6§lハロウィンヘッド\"}'}, Enchantments: []}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_horse_armor",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{AttributeModifiers: [{Amount: 6.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax100\"}, {Amount: 0.8d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax100\"}, {Amount: 3.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax100\"}, {Amount: 1.4d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"wax100\"}], display: {Name: '{\"text\":\"§b§l冷凍銃\"}'}, Enchantments: [{lvl: 5s, id: \"minecraft:protection\"}, {lvl: 5s, id: \"minecraft:thorns\"}, {lvl: 10s, id: \"minecraft:sharpness\"}, {lvl: 3s, id: \"minecraft:knockback\"}, {lvl: 1s, id: \"minecraft:punch\"}, {lvl: 3s, id: \"minecraft:bane_of_arthropods\"}, {lvl: 4s, id: \"minecraft:smite\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:torch",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{HideFlags: 60, AttributeModifiers: [{Amount: 6.0d, Slot: \"offhand\", AttributeName: \"generic.follow_range\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax100\"}, {Amount: 6.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"wax100\"}, {Amount: 0.4d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"wax100\"}, {Amount: 0.2d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"wax100\"}], display: {Lore: ['{\"text\":\"探検家が捨てていった松明\"}', '{\"text\":\"少し力がみなぎってくる\"}'], Name: '{\"text\":\"§cテンポラリートーチ\"}'}, Enchantments: [{lvl: 5s, id: \"minecraft:fire_aspect\"}, {lvl: 5s, id: \"minecraft:flame\"}, {lvl: 3s, id: \"minecraft:knockback\"}, {lvl: 5s, id: \"minecraft:sharpness\"}, {lvl: 5s, id: \"minecraft:smite\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:sugar_cane",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Legacy: 1b, display: {Name: '{\"text\":\"かつての脅威\"}'}, Enchantments: [{lvl: 80s, id: \"minecraft:sharpness\"}, {lvl: 10s, id: \"minecraft:smite\"}, {lvl: 10s, id: \"minecraft:bane_of_arthropods\"}, {lvl: 20s, id: \"minecraft:knockback\"}]}"
+                        }
+                        ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bone",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000,Legacy: 1b,display:{Name:'{\"text\":\"リン酸カルシウム\"}'},Enchantments:[{lvl:20s,id:\"minecraft:sharpness\"},{lvl:20s,id:\"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:redstone_block",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Legacy: 1b, display: {Name:'{\"text\":\"§4§l国民の血税\"}'}, Enchantments: [{lvl: 50s, id: \"minecraft:sharpness\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:stick",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost:1000000000,Enchantments:[{lvl:100s,id:\"minecraft:knockback\"}],Legacy:1b,display:{Name:'{\"text\":\"ホームランバット\"}'}}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:polar_bear_spawn_egg",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{EntityTag: {id: \"minecraft:polar_bear\"}, AttributeModifiers: [{Amount: 4.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax100\"}, {Amount: 0.2d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax100\"}, {Amount: 0.7d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax100\"}], display: {Name: '{\"text\":\"§f§l大神\"}'}, Enchantments: [{lvl: 14s, id: \"minecraft:sharpness\"}, {lvl: 1s, id: \"minecraft:respiration\"}, {lvl: 1s, id: \"minecraft:aqua_affinity\"}, {lvl: 1s, id: \"minecraft:depth_strider\"}, {lvl: 1s, id: \"minecraft:frost_walker\"}, {lvl: 3s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond",
+                    "weight": 2,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Legacy: 1b, display: {Name: '{\"text\":\"メリケンサック\"}'}, Enchantments: [{lvl: 100s, id: \"minecraft:sharpness\"}, {lvl: 100s, id: \"minecraft:knockback\"}, {lvl: 100s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:gold_ingot",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Legacy: 1b, display: {Name: '{\"text\":\"黄金の夢\"}'}, Enchantments: [{lvl: 100s, id: \"minecraft:sharpness\"}, {lvl: 100s, id: \"minecraft:knockback\"}, {lvl: 100s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:lapis_lazuli",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Legacy: 1b, display: {Name: '{\"text\":\"伝説のラピスラズリ\"}'}, Enchantments: [{lvl: 200s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:redstone",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Legacy: 1b, display: {Name: '{\"text\":\"§4§lエイジャの赤石\"}'}, Enchantments: [{lvl: 100s, id: \"minecraft:sharpness\"}, {lvl: 100s, id: \"minecraft:knockback\"}, {lvl: 100s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:dragon_head",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 1, AttributeModifiers: [{Amount: -0.15d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.05d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: -0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}, {Amount: 25.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax\"}, {Amount: -5.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"wax\"}, {Amount: 0.08d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"wax\"}, {Amount: 0.7d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"wax\"}, {Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"wax\"}, {Amount: -0.5d, Slot: \"head\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 3, 0, 1], Name: \"wax\"}, {Amount: 15.0d, Slot: \"head\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 3, 0, 2], Name: \"wax\"}, {Amount: -1.0d, Slot: \"head\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 3, 0, 3], Name: \"wax\"}, {Amount: -1.0d, Slot: \"head\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 3, 0, 4], Name: \"wax\"}, {Amount: -20.0d, Slot: \"head\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 3, 0, 5], Name: \"wax\"}], display: {Name: '{\"text\":\"§5§lヴァフタング・ゴルガサリ\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:protection\"}, {lvl: 4s, id: \"minecraft:thorns\"}, {lvl: 1s, id: \"minecraft:respiration\"}, {lvl: 15s, id: \"minecraft:sharpness\"}, {lvl: 1s, id: \"minecraft:fire_protection\"}, {lvl: 1s, id: \"minecraft:blast_protection\"}, {lvl: 1s, id: \"minecraft:projectile_protection\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:end_rod",
+                    "weight": 2,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, AttributeModifiers: [{Amount: 4.0d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"wax\"}, {Amount: 0.08d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"wax\"}, {Amount: 0.5d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"wax\"}, {Amount: -0.05d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 2, 0, 4], Name: \"wax\"}, {Amount: -0.08d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 5], Name: \"wax\"}, {Amount: 0.8d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 6], Name: \"wax\"}, {Amount: -0.1d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 7], Name: \"wax\"}, {Amount: -0.2d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 8], Name: \"wax\"}, {Amount: 0.08d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 9], Name: \"wax\"}], display: {Name: '{\"text\":\"§3§lライトセーバーチョップスティック§b§l\"}'}, Enchantments: [{lvl: 12s, id: \"minecraft:sharpness\"}, {lvl: 2s, id: \"minecraft:knockback\"}, {lvl: 1s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/coal/1",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/cocoa_beans/1",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/cod/2",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/cod/2",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/poppy/4",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/quartz/1",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/pufferfish/1",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/shears/6",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/vine/1",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/water_bucket/1",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/lava_bucket/2",
+                    "weight": 1
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:chainmail_chestplate",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_damage",
+                            "damage": 240
+                        },
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§0§lチェックメイト\"}'}, Enchantments: [{lvl: 20s, id: \"minecraft:thorns\"}], Damage: 240, AttributeModifiers: [{Amount: -0.4875d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: -20.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:leather_chestplate",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {color: 16751360, Name: '{\"text\":\"§6§l救命胴衣\"}'}, Enchantments: [{lvl: 2, id: \"minecraft:protection\"}, {lvl: 10, id: \"minecraft:aqua_affinity\"}], Damage: 0, AttributeModifiers: [{Amount: 10.0d, Slot: \"chest\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 4, 0, 1], Name: \"wax\"}, {Amount: 0.08d, Slot: \"chest\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 4, 0, 2], Name: \"wax\"}, {Amount: 0.01d, Slot: \"chest\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 4, 0, 3], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:leather_boots",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_damage",
+                            "damage":0.0
+                        },
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {color: 16777215, Name: '{\"text\":\"§f§l衝撃吸収ブーツ§l\"}'}, Enchantments: [{lvl: 100s, id: \"minecraft:feather_falling\"}], Damage: 66, AttributeModifiers: [{Amount: 0.0d, Slot: \"feet\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 6, 0, 1], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_helmet",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§b§lゴスウィット\"}'}, Enchantments: [{lvl: 10, id: \"minecraft:protection\"}, {lvl: 3, id: \"minecraft:fire_protection\"}, {lvl: 2, id: \"minecraft:unbreaking\"}, {lvl: 2, id: \"minecraft:projectile_protection\"}], Damage: 0, AttributeModifiers: [{Amount: 3.0d, Slot: \"head\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 3, 0, 1], Name: \"wax\"}, {Amount: 0.04d, Slot: \"head\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 3, 0, 2], Name: \"wax\"}, {Amount: 3.0d, Slot: \"head\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 3, 0, 3], Name: \"wax\"}]}"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

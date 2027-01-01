@@ -1,0 +1,172 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "minecraft:stone_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{CustomPotionEffects: [{Duration: 3600, Id: 1b, Amplifier: -3b, ShowParticles: 1b}, {Duration: 3600, Id: 3b, Amplifier: -3b, ShowParticles: 1b}], Damage: 0, display: {Lore: ['{\"text\":\"効果は必ずしも叶うものではない\"}'], Name: '{\"text\":\"§5イミテーション\"}'}, Enchantments: [{lvl: 5s, id: \"minecraft:punch\"}, {lvl: 5s, id: \"minecraft:silk_touch\"}, {lvl: 5s, id: \"minecraft:looting\"}, {lvl: 5s, id: \"minecraft:fire_aspect\"}, {lvl: 5s, id: \"minecraft:flame\"}, {lvl: 5s, id: \"minecraft:sharpness\"}, {lvl: 5s, id: \"minecraft:protection\"}, {lvl: 5s, id: \"minecraft:efficiency\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:stone_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§6§lマスタフォフ\"}'}, Enchantments: [{lvl: 2, id: \"minecraft:knockback\"}, {lvl: 3, id: \"minecraft:sharpness\"}], Damage: 0, AttributeModifiers: [{Amount: 5.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.04d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:stone_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§8§lバルムンク\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:knockback\"}, {lvl: 5s, id: \"minecraft:smite\"}, {lvl: 2s, id: \"minecraft:looting\"}, {lvl: 1s, id: \"minecraft:fire_aspect\"}], Damage: 0, AttributeModifiers: [{Amount: 4.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.04d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.08d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:wooden_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, HideFlags: 32, display: {Name: '{\"text\":\"§2§lクサナギノツルギ\"}'}, Enchantments: [{lvl: 3, id: \"minecraft:knockback\"}, {lvl: 5, id: \"minecraft:sharpness\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:iron_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§c§lラハット・ハヘレヴ・ハミトゥハペヘット\"}'}, Enchantments: [{lvl: 5s, id: \"minecraft:fire_aspect\"}, {lvl: 2s, id: \"minecraft:knockback\"}, {lvl: 3s, id: \"minecraft:sharpness\"}], Damage: 0, AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:golden_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§7§lレーヴァテイン\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:sharpness\"}, {lvl: 5s, id: \"minecraft:unbreaking\"}], Damage: 0, AttributeModifiers: [{Amount: 6.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.04d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 0.03d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}, {Amount: 0.07d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 4], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:iron_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_damage",
+                            "damage": 0.0
+                        },
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§9§l諸刃の剣\"}'}, Enchantments: [{lvl: 16s, id: \"minecraft:sharpness\"}], Damage: 251, AttributeModifiers: [{Amount: -0.45d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: -0.09d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}, {Amount: 3.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:iron_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{Damage: 0, HideFlags: 60, AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax100\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax100\"}, {Amount: 0.5d, Slot: \"mainhand\", AttributeName: \"generic.armor_toughness\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"wax100\"}], display: {Name: '{\"text\":\"§e§lエステレラ\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:sharpness\"}, {lvl: 2s, id: \"minecraft:smite\"}, {lvl: 3s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:iron_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{Damage: 0, AttributeModifiers: [{Amount: 1024.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_speed\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: -7.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}], display: {Lore: ['{\"text\":\"§eｲﾝｽﾄﾗｸｼｮﾝ・ﾜﾝ！\"}', '{\"text\":\"§e百発のｽﾘｹﾝで倒せぬ\"}', '{\"text\":\"§e相手だからといって、\"}', '{\"text\":\"§e一発の力に頼ってはならぬ。\"}', '{\"text\":\"§e一千発のｽﾘｹﾝを投げるのだ！\"}'], Name: '{\"text\":\"§8ニンジャソード\"}'}}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_sword",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_damage",
+                            "damage": 0.01
+                        },
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 1530, display: {Name: '{\"text\":\"エンド・オブ・エンド\"}'}, Enchantments: [{lvl: 127s, id: \"minecraft:sharpness\"}, {lvl: 127s, id: \"minecraft:knockback\"}, {lvl: 127s, id: \"minecraft:fire_aspect\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/golden_sword/25",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/golden_sword/26",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/iron_sword/26",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/iron_sword/27",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/iron_sword/20",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/iron_sword/24",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/wooden_sword/11",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/wooden_sword/12",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/wooden_sword/12",
+                    "weight": 1
+                }
+            ]
+        }
+    ]
+}

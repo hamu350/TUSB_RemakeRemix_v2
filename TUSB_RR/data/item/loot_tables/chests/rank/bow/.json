@@ -1,0 +1,165 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§b§lスイハ\"}'}, Enchantments: [{lvl: 1s, id: \"minecraft:infinity\"}, {lvl: 5s, id: \"minecraft:punch\"}, {lvl: 3s, id: \"minecraft:power\"}], Damage: 0, AttributeModifiers: [{Amount: 2.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.02d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§2§lトリスタンの弓\"}'}, Enchantments: [{lvl: 2s, id: \"minecraft:knockback\"}, {lvl: 5s, id: \"minecraft:unbreaking\"}, {lvl: 2s, id: \"minecraft:power\"}, {lvl: 1s, id: \"minecraft:infinity\"}], Damage: 0, AttributeModifiers: []}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§3§lアヌーク\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:unbreaking\"}, {lvl: 1s, id: \"minecraft:sharpness\"}, {lvl: 1s, id: \"minecraft:infinity\"}, {lvl: 3s, id: \"minecraft:power\"}], Damage: 0, AttributeModifiers: [{Amount: 1.0d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, HideFlags: 32, display: {Name: '{\"text\":\"§5§lトンボキリ\"}'}, Enchantments: [{lvl: 5, id: \"minecraft:power\"}], Damage: 0, AttributeModifiers: [{Amount: -0.0125d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"wax\"}, {Amount: 0.1d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"wax\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, display: {Name: '{\"text\":\"§b§lシェキナーの弓\"}'}, Enchantments: [{lvl: 3s, id: \"minecraft:unbreaking\"}, {lvl: 2s, id: \"minecraft:punch\"}, {lvl: 4s, id: \"minecraft:power\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, AttributeModifiers: [{Amount: -0.2d, Slot: \"mainhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"anmin\"}, {Amount: 0.2d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"anmin\"}, {Amount: 0.2d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 3, 0, 1], Name: \"anmin\"}, {Amount: 0.2d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 2, UUID: [I; 0, 4, 0, 1], Name: \"anmin\"}, {Amount: -0.2d, Slot: \"offhand\", AttributeName: \"generic.max_health\", Operation: 2, UUID: [I; 0, 1, 0, 2], Name: \"anmin\"}, {Amount: 0.2d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 2], Name: \"anmin\"}, {Amount: 0.2d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 2, UUID: [I; 0, 3, 0, 2], Name: \"anmin\"}, {Amount: 0.2d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 2, UUID: [I; 0, 4, 0, 2], Name: \"anmin\"}], display: {Name: '{\"text\":\"§c§lチャンドラダヌス\"}'}, Enchantments: [{lvl: 10s, id: \"minecraft:fire_aspect\"}, {lvl: 5s, id: \"minecraft:power\"}, {lvl: 20s, id: \"minecraft:flame\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, AttributeModifiers: [{Amount: 7.0d, Slot: \"mainhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 1, 0, 1], Name: \"anmin\"}, {Amount: 7.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"anmin\"}, {Amount: 7.0d, Slot: \"mainhand\", AttributeName: \"generic.armor_toughness\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"anmin\"}, {Amount: 7.0d, Slot: \"offhand\", AttributeName: \"generic.attack_damage\", Operation: 0, UUID: [I; 0, 2, 0, 1], Name: \"anmin\"}, {Amount: 7.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"anmin\"}, {Amount: 7.0d, Slot: \"offhand\", AttributeName: \"generic.armor_toughness\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"anmin\"}], display: {Name: '{\"text\":\"§9§l天之麻古弓\"}'}, Enchantments: [{lvl: 7s, id: \"minecraft:power\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, display: {Name: '{\"text\":\"§6§l梓弓\"}'}, Enchantments: [{lvl: 4s, id: \"minecraft:power\"}, {lvl: 1s, id: \"minecraft:mending\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, AttributeModifiers: [{Amount: 10.0d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"anmin\"}, {Amount: 10.0d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"anmin\"}], display: {Name: '{\"text\":\"§e§l雷上動\"}'}, Enchantments: [{lvl: 10s, id: \"minecraft:punch\"}, {lvl: 10s, id: \"minecraft:knockback\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, AttributeModifiers: [{Amount: -0.3d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"anmin\"}, {Amount: -0.3d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"anmin\"}], display: {Name: '{\"text\":\"§9§lガーンデーヴァ\"}'}, Enchantments: [{lvl: 11s, id: \"minecraft:power\"}, {lvl: 3s, id: \"minecraft:punch\"}, {lvl: 1s, id: \"minecraft:infinity\"}, {lvl: 1s, id: \"minecraft:unbreaking\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 0, AttributeModifiers: [{Amount: -0.5d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"anmin\"}, {Amount: 0.3d, Slot: \"mainhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 1, 0, 2], Name: \"anmin\"}, {Amount: 3.0d, Slot: \"mainhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 1, 0, 3], Name: \"anmin\"}, {Amount: -0.5d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"anmin\"}, {Amount: 0.3d, Slot: \"offhand\", AttributeName: \"generic.knockback_resistance\", Operation: 0, UUID: [I; 0, 2, 0, 2], Name: \"anmin\"}, {Amount: 3.0d, Slot: \"offhand\", AttributeName: \"generic.armor\", Operation: 0, UUID: [I; 0, 2, 0, 3], Name: \"anmin\"}], display: {Name: '{\"text\":\"§3§l霊弓\"}'}, Enchantments: [{lvl: 15s, id: \"minecraft:power\"}]}"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:bow",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{RepairCost: 1000000000, Damage: 384, AttributeModifiers: [{Amount: -1.0d, Slot: \"mainhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 1, 0, 1], Name: \"anmin\"}, {Amount: -1.0d, Slot: \"offhand\", AttributeName: \"generic.movement_speed\", Operation: 2, UUID: [I; 0, 2, 0, 1], Name: \"anmin\"}], display: {Name: '{\"text\":\"§4§kIndra §6§lハラダヌ§4§k Indra\"}'}, Enchantments: [{lvl: 100s, id: \"minecraft:power\"}, {lvl: 100s, id: \"minecraft:flame\"}, {lvl: 100s, id: \"minecraft:punch\"}, {lvl: 1s, id: \"minecraft:infinity\"}]}"
+                        },
+                        {
+                            "function": "set_damage",
+                            "damage": 0.0
+                        }
+                    ]
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/bow/38",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/bow/53",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/bow/59",
+                    "weight": 1
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "name": "asset:tusb_item/bow/62",
+                    "weight": 1
+                }
+            ]
+        }
+    ]
+}
